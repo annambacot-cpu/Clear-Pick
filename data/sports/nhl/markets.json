@@ -1,81 +1,882 @@
 {
   "data": [
     {
-      "id": "81a0c36038e6d89ebe4df0fcce190466-draftkings-h2h",
-      "gameId": "81a0c36038e6d89ebe4df0fcce190466",
+      "id": "74a492badcfb5a143c15071563f351b9-draftkings-h2h",
+      "gameId": "74a492badcfb5a143c15071563f351b9",
       "leagueId": "nhl",
       "type": "winner",
       "label": "Game winner",
       "selections": [
         {
-          "id": "81a0c36038e6d89ebe4df0fcce190466-h2h-0",
-          "label": "Montréal Canadiens",
-          "participantId": "nhl-montr-al-canadiens",
+          "id": "74a492badcfb5a143c15071563f351b9-h2h-0",
+          "label": "Carolina Hurricanes",
+          "participantId": "nhl-carolina-hurricanes",
           "side": "home",
-          "americanOdds": -135
+          "americanOdds": -310
         },
         {
-          "id": "81a0c36038e6d89ebe4df0fcce190466-h2h-1",
-          "label": "Tampa Bay Lightning",
-          "participantId": "nhl-tampa-bay-lightning",
+          "id": "74a492badcfb5a143c15071563f351b9-h2h-1",
+          "label": "Columbus Blue Jackets",
+          "participantId": "nhl-columbus-blue-jackets",
           "side": "away",
-          "americanOdds": 114
+          "americanOdds": 250
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-02T08:01:41Z",
+      "lastUpdated": "2026-12-03T12:40:04Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "81a0c36038e6d89ebe4df0fcce190466:DraftKings:h2h"
+        "externalId": "74a492badcfb5a143c15071563f351b9:DraftKings:h2h"
       }
     },
     {
-      "id": "81a0c36038e6d89ebe4df0fcce190466-draftkings-spreads",
-      "gameId": "81a0c36038e6d89ebe4df0fcce190466",
+      "id": "74a492badcfb5a143c15071563f351b9-draftkings-spreads",
+      "gameId": "74a492badcfb5a143c15071563f351b9",
       "leagueId": "nhl",
       "type": "spread",
       "label": "Point spread",
       "selections": [
         {
-          "id": "81a0c36038e6d89ebe4df0fcce190466-spreads-0",
-          "label": "Montréal Canadiens",
-          "participantId": "nhl-montr-al-canadiens",
+          "id": "74a492badcfb5a143c15071563f351b9-spreads-0",
+          "label": "Carolina Hurricanes",
+          "participantId": "nhl-carolina-hurricanes",
           "side": "home",
           "line": -1.5,
-          "americanOdds": 195
+          "americanOdds": -108
         },
         {
-          "id": "81a0c36038e6d89ebe4df0fcce190466-spreads-1",
-          "label": "Tampa Bay Lightning",
-          "participantId": "nhl-tampa-bay-lightning",
+          "id": "74a492badcfb5a143c15071563f351b9-spreads-1",
+          "label": "Columbus Blue Jackets",
+          "participantId": "nhl-columbus-blue-jackets",
           "side": "away",
           "line": 1.5,
-          "americanOdds": -238
+          "americanOdds": -112
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-02T08:01:41Z",
+      "lastUpdated": "2026-12-03T12:40:04Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "81a0c36038e6d89ebe4df0fcce190466:DraftKings:spreads"
+        "externalId": "74a492badcfb5a143c15071563f351b9:DraftKings:spreads"
       }
     },
     {
-      "id": "81a0c36038e6d89ebe4df0fcce190466-draftkings-totals",
-      "gameId": "81a0c36038e6d89ebe4df0fcce190466",
+      "id": "74a492badcfb5a143c15071563f351b9-draftkings-totals",
+      "gameId": "74a492badcfb5a143c15071563f351b9",
       "leagueId": "nhl",
       "type": "total",
       "label": "Game total",
       "selections": [
         {
-          "id": "81a0c36038e6d89ebe4df0fcce190466-totals-0",
+          "id": "74a492badcfb5a143c15071563f351b9-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 6.5,
+          "americanOdds": 114
+        },
+        {
+          "id": "74a492badcfb5a143c15071563f351b9-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 6.5,
+          "americanOdds": -135
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "74a492badcfb5a143c15071563f351b9:DraftKings:totals"
+      }
+    },
+    {
+      "id": "57b5563dd51547861c24c8e51ee66c8e-draftkings-h2h",
+      "gameId": "57b5563dd51547861c24c8e51ee66c8e",
+      "leagueId": "nhl",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "57b5563dd51547861c24c8e51ee66c8e-h2h-0",
+          "label": "Colorado Avalanche",
+          "participantId": "nhl-colorado-avalanche",
+          "side": "away",
+          "americanOdds": -155
+        },
+        {
+          "id": "57b5563dd51547861c24c8e51ee66c8e-h2h-1",
+          "label": "Detroit Red Wings",
+          "participantId": "nhl-detroit-red-wings",
+          "side": "home",
+          "americanOdds": 130
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "57b5563dd51547861c24c8e51ee66c8e:DraftKings:h2h"
+      }
+    },
+    {
+      "id": "57b5563dd51547861c24c8e51ee66c8e-draftkings-spreads",
+      "gameId": "57b5563dd51547861c24c8e51ee66c8e",
+      "leagueId": "nhl",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "57b5563dd51547861c24c8e51ee66c8e-spreads-0",
+          "label": "Colorado Avalanche",
+          "participantId": "nhl-colorado-avalanche",
+          "side": "away",
+          "line": -1.5,
+          "americanOdds": 170
+        },
+        {
+          "id": "57b5563dd51547861c24c8e51ee66c8e-spreads-1",
+          "label": "Detroit Red Wings",
+          "participantId": "nhl-detroit-red-wings",
+          "side": "home",
+          "line": 1.5,
+          "americanOdds": -205
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "57b5563dd51547861c24c8e51ee66c8e:DraftKings:spreads"
+      }
+    },
+    {
+      "id": "57b5563dd51547861c24c8e51ee66c8e-draftkings-totals",
+      "gameId": "57b5563dd51547861c24c8e51ee66c8e",
+      "leagueId": "nhl",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "57b5563dd51547861c24c8e51ee66c8e-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 5.5,
+          "americanOdds": -130
+        },
+        {
+          "id": "57b5563dd51547861c24c8e51ee66c8e-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 5.5,
+          "americanOdds": 110
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "57b5563dd51547861c24c8e51ee66c8e:DraftKings:totals"
+      }
+    },
+    {
+      "id": "235055b9975e567062ba6e5a554560c6-draftkings-h2h",
+      "gameId": "235055b9975e567062ba6e5a554560c6",
+      "leagueId": "nhl",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "235055b9975e567062ba6e5a554560c6-h2h-0",
+          "label": "Florida Panthers",
+          "participantId": "nhl-florida-panthers",
+          "side": "away",
+          "americanOdds": -155
+        },
+        {
+          "id": "235055b9975e567062ba6e5a554560c6-h2h-1",
+          "label": "Toronto Maple Leafs",
+          "participantId": "nhl-toronto-maple-leafs",
+          "side": "home",
+          "americanOdds": 130
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "235055b9975e567062ba6e5a554560c6:DraftKings:h2h"
+      }
+    },
+    {
+      "id": "235055b9975e567062ba6e5a554560c6-draftkings-spreads",
+      "gameId": "235055b9975e567062ba6e5a554560c6",
+      "leagueId": "nhl",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "235055b9975e567062ba6e5a554560c6-spreads-0",
+          "label": "Florida Panthers",
+          "participantId": "nhl-florida-panthers",
+          "side": "away",
+          "line": -1.5,
+          "americanOdds": 154
+        },
+        {
+          "id": "235055b9975e567062ba6e5a554560c6-spreads-1",
+          "label": "Toronto Maple Leafs",
+          "participantId": "nhl-toronto-maple-leafs",
+          "side": "home",
+          "line": 1.5,
+          "americanOdds": -185
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "235055b9975e567062ba6e5a554560c6:DraftKings:spreads"
+      }
+    },
+    {
+      "id": "235055b9975e567062ba6e5a554560c6-draftkings-totals",
+      "gameId": "235055b9975e567062ba6e5a554560c6",
+      "leagueId": "nhl",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "235055b9975e567062ba6e5a554560c6-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 6.5,
+          "americanOdds": 102
+        },
+        {
+          "id": "235055b9975e567062ba6e5a554560c6-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 6.5,
+          "americanOdds": -122
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "235055b9975e567062ba6e5a554560c6:DraftKings:totals"
+      }
+    },
+    {
+      "id": "0375b6f5d1e52ad15dad40ecb78c8fa1-draftkings-h2h",
+      "gameId": "0375b6f5d1e52ad15dad40ecb78c8fa1",
+      "leagueId": "nhl",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "0375b6f5d1e52ad15dad40ecb78c8fa1-h2h-0",
+          "label": "New Jersey Devils",
+          "participantId": "nhl-new-jersey-devils",
+          "side": "away",
+          "americanOdds": 114
+        },
+        {
+          "id": "0375b6f5d1e52ad15dad40ecb78c8fa1-h2h-1",
+          "label": "Ottawa Senators",
+          "participantId": "nhl-ottawa-senators",
+          "side": "home",
+          "americanOdds": -135
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "0375b6f5d1e52ad15dad40ecb78c8fa1:DraftKings:h2h"
+      }
+    },
+    {
+      "id": "0375b6f5d1e52ad15dad40ecb78c8fa1-draftkings-spreads",
+      "gameId": "0375b6f5d1e52ad15dad40ecb78c8fa1",
+      "leagueId": "nhl",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "0375b6f5d1e52ad15dad40ecb78c8fa1-spreads-0",
+          "label": "New Jersey Devils",
+          "participantId": "nhl-new-jersey-devils",
+          "side": "away",
+          "line": 1.5,
+          "americanOdds": -225
+        },
+        {
+          "id": "0375b6f5d1e52ad15dad40ecb78c8fa1-spreads-1",
+          "label": "Ottawa Senators",
+          "participantId": "nhl-ottawa-senators",
+          "side": "home",
+          "line": -1.5,
+          "americanOdds": 185
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "0375b6f5d1e52ad15dad40ecb78c8fa1:DraftKings:spreads"
+      }
+    },
+    {
+      "id": "0375b6f5d1e52ad15dad40ecb78c8fa1-draftkings-totals",
+      "gameId": "0375b6f5d1e52ad15dad40ecb78c8fa1",
+      "leagueId": "nhl",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "0375b6f5d1e52ad15dad40ecb78c8fa1-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 5.5,
+          "americanOdds": -135
+        },
+        {
+          "id": "0375b6f5d1e52ad15dad40ecb78c8fa1-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 5.5,
+          "americanOdds": 114
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "0375b6f5d1e52ad15dad40ecb78c8fa1:DraftKings:totals"
+      }
+    },
+    {
+      "id": "08840057371e7c21d1357486985e47c3-draftkings-h2h",
+      "gameId": "08840057371e7c21d1357486985e47c3",
+      "leagueId": "nhl",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "08840057371e7c21d1357486985e47c3-h2h-0",
+          "label": "New York Rangers",
+          "participantId": "nhl-new-york-rangers",
+          "side": "home",
+          "americanOdds": -175
+        },
+        {
+          "id": "08840057371e7c21d1357486985e47c3-h2h-1",
+          "label": "San Jose Sharks",
+          "participantId": "nhl-san-jose-sharks",
+          "side": "away",
+          "americanOdds": 145
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "08840057371e7c21d1357486985e47c3:DraftKings:h2h"
+      }
+    },
+    {
+      "id": "08840057371e7c21d1357486985e47c3-draftkings-spreads",
+      "gameId": "08840057371e7c21d1357486985e47c3",
+      "leagueId": "nhl",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "08840057371e7c21d1357486985e47c3-spreads-0",
+          "label": "New York Rangers",
+          "participantId": "nhl-new-york-rangers",
+          "side": "home",
+          "line": -1.5,
+          "americanOdds": 142
+        },
+        {
+          "id": "08840057371e7c21d1357486985e47c3-spreads-1",
+          "label": "San Jose Sharks",
+          "participantId": "nhl-san-jose-sharks",
+          "side": "away",
+          "line": 1.5,
+          "americanOdds": -170
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "08840057371e7c21d1357486985e47c3:DraftKings:spreads"
+      }
+    },
+    {
+      "id": "08840057371e7c21d1357486985e47c3-draftkings-totals",
+      "gameId": "08840057371e7c21d1357486985e47c3",
+      "leagueId": "nhl",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "08840057371e7c21d1357486985e47c3-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 6.5,
+          "americanOdds": 105
+        },
+        {
+          "id": "08840057371e7c21d1357486985e47c3-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 6.5,
+          "americanOdds": -125
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "08840057371e7c21d1357486985e47c3:DraftKings:totals"
+      }
+    },
+    {
+      "id": "b0d35d8982ac56723695d78784afab02-draftkings-h2h",
+      "gameId": "b0d35d8982ac56723695d78784afab02",
+      "leagueId": "nhl",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "b0d35d8982ac56723695d78784afab02-h2h-0",
+          "label": "New York Islanders",
+          "participantId": "nhl-new-york-islanders",
+          "side": "away",
+          "americanOdds": -108
+        },
+        {
+          "id": "b0d35d8982ac56723695d78784afab02-h2h-1",
+          "label": "Philadelphia Flyers",
+          "participantId": "nhl-philadelphia-flyers",
+          "side": "home",
+          "americanOdds": -112
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "b0d35d8982ac56723695d78784afab02:DraftKings:h2h"
+      }
+    },
+    {
+      "id": "b0d35d8982ac56723695d78784afab02-draftkings-spreads",
+      "gameId": "b0d35d8982ac56723695d78784afab02",
+      "leagueId": "nhl",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "b0d35d8982ac56723695d78784afab02-spreads-0",
+          "label": "New York Islanders",
+          "participantId": "nhl-new-york-islanders",
+          "side": "away",
+          "line": 1.5,
+          "americanOdds": -278
+        },
+        {
+          "id": "b0d35d8982ac56723695d78784afab02-spreads-1",
+          "label": "Philadelphia Flyers",
+          "participantId": "nhl-philadelphia-flyers",
+          "side": "home",
+          "line": -1.5,
+          "americanOdds": 225
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "b0d35d8982ac56723695d78784afab02:DraftKings:spreads"
+      }
+    },
+    {
+      "id": "b0d35d8982ac56723695d78784afab02-draftkings-totals",
+      "gameId": "b0d35d8982ac56723695d78784afab02",
+      "leagueId": "nhl",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "b0d35d8982ac56723695d78784afab02-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 5.5,
+          "americanOdds": -130
+        },
+        {
+          "id": "b0d35d8982ac56723695d78784afab02-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 5.5,
+          "americanOdds": 110
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "b0d35d8982ac56723695d78784afab02:DraftKings:totals"
+      }
+    },
+    {
+      "id": "b41e3393a8af7e5ec563d7c3022020ad-draftkings-h2h",
+      "gameId": "b41e3393a8af7e5ec563d7c3022020ad",
+      "leagueId": "nhl",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "b41e3393a8af7e5ec563d7c3022020ad-h2h-0",
+          "label": "Buffalo Sabres",
+          "participantId": "nhl-buffalo-sabres",
+          "side": "away",
+          "americanOdds": -155
+        },
+        {
+          "id": "b41e3393a8af7e5ec563d7c3022020ad-h2h-1",
+          "label": "Calgary Flames",
+          "participantId": "nhl-calgary-flames",
+          "side": "home",
+          "americanOdds": 130
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "b41e3393a8af7e5ec563d7c3022020ad:DraftKings:h2h"
+      }
+    },
+    {
+      "id": "b41e3393a8af7e5ec563d7c3022020ad-draftkings-spreads",
+      "gameId": "b41e3393a8af7e5ec563d7c3022020ad",
+      "leagueId": "nhl",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "b41e3393a8af7e5ec563d7c3022020ad-spreads-0",
+          "label": "Buffalo Sabres",
+          "participantId": "nhl-buffalo-sabres",
+          "side": "away",
+          "line": -1.5,
+          "americanOdds": 160
+        },
+        {
+          "id": "b41e3393a8af7e5ec563d7c3022020ad-spreads-1",
+          "label": "Calgary Flames",
+          "participantId": "nhl-calgary-flames",
+          "side": "home",
+          "line": 1.5,
+          "americanOdds": -192
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "b41e3393a8af7e5ec563d7c3022020ad:DraftKings:spreads"
+      }
+    },
+    {
+      "id": "b41e3393a8af7e5ec563d7c3022020ad-draftkings-totals",
+      "gameId": "b41e3393a8af7e5ec563d7c3022020ad",
+      "leagueId": "nhl",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "b41e3393a8af7e5ec563d7c3022020ad-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 6.5,
+          "americanOdds": 105
+        },
+        {
+          "id": "b41e3393a8af7e5ec563d7c3022020ad-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 6.5,
+          "americanOdds": -125
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "b41e3393a8af7e5ec563d7c3022020ad:DraftKings:totals"
+      }
+    },
+    {
+      "id": "3c9c12dd09fa11bfd64e53f0d52dcb58-draftkings-h2h",
+      "gameId": "3c9c12dd09fa11bfd64e53f0d52dcb58",
+      "leagueId": "nhl",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "3c9c12dd09fa11bfd64e53f0d52dcb58-h2h-0",
+          "label": "Chicago Blackhawks",
+          "participantId": "nhl-chicago-blackhawks",
+          "side": "away",
+          "americanOdds": 180
+        },
+        {
+          "id": "3c9c12dd09fa11bfd64e53f0d52dcb58-h2h-1",
+          "label": "Nashville Predators",
+          "participantId": "nhl-nashville-predators",
+          "side": "home",
+          "americanOdds": -218
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "3c9c12dd09fa11bfd64e53f0d52dcb58:DraftKings:h2h"
+      }
+    },
+    {
+      "id": "3c9c12dd09fa11bfd64e53f0d52dcb58-draftkings-spreads",
+      "gameId": "3c9c12dd09fa11bfd64e53f0d52dcb58",
+      "leagueId": "nhl",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "3c9c12dd09fa11bfd64e53f0d52dcb58-spreads-0",
+          "label": "Chicago Blackhawks",
+          "participantId": "nhl-chicago-blackhawks",
+          "side": "away",
+          "line": 1.5,
+          "americanOdds": -142
+        },
+        {
+          "id": "3c9c12dd09fa11bfd64e53f0d52dcb58-spreads-1",
+          "label": "Nashville Predators",
+          "participantId": "nhl-nashville-predators",
+          "side": "home",
+          "line": -1.5,
+          "americanOdds": 120
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "3c9c12dd09fa11bfd64e53f0d52dcb58:DraftKings:spreads"
+      }
+    },
+    {
+      "id": "3c9c12dd09fa11bfd64e53f0d52dcb58-draftkings-totals",
+      "gameId": "3c9c12dd09fa11bfd64e53f0d52dcb58",
+      "leagueId": "nhl",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "3c9c12dd09fa11bfd64e53f0d52dcb58-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 5.5,
+          "americanOdds": -135
+        },
+        {
+          "id": "3c9c12dd09fa11bfd64e53f0d52dcb58-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 5.5,
+          "americanOdds": 114
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "3c9c12dd09fa11bfd64e53f0d52dcb58:DraftKings:totals"
+      }
+    },
+    {
+      "id": "dd28115fbbeed2d203efbb2758f54bbe-draftkings-h2h",
+      "gameId": "dd28115fbbeed2d203efbb2758f54bbe",
+      "leagueId": "nhl",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "dd28115fbbeed2d203efbb2758f54bbe-h2h-0",
+          "label": "Edmonton Oilers",
+          "participantId": "nhl-edmonton-oilers",
+          "side": "home",
+          "americanOdds": -118
+        },
+        {
+          "id": "dd28115fbbeed2d203efbb2758f54bbe-h2h-1",
+          "label": "Washington Capitals",
+          "participantId": "nhl-washington-capitals",
+          "side": "away",
+          "americanOdds": -102
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "dd28115fbbeed2d203efbb2758f54bbe:DraftKings:h2h"
+      }
+    },
+    {
+      "id": "dd28115fbbeed2d203efbb2758f54bbe-draftkings-spreads",
+      "gameId": "dd28115fbbeed2d203efbb2758f54bbe",
+      "leagueId": "nhl",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "dd28115fbbeed2d203efbb2758f54bbe-spreads-0",
+          "label": "Edmonton Oilers",
+          "participantId": "nhl-edmonton-oilers",
+          "side": "home",
+          "line": -1.5,
+          "americanOdds": 205
+        },
+        {
+          "id": "dd28115fbbeed2d203efbb2758f54bbe-spreads-1",
+          "label": "Washington Capitals",
+          "participantId": "nhl-washington-capitals",
+          "side": "away",
+          "line": 1.5,
+          "americanOdds": -250
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "dd28115fbbeed2d203efbb2758f54bbe:DraftKings:spreads"
+      }
+    },
+    {
+      "id": "dd28115fbbeed2d203efbb2758f54bbe-draftkings-totals",
+      "gameId": "dd28115fbbeed2d203efbb2758f54bbe",
+      "leagueId": "nhl",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "dd28115fbbeed2d203efbb2758f54bbe-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 6.5,
+          "americanOdds": -115
+        },
+        {
+          "id": "dd28115fbbeed2d203efbb2758f54bbe-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 6.5,
+          "americanOdds": -105
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "dd28115fbbeed2d203efbb2758f54bbe:DraftKings:totals"
+      }
+    },
+    {
+      "id": "f4c392afa60ccead6063cc2a8f466541-draftkings-h2h",
+      "gameId": "f4c392afa60ccead6063cc2a8f466541",
+      "leagueId": "nhl",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "f4c392afa60ccead6063cc2a8f466541-h2h-0",
+          "label": "Dallas Stars",
+          "participantId": "nhl-dallas-stars",
+          "side": "away",
+          "americanOdds": -192
+        },
+        {
+          "id": "f4c392afa60ccead6063cc2a8f466541-h2h-1",
+          "label": "Seattle Kraken",
+          "participantId": "nhl-seattle-kraken",
+          "side": "home",
+          "americanOdds": 160
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "f4c392afa60ccead6063cc2a8f466541:DraftKings:h2h"
+      }
+    },
+    {
+      "id": "f4c392afa60ccead6063cc2a8f466541-draftkings-spreads",
+      "gameId": "f4c392afa60ccead6063cc2a8f466541",
+      "leagueId": "nhl",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "f4c392afa60ccead6063cc2a8f466541-spreads-0",
+          "label": "Dallas Stars",
+          "participantId": "nhl-dallas-stars",
+          "side": "away",
+          "line": -1.5,
+          "americanOdds": 140
+        },
+        {
+          "id": "f4c392afa60ccead6063cc2a8f466541-spreads-1",
+          "label": "Seattle Kraken",
+          "participantId": "nhl-seattle-kraken",
+          "side": "home",
+          "line": 1.5,
+          "americanOdds": -166
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-03T12:40:04Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "f4c392afa60ccead6063cc2a8f466541:DraftKings:spreads"
+      }
+    },
+    {
+      "id": "f4c392afa60ccead6063cc2a8f466541-draftkings-totals",
+      "gameId": "f4c392afa60ccead6063cc2a8f466541",
+      "leagueId": "nhl",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "f4c392afa60ccead6063cc2a8f466541-totals-0",
           "label": "Over",
           "side": "over",
           "line": 5.5,
           "americanOdds": -125
         },
         {
-          "id": "81a0c36038e6d89ebe4df0fcce190466-totals-1",
+          "id": "f4c392afa60ccead6063cc2a8f466541-totals-1",
           "label": "Under",
           "side": "under",
           "line": 5.5,
@@ -83,195 +884,195 @@
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-02T08:01:41Z",
+      "lastUpdated": "2026-12-03T12:40:04Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "81a0c36038e6d89ebe4df0fcce190466:DraftKings:totals"
+        "externalId": "f4c392afa60ccead6063cc2a8f466541:DraftKings:totals"
       }
     },
     {
-      "id": "8a7c76b3c978cbf6c99ae29602b9aae8-draftkings-h2h",
-      "gameId": "8a7c76b3c978cbf6c99ae29602b9aae8",
+      "id": "be46d52cc91b6cd762b10638d00b664e-draftkings-h2h",
+      "gameId": "be46d52cc91b6cd762b10638d00b664e",
       "leagueId": "nhl",
       "type": "winner",
       "label": "Game winner",
       "selections": [
         {
-          "id": "8a7c76b3c978cbf6c99ae29602b9aae8-h2h-0",
-          "label": "Pittsburgh Penguins",
-          "participantId": "nhl-pittsburgh-penguins",
-          "side": "away",
+          "id": "be46d52cc91b6cd762b10638d00b664e-h2h-0",
+          "label": "Los Angeles Kings",
+          "participantId": "nhl-los-angeles-kings",
+          "side": "home",
           "americanOdds": 120
         },
         {
-          "id": "8a7c76b3c978cbf6c99ae29602b9aae8-h2h-1",
-          "label": "St Louis Blues",
-          "participantId": "nhl-st-louis-blues",
-          "side": "home",
+          "id": "be46d52cc91b6cd762b10638d00b664e-h2h-1",
+          "label": "Minnesota Wild",
+          "participantId": "nhl-minnesota-wild",
+          "side": "away",
           "americanOdds": -142
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-02T08:01:41Z",
+      "lastUpdated": "2026-12-03T12:40:04Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "8a7c76b3c978cbf6c99ae29602b9aae8:DraftKings:h2h"
+        "externalId": "be46d52cc91b6cd762b10638d00b664e:DraftKings:h2h"
       }
     },
     {
-      "id": "8a7c76b3c978cbf6c99ae29602b9aae8-draftkings-spreads",
-      "gameId": "8a7c76b3c978cbf6c99ae29602b9aae8",
+      "id": "be46d52cc91b6cd762b10638d00b664e-draftkings-spreads",
+      "gameId": "be46d52cc91b6cd762b10638d00b664e",
       "leagueId": "nhl",
       "type": "spread",
       "label": "Point spread",
       "selections": [
         {
-          "id": "8a7c76b3c978cbf6c99ae29602b9aae8-spreads-0",
-          "label": "Pittsburgh Penguins",
-          "participantId": "nhl-pittsburgh-penguins",
-          "side": "away",
+          "id": "be46d52cc91b6cd762b10638d00b664e-spreads-0",
+          "label": "Los Angeles Kings",
+          "participantId": "nhl-los-angeles-kings",
+          "side": "home",
           "line": 1.5,
           "americanOdds": -218
         },
         {
-          "id": "8a7c76b3c978cbf6c99ae29602b9aae8-spreads-1",
-          "label": "St Louis Blues",
-          "participantId": "nhl-st-louis-blues",
-          "side": "home",
+          "id": "be46d52cc91b6cd762b10638d00b664e-spreads-1",
+          "label": "Minnesota Wild",
+          "participantId": "nhl-minnesota-wild",
+          "side": "away",
           "line": -1.5,
           "americanOdds": 180
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-02T08:01:41Z",
+      "lastUpdated": "2026-12-03T12:40:04Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "8a7c76b3c978cbf6c99ae29602b9aae8:DraftKings:spreads"
+        "externalId": "be46d52cc91b6cd762b10638d00b664e:DraftKings:spreads"
       }
     },
     {
-      "id": "8a7c76b3c978cbf6c99ae29602b9aae8-draftkings-totals",
-      "gameId": "8a7c76b3c978cbf6c99ae29602b9aae8",
+      "id": "be46d52cc91b6cd762b10638d00b664e-draftkings-totals",
+      "gameId": "be46d52cc91b6cd762b10638d00b664e",
       "leagueId": "nhl",
       "type": "total",
       "label": "Game total",
       "selections": [
         {
-          "id": "8a7c76b3c978cbf6c99ae29602b9aae8-totals-0",
+          "id": "be46d52cc91b6cd762b10638d00b664e-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 6.5,
-          "americanOdds": -105
+          "line": 5.5,
+          "americanOdds": -130
         },
         {
-          "id": "8a7c76b3c978cbf6c99ae29602b9aae8-totals-1",
+          "id": "be46d52cc91b6cd762b10638d00b664e-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 6.5,
-          "americanOdds": -115
+          "line": 5.5,
+          "americanOdds": 110
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-02T08:01:41Z",
+      "lastUpdated": "2026-12-03T12:40:04Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "8a7c76b3c978cbf6c99ae29602b9aae8:DraftKings:totals"
+        "externalId": "be46d52cc91b6cd762b10638d00b664e:DraftKings:totals"
       }
     },
     {
-      "id": "acc75cbc94e4d331aecc8fbaef409406-draftkings-h2h",
-      "gameId": "acc75cbc94e4d331aecc8fbaef409406",
+      "id": "886cd34ea2a2246465c928c58db9bf31-draftkings-h2h",
+      "gameId": "886cd34ea2a2246465c928c58db9bf31",
       "leagueId": "nhl",
       "type": "winner",
       "label": "Game winner",
       "selections": [
         {
-          "id": "acc75cbc94e4d331aecc8fbaef409406-h2h-0",
+          "id": "886cd34ea2a2246465c928c58db9bf31-h2h-0",
           "label": "Utah Mammoth",
           "participantId": "nhl-utah-mammoth",
-          "side": "home",
-          "americanOdds": -130
+          "side": "away",
+          "americanOdds": 154
         },
         {
-          "id": "acc75cbc94e4d331aecc8fbaef409406-h2h-1",
-          "label": "Winnipeg Jets",
-          "participantId": "nhl-winnipeg-jets",
-          "side": "away",
-          "americanOdds": 110
+          "id": "886cd34ea2a2246465c928c58db9bf31-h2h-1",
+          "label": "Vegas Golden Knights",
+          "participantId": "nhl-vegas-golden-knights",
+          "side": "home",
+          "americanOdds": -185
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-02T08:01:41Z",
+      "lastUpdated": "2026-12-03T12:40:04Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "acc75cbc94e4d331aecc8fbaef409406:DraftKings:h2h"
+        "externalId": "886cd34ea2a2246465c928c58db9bf31:DraftKings:h2h"
       }
     },
     {
-      "id": "acc75cbc94e4d331aecc8fbaef409406-draftkings-spreads",
-      "gameId": "acc75cbc94e4d331aecc8fbaef409406",
+      "id": "886cd34ea2a2246465c928c58db9bf31-draftkings-spreads",
+      "gameId": "886cd34ea2a2246465c928c58db9bf31",
       "leagueId": "nhl",
       "type": "spread",
       "label": "Point spread",
       "selections": [
         {
-          "id": "acc75cbc94e4d331aecc8fbaef409406-spreads-0",
+          "id": "886cd34ea2a2246465c928c58db9bf31-spreads-0",
           "label": "Utah Mammoth",
           "participantId": "nhl-utah-mammoth",
-          "side": "home",
-          "line": -1.5,
-          "americanOdds": 185
-        },
-        {
-          "id": "acc75cbc94e4d331aecc8fbaef409406-spreads-1",
-          "label": "Winnipeg Jets",
-          "participantId": "nhl-winnipeg-jets",
           "side": "away",
           "line": 1.5,
-          "americanOdds": -225
+          "americanOdds": -162
+        },
+        {
+          "id": "886cd34ea2a2246465c928c58db9bf31-spreads-1",
+          "label": "Vegas Golden Knights",
+          "participantId": "nhl-vegas-golden-knights",
+          "side": "home",
+          "line": -1.5,
+          "americanOdds": 136
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-02T08:01:41Z",
+      "lastUpdated": "2026-12-03T12:40:04Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "acc75cbc94e4d331aecc8fbaef409406:DraftKings:spreads"
+        "externalId": "886cd34ea2a2246465c928c58db9bf31:DraftKings:spreads"
       }
     },
     {
-      "id": "acc75cbc94e4d331aecc8fbaef409406-draftkings-totals",
-      "gameId": "acc75cbc94e4d331aecc8fbaef409406",
+      "id": "886cd34ea2a2246465c928c58db9bf31-draftkings-totals",
+      "gameId": "886cd34ea2a2246465c928c58db9bf31",
       "leagueId": "nhl",
       "type": "total",
       "label": "Game total",
       "selections": [
         {
-          "id": "acc75cbc94e4d331aecc8fbaef409406-totals-0",
+          "id": "886cd34ea2a2246465c928c58db9bf31-totals-0",
           "label": "Over",
           "side": "over",
           "line": 6.5,
-          "americanOdds": 110
+          "americanOdds": -108
         },
         {
-          "id": "acc75cbc94e4d331aecc8fbaef409406-totals-1",
+          "id": "886cd34ea2a2246465c928c58db9bf31-totals-1",
           "label": "Under",
           "side": "under",
           "line": 6.5,
-          "americanOdds": -130
+          "americanOdds": -112
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-02T08:01:41Z",
+      "lastUpdated": "2026-12-03T12:40:04Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "acc75cbc94e4d331aecc8fbaef409406:DraftKings:totals"
+        "externalId": "886cd34ea2a2246465c928c58db9bf31:DraftKings:totals"
       }
     }
   ],
   "mode": "live",
   "provider": "the-odds-api-github-snapshot",
-  "fetchedAt": "2026-12-02T08:02:16.336Z",
-  "staleAt": "2026-12-03T14:02:16.337Z",
+  "fetchedAt": "2026-12-03T12:40:10.924Z",
+  "staleAt": "2026-12-04T18:40:10.924Z",
   "delayed": true,
   "warnings": [
     "Real provider snapshot — refreshed daily and on manual workflow runs, not in real time.",

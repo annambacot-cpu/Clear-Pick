@@ -351,12 +351,44 @@
         "provider": "the-odds-api",
         "externalId": "ea19c798fc1f9c5f8c38a3a60be9448f"
       }
+    },
+    {
+      "id": "f009fa70a49dbbb086cac6fd37683994",
+      "leagueId": "ncaaf",
+      "startTime": "2026-12-22T18:30:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "ncaaf-miami-oh-redhawks",
+        "leagueId": "ncaaf",
+        "name": "Miami (OH) RedHawks",
+        "shortName": "RedHawks",
+        "abbreviation": "M(R"
+      },
+      "awayTeam": {
+        "id": "ncaaf-delaware-blue-hens",
+        "leagueId": "ncaaf",
+        "name": "Delaware Blue Hens",
+        "shortName": "Hens",
+        "abbreviation": "DBH"
+      },
+      "homeScore": {
+        "teamId": "ncaaf-miami-oh-redhawks",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "ncaaf-delaware-blue-hens",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "f009fa70a49dbbb086cac6fd37683994"
+      }
     }
   ],
   "mode": "live",
   "provider": "the-odds-api-github-snapshot",
-  "fetchedAt": "2026-12-02T08:02:16.336Z",
-  "staleAt": "2026-12-03T14:02:16.337Z",
+  "fetchedAt": "2026-12-03T12:40:10.924Z",
+  "staleAt": "2026-12-04T18:40:10.924Z",
   "delayed": true,
   "warnings": [
     "Real provider snapshot — refreshed daily and on manual workflow runs, not in real time.",

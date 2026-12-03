@@ -1,882 +1,259 @@
 {
   "data": [
     {
-      "id": "553f927b33101f213f02080af0b0aa8f-fanduel-h2h",
-      "gameId": "553f927b33101f213f02080af0b0aa8f",
+      "id": "8710b631f69438db26a552b01d05929e-fanduel-h2h",
+      "gameId": "8710b631f69438db26a552b01d05929e",
       "leagueId": "nba",
       "type": "winner",
       "label": "Game winner",
       "selections": [
         {
-          "id": "553f927b33101f213f02080af0b0aa8f-h2h-0",
-          "label": "Denver Nuggets",
-          "participantId": "nba-denver-nuggets",
-          "side": "away",
-          "americanOdds": -235
-        },
-        {
-          "id": "553f927b33101f213f02080af0b0aa8f-h2h-1",
-          "label": "Philadelphia 76ers",
-          "participantId": "nba-philadelphia-76ers",
-          "side": "home",
-          "americanOdds": 194
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "553f927b33101f213f02080af0b0aa8f:FanDuel:h2h"
-      }
-    },
-    {
-      "id": "553f927b33101f213f02080af0b0aa8f-fanduel-spreads",
-      "gameId": "553f927b33101f213f02080af0b0aa8f",
-      "leagueId": "nba",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "553f927b33101f213f02080af0b0aa8f-spreads-0",
-          "label": "Denver Nuggets",
-          "participantId": "nba-denver-nuggets",
-          "side": "away",
-          "line": -5.5,
-          "americanOdds": -114
-        },
-        {
-          "id": "553f927b33101f213f02080af0b0aa8f-spreads-1",
-          "label": "Philadelphia 76ers",
-          "participantId": "nba-philadelphia-76ers",
-          "side": "home",
-          "line": 5.5,
-          "americanOdds": -106
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "553f927b33101f213f02080af0b0aa8f:FanDuel:spreads"
-      }
-    },
-    {
-      "id": "553f927b33101f213f02080af0b0aa8f-fanduel-totals",
-      "gameId": "553f927b33101f213f02080af0b0aa8f",
-      "leagueId": "nba",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "553f927b33101f213f02080af0b0aa8f-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 226.5,
-          "americanOdds": -110
-        },
-        {
-          "id": "553f927b33101f213f02080af0b0aa8f-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 226.5,
-          "americanOdds": -110
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "553f927b33101f213f02080af0b0aa8f:FanDuel:totals"
-      }
-    },
-    {
-      "id": "3b94066b7b4f0aebb4edf86db90eedfe-fanduel-h2h",
-      "gameId": "3b94066b7b4f0aebb4edf86db90eedfe",
-      "leagueId": "nba",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "3b94066b7b4f0aebb4edf86db90eedfe-h2h-0",
-          "label": "Detroit Pistons",
-          "participantId": "nba-detroit-pistons",
-          "side": "home",
-          "americanOdds": -275
-        },
-        {
-          "id": "3b94066b7b4f0aebb4edf86db90eedfe-h2h-1",
-          "label": "Memphis Grizzlies",
-          "participantId": "nba-memphis-grizzlies",
-          "side": "away",
-          "americanOdds": 225
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "3b94066b7b4f0aebb4edf86db90eedfe:FanDuel:h2h"
-      }
-    },
-    {
-      "id": "3b94066b7b4f0aebb4edf86db90eedfe-fanduel-spreads",
-      "gameId": "3b94066b7b4f0aebb4edf86db90eedfe",
-      "leagueId": "nba",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "3b94066b7b4f0aebb4edf86db90eedfe-spreads-0",
-          "label": "Detroit Pistons",
-          "participantId": "nba-detroit-pistons",
-          "side": "home",
-          "line": -7.5,
-          "americanOdds": -114
-        },
-        {
-          "id": "3b94066b7b4f0aebb4edf86db90eedfe-spreads-1",
-          "label": "Memphis Grizzlies",
-          "participantId": "nba-memphis-grizzlies",
-          "side": "away",
-          "line": 7.5,
-          "americanOdds": -106
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "3b94066b7b4f0aebb4edf86db90eedfe:FanDuel:spreads"
-      }
-    },
-    {
-      "id": "3b94066b7b4f0aebb4edf86db90eedfe-fanduel-totals",
-      "gameId": "3b94066b7b4f0aebb4edf86db90eedfe",
-      "leagueId": "nba",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "3b94066b7b4f0aebb4edf86db90eedfe-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 216.5,
-          "americanOdds": -110
-        },
-        {
-          "id": "3b94066b7b4f0aebb4edf86db90eedfe-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 216.5,
-          "americanOdds": -110
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "3b94066b7b4f0aebb4edf86db90eedfe:FanDuel:totals"
-      }
-    },
-    {
-      "id": "5facc89070f97fbf6de9a946d1560265-fanduel-h2h",
-      "gameId": "5facc89070f97fbf6de9a946d1560265",
-      "leagueId": "nba",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "5facc89070f97fbf6de9a946d1560265-h2h-0",
-          "label": "Boston Celtics",
-          "participantId": "nba-boston-celtics",
-          "side": "home",
-          "americanOdds": -590
-        },
-        {
-          "id": "5facc89070f97fbf6de9a946d1560265-h2h-1",
-          "label": "Charlotte Hornets",
-          "participantId": "nba-charlotte-hornets",
-          "side": "away",
-          "americanOdds": 440
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "5facc89070f97fbf6de9a946d1560265:FanDuel:h2h"
-      }
-    },
-    {
-      "id": "5facc89070f97fbf6de9a946d1560265-fanduel-spreads",
-      "gameId": "5facc89070f97fbf6de9a946d1560265",
-      "leagueId": "nba",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "5facc89070f97fbf6de9a946d1560265-spreads-0",
-          "label": "Boston Celtics",
-          "participantId": "nba-boston-celtics",
-          "side": "home",
-          "line": -12.5,
-          "americanOdds": -105
-        },
-        {
-          "id": "5facc89070f97fbf6de9a946d1560265-spreads-1",
-          "label": "Charlotte Hornets",
-          "participantId": "nba-charlotte-hornets",
-          "side": "away",
-          "line": 12.5,
-          "americanOdds": -115
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "5facc89070f97fbf6de9a946d1560265:FanDuel:spreads"
-      }
-    },
-    {
-      "id": "5facc89070f97fbf6de9a946d1560265-fanduel-totals",
-      "gameId": "5facc89070f97fbf6de9a946d1560265",
-      "leagueId": "nba",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "5facc89070f97fbf6de9a946d1560265-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 206.5,
-          "americanOdds": -110
-        },
-        {
-          "id": "5facc89070f97fbf6de9a946d1560265-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 206.5,
-          "americanOdds": -110
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "5facc89070f97fbf6de9a946d1560265:FanDuel:totals"
-      }
-    },
-    {
-      "id": "d89cd439ff435e1db83d44923cf86a8b-fanduel-h2h",
-      "gameId": "d89cd439ff435e1db83d44923cf86a8b",
-      "leagueId": "nba",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "d89cd439ff435e1db83d44923cf86a8b-h2h-0",
-          "label": "Atlanta Hawks",
-          "participantId": "nba-atlanta-hawks",
-          "side": "home",
-          "americanOdds": -230
-        },
-        {
-          "id": "d89cd439ff435e1db83d44923cf86a8b-h2h-1",
-          "label": "Indiana Pacers",
-          "participantId": "nba-indiana-pacers",
-          "side": "away",
-          "americanOdds": 190
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "d89cd439ff435e1db83d44923cf86a8b:FanDuel:h2h"
-      }
-    },
-    {
-      "id": "d89cd439ff435e1db83d44923cf86a8b-fanduel-spreads",
-      "gameId": "d89cd439ff435e1db83d44923cf86a8b",
-      "leagueId": "nba",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "d89cd439ff435e1db83d44923cf86a8b-spreads-0",
-          "label": "Atlanta Hawks",
-          "participantId": "nba-atlanta-hawks",
-          "side": "home",
-          "line": -6.5,
-          "americanOdds": -110
-        },
-        {
-          "id": "d89cd439ff435e1db83d44923cf86a8b-spreads-1",
-          "label": "Indiana Pacers",
-          "participantId": "nba-indiana-pacers",
-          "side": "away",
-          "line": 6.5,
-          "americanOdds": -110
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "d89cd439ff435e1db83d44923cf86a8b:FanDuel:spreads"
-      }
-    },
-    {
-      "id": "d89cd439ff435e1db83d44923cf86a8b-fanduel-totals",
-      "gameId": "d89cd439ff435e1db83d44923cf86a8b",
-      "leagueId": "nba",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "d89cd439ff435e1db83d44923cf86a8b-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 229.5,
-          "americanOdds": -114
-        },
-        {
-          "id": "d89cd439ff435e1db83d44923cf86a8b-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 229.5,
-          "americanOdds": -106
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "d89cd439ff435e1db83d44923cf86a8b:FanDuel:totals"
-      }
-    },
-    {
-      "id": "08eea00093454e2dd82966653810392e-fanduel-h2h",
-      "gameId": "08eea00093454e2dd82966653810392e",
-      "leagueId": "nba",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "08eea00093454e2dd82966653810392e-h2h-0",
-          "label": "Brooklyn Nets",
-          "participantId": "nba-brooklyn-nets",
-          "side": "away",
-          "americanOdds": 430
-        },
-        {
-          "id": "08eea00093454e2dd82966653810392e-h2h-1",
-          "label": "Oklahoma City Thunder",
-          "participantId": "nba-oklahoma-city-thunder",
-          "side": "home",
-          "americanOdds": -590
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "08eea00093454e2dd82966653810392e:FanDuel:h2h"
-      }
-    },
-    {
-      "id": "08eea00093454e2dd82966653810392e-fanduel-spreads",
-      "gameId": "08eea00093454e2dd82966653810392e",
-      "leagueId": "nba",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "08eea00093454e2dd82966653810392e-spreads-0",
-          "label": "Brooklyn Nets",
-          "participantId": "nba-brooklyn-nets",
-          "side": "away",
-          "line": 11.5,
-          "americanOdds": -106
-        },
-        {
-          "id": "08eea00093454e2dd82966653810392e-spreads-1",
-          "label": "Oklahoma City Thunder",
-          "participantId": "nba-oklahoma-city-thunder",
-          "side": "home",
-          "line": -11.5,
-          "americanOdds": -114
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "08eea00093454e2dd82966653810392e:FanDuel:spreads"
-      }
-    },
-    {
-      "id": "08eea00093454e2dd82966653810392e-fanduel-totals",
-      "gameId": "08eea00093454e2dd82966653810392e",
-      "leagueId": "nba",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "08eea00093454e2dd82966653810392e-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 221.5,
-          "americanOdds": -110
-        },
-        {
-          "id": "08eea00093454e2dd82966653810392e-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 221.5,
-          "americanOdds": -110
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "08eea00093454e2dd82966653810392e:FanDuel:totals"
-      }
-    },
-    {
-      "id": "f329f72e7960849140f1eff6f520faec-fanduel-h2h",
-      "gameId": "f329f72e7960849140f1eff6f520faec",
-      "leagueId": "nba",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "f329f72e7960849140f1eff6f520faec-h2h-0",
-          "label": "Dallas Mavericks",
-          "participantId": "nba-dallas-mavericks",
-          "side": "home",
-          "americanOdds": -116
-        },
-        {
-          "id": "f329f72e7960849140f1eff6f520faec-h2h-1",
-          "label": "Orlando Magic",
-          "participantId": "nba-orlando-magic",
-          "side": "away",
-          "americanOdds": -102
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "f329f72e7960849140f1eff6f520faec:FanDuel:h2h"
-      }
-    },
-    {
-      "id": "f329f72e7960849140f1eff6f520faec-fanduel-spreads",
-      "gameId": "f329f72e7960849140f1eff6f520faec",
-      "leagueId": "nba",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "f329f72e7960849140f1eff6f520faec-spreads-0",
-          "label": "Dallas Mavericks",
-          "participantId": "nba-dallas-mavericks",
-          "side": "home",
-          "line": -1.5,
-          "americanOdds": -106
-        },
-        {
-          "id": "f329f72e7960849140f1eff6f520faec-spreads-1",
-          "label": "Orlando Magic",
-          "participantId": "nba-orlando-magic",
-          "side": "away",
-          "line": 1.5,
-          "americanOdds": -114
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "f329f72e7960849140f1eff6f520faec:FanDuel:spreads"
-      }
-    },
-    {
-      "id": "f329f72e7960849140f1eff6f520faec-fanduel-totals",
-      "gameId": "f329f72e7960849140f1eff6f520faec",
-      "leagueId": "nba",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "f329f72e7960849140f1eff6f520faec-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 219.5,
-          "americanOdds": -104
-        },
-        {
-          "id": "f329f72e7960849140f1eff6f520faec-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 219.5,
-          "americanOdds": -118
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "f329f72e7960849140f1eff6f520faec:FanDuel:totals"
-      }
-    },
-    {
-      "id": "f2b7cc0c36071ee24feaa580d5eb84d5-fanduel-h2h",
-      "gameId": "f2b7cc0c36071ee24feaa580d5eb84d5",
-      "leagueId": "nba",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "f2b7cc0c36071ee24feaa580d5eb84d5-h2h-0",
-          "label": "Los Angeles Lakers",
-          "participantId": "nba-los-angeles-lakers",
-          "side": "away",
-          "americanOdds": -405
-        },
-        {
-          "id": "f2b7cc0c36071ee24feaa580d5eb84d5-h2h-1",
-          "label": "New Orleans Pelicans",
-          "participantId": "nba-new-orleans-pelicans",
-          "side": "home",
-          "americanOdds": 320
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "f2b7cc0c36071ee24feaa580d5eb84d5:FanDuel:h2h"
-      }
-    },
-    {
-      "id": "f2b7cc0c36071ee24feaa580d5eb84d5-fanduel-spreads",
-      "gameId": "f2b7cc0c36071ee24feaa580d5eb84d5",
-      "leagueId": "nba",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "f2b7cc0c36071ee24feaa580d5eb84d5-spreads-0",
-          "label": "Los Angeles Lakers",
-          "participantId": "nba-los-angeles-lakers",
-          "side": "away",
-          "line": -9.5,
-          "americanOdds": -110
-        },
-        {
-          "id": "f2b7cc0c36071ee24feaa580d5eb84d5-spreads-1",
-          "label": "New Orleans Pelicans",
-          "participantId": "nba-new-orleans-pelicans",
-          "side": "home",
-          "line": 9.5,
-          "americanOdds": -110
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "f2b7cc0c36071ee24feaa580d5eb84d5:FanDuel:spreads"
-      }
-    },
-    {
-      "id": "f2b7cc0c36071ee24feaa580d5eb84d5-fanduel-totals",
-      "gameId": "f2b7cc0c36071ee24feaa580d5eb84d5",
-      "leagueId": "nba",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "f2b7cc0c36071ee24feaa580d5eb84d5-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 229.5,
-          "americanOdds": -110
-        },
-        {
-          "id": "f2b7cc0c36071ee24feaa580d5eb84d5-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 229.5,
-          "americanOdds": -110
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "f2b7cc0c36071ee24feaa580d5eb84d5:FanDuel:totals"
-      }
-    },
-    {
-      "id": "4e780cd917acc3de4a557ee4e415de25-fanduel-h2h",
-      "gameId": "4e780cd917acc3de4a557ee4e415de25",
-      "leagueId": "nba",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "4e780cd917acc3de4a557ee4e415de25-h2h-0",
-          "label": "Milwaukee Bucks",
-          "participantId": "nba-milwaukee-bucks",
-          "side": "home",
-          "americanOdds": 260
-        },
-        {
-          "id": "4e780cd917acc3de4a557ee4e415de25-h2h-1",
-          "label": "New York Knicks",
-          "participantId": "nba-new-york-knicks",
-          "side": "away",
-          "americanOdds": -320
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "4e780cd917acc3de4a557ee4e415de25:FanDuel:h2h"
-      }
-    },
-    {
-      "id": "4e780cd917acc3de4a557ee4e415de25-fanduel-spreads",
-      "gameId": "4e780cd917acc3de4a557ee4e415de25",
-      "leagueId": "nba",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "4e780cd917acc3de4a557ee4e415de25-spreads-0",
-          "label": "Milwaukee Bucks",
-          "participantId": "nba-milwaukee-bucks",
-          "side": "home",
-          "line": 8.5,
-          "americanOdds": -114
-        },
-        {
-          "id": "4e780cd917acc3de4a557ee4e415de25-spreads-1",
-          "label": "New York Knicks",
-          "participantId": "nba-new-york-knicks",
-          "side": "away",
-          "line": -8.5,
-          "americanOdds": -106
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "4e780cd917acc3de4a557ee4e415de25:FanDuel:spreads"
-      }
-    },
-    {
-      "id": "4e780cd917acc3de4a557ee4e415de25-fanduel-totals",
-      "gameId": "4e780cd917acc3de4a557ee4e415de25",
-      "leagueId": "nba",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "4e780cd917acc3de4a557ee4e415de25-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 219.5,
-          "americanOdds": -110
-        },
-        {
-          "id": "4e780cd917acc3de4a557ee4e415de25-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 219.5,
-          "americanOdds": -110
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "4e780cd917acc3de4a557ee4e415de25:FanDuel:totals"
-      }
-    },
-    {
-      "id": "f25c768a00d5a173b1e5e22a7176427c-fanduel-h2h",
-      "gameId": "f25c768a00d5a173b1e5e22a7176427c",
-      "leagueId": "nba",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "f25c768a00d5a173b1e5e22a7176427c-h2h-0",
-          "label": "San Antonio Spurs",
-          "participantId": "nba-san-antonio-spurs",
-          "side": "home",
-          "americanOdds": -650
-        },
-        {
-          "id": "f25c768a00d5a173b1e5e22a7176427c-h2h-1",
-          "label": "Toronto Raptors",
-          "participantId": "nba-toronto-raptors",
-          "side": "away",
-          "americanOdds": 480
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "f25c768a00d5a173b1e5e22a7176427c:FanDuel:h2h"
-      }
-    },
-    {
-      "id": "f25c768a00d5a173b1e5e22a7176427c-fanduel-spreads",
-      "gameId": "f25c768a00d5a173b1e5e22a7176427c",
-      "leagueId": "nba",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "f25c768a00d5a173b1e5e22a7176427c-spreads-0",
-          "label": "San Antonio Spurs",
-          "participantId": "nba-san-antonio-spurs",
-          "side": "home",
-          "line": -12.5,
-          "americanOdds": -115
-        },
-        {
-          "id": "f25c768a00d5a173b1e5e22a7176427c-spreads-1",
-          "label": "Toronto Raptors",
-          "participantId": "nba-toronto-raptors",
-          "side": "away",
-          "line": 12.5,
-          "americanOdds": -105
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "f25c768a00d5a173b1e5e22a7176427c:FanDuel:spreads"
-      }
-    },
-    {
-      "id": "f25c768a00d5a173b1e5e22a7176427c-fanduel-totals",
-      "gameId": "f25c768a00d5a173b1e5e22a7176427c",
-      "leagueId": "nba",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "f25c768a00d5a173b1e5e22a7176427c-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 216.5,
-          "americanOdds": -105
-        },
-        {
-          "id": "f25c768a00d5a173b1e5e22a7176427c-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 216.5,
-          "americanOdds": -115
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "f25c768a00d5a173b1e5e22a7176427c:FanDuel:totals"
-      }
-    },
-    {
-      "id": "be2d10da3652e53c2cbb8a42c29a9e3e-fanduel-h2h",
-      "gameId": "be2d10da3652e53c2cbb8a42c29a9e3e",
-      "leagueId": "nba",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "be2d10da3652e53c2cbb8a42c29a9e3e-h2h-0",
-          "label": "Phoenix Suns",
-          "participantId": "nba-phoenix-suns",
+          "id": "8710b631f69438db26a552b01d05929e-h2h-0",
+          "label": "Miami Heat",
+          "participantId": "nba-miami-heat",
           "side": "home",
           "americanOdds": -450
         },
         {
-          "id": "be2d10da3652e53c2cbb8a42c29a9e3e-h2h-1",
-          "label": "Sacramento Kings",
-          "participantId": "nba-sacramento-kings",
+          "id": "8710b631f69438db26a552b01d05929e-h2h-1",
+          "label": "Washington Wizards",
+          "participantId": "nba-washington-wizards",
           "side": "away",
           "americanOdds": 350
         }
       ],
       "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
+      "lastUpdated": "2026-12-03T12:39:42Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "be2d10da3652e53c2cbb8a42c29a9e3e:FanDuel:h2h"
+        "externalId": "8710b631f69438db26a552b01d05929e:FanDuel:h2h"
       }
     },
     {
-      "id": "be2d10da3652e53c2cbb8a42c29a9e3e-fanduel-spreads",
-      "gameId": "be2d10da3652e53c2cbb8a42c29a9e3e",
+      "id": "8710b631f69438db26a552b01d05929e-fanduel-spreads",
+      "gameId": "8710b631f69438db26a552b01d05929e",
       "leagueId": "nba",
       "type": "spread",
       "label": "Point spread",
       "selections": [
         {
-          "id": "be2d10da3652e53c2cbb8a42c29a9e3e-spreads-0",
-          "label": "Phoenix Suns",
-          "participantId": "nba-phoenix-suns",
+          "id": "8710b631f69438db26a552b01d05929e-spreads-0",
+          "label": "Miami Heat",
+          "participantId": "nba-miami-heat",
+          "side": "home",
+          "line": -10.5,
+          "americanOdds": -105
+        },
+        {
+          "id": "8710b631f69438db26a552b01d05929e-spreads-1",
+          "label": "Washington Wizards",
+          "participantId": "nba-washington-wizards",
+          "side": "away",
+          "line": 10.5,
+          "americanOdds": -115
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-03T12:39:42Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "8710b631f69438db26a552b01d05929e:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "8710b631f69438db26a552b01d05929e-fanduel-totals",
+      "gameId": "8710b631f69438db26a552b01d05929e",
+      "leagueId": "nba",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "8710b631f69438db26a552b01d05929e-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 230.5,
+          "americanOdds": -106
+        },
+        {
+          "id": "8710b631f69438db26a552b01d05929e-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 230.5,
+          "americanOdds": -114
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-03T12:39:42Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "8710b631f69438db26a552b01d05929e:FanDuel:totals"
+      }
+    },
+    {
+      "id": "3501807d08043d51846c1b0560635af4-fanduel-h2h",
+      "gameId": "3501807d08043d51846c1b0560635af4",
+      "leagueId": "nba",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "3501807d08043d51846c1b0560635af4-h2h-0",
+          "label": "Chicago Bulls",
+          "participantId": "nba-chicago-bulls",
+          "side": "home",
+          "americanOdds": 136
+        },
+        {
+          "id": "3501807d08043d51846c1b0560635af4-h2h-1",
+          "label": "Cleveland Cavaliers",
+          "participantId": "nba-cleveland-cavaliers",
+          "side": "away",
+          "americanOdds": -162
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-03T12:39:42Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "3501807d08043d51846c1b0560635af4:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "3501807d08043d51846c1b0560635af4-fanduel-spreads",
+      "gameId": "3501807d08043d51846c1b0560635af4",
+      "leagueId": "nba",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "3501807d08043d51846c1b0560635af4-spreads-0",
+          "label": "Chicago Bulls",
+          "participantId": "nba-chicago-bulls",
+          "side": "home",
+          "line": 4.5,
+          "americanOdds": -118
+        },
+        {
+          "id": "3501807d08043d51846c1b0560635af4-spreads-1",
+          "label": "Cleveland Cavaliers",
+          "participantId": "nba-cleveland-cavaliers",
+          "side": "away",
+          "line": -4.5,
+          "americanOdds": -104
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-03T12:39:42Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "3501807d08043d51846c1b0560635af4:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "3501807d08043d51846c1b0560635af4-fanduel-totals",
+      "gameId": "3501807d08043d51846c1b0560635af4",
+      "leagueId": "nba",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "3501807d08043d51846c1b0560635af4-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 237.5,
+          "americanOdds": -106
+        },
+        {
+          "id": "3501807d08043d51846c1b0560635af4-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 237.5,
+          "americanOdds": -114
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-03T12:39:42Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "3501807d08043d51846c1b0560635af4:FanDuel:totals"
+      }
+    },
+    {
+      "id": "c2d0bca6e7481862bbe33b6af92850ed-fanduel-h2h",
+      "gameId": "c2d0bca6e7481862bbe33b6af92850ed",
+      "leagueId": "nba",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "c2d0bca6e7481862bbe33b6af92850ed-h2h-0",
+          "label": "Portland Trail Blazers",
+          "participantId": "nba-portland-trail-blazers",
+          "side": "home",
+          "americanOdds": -405
+        },
+        {
+          "id": "c2d0bca6e7481862bbe33b6af92850ed-h2h-1",
+          "label": "Utah Jazz",
+          "participantId": "nba-utah-jazz",
+          "side": "away",
+          "americanOdds": 320
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-03T12:39:42Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "c2d0bca6e7481862bbe33b6af92850ed:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "c2d0bca6e7481862bbe33b6af92850ed-fanduel-spreads",
+      "gameId": "c2d0bca6e7481862bbe33b6af92850ed",
+      "leagueId": "nba",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "c2d0bca6e7481862bbe33b6af92850ed-spreads-0",
+          "label": "Portland Trail Blazers",
+          "participantId": "nba-portland-trail-blazers",
           "side": "home",
           "line": -10.5,
           "americanOdds": -110
         },
         {
-          "id": "be2d10da3652e53c2cbb8a42c29a9e3e-spreads-1",
-          "label": "Sacramento Kings",
-          "participantId": "nba-sacramento-kings",
+          "id": "c2d0bca6e7481862bbe33b6af92850ed-spreads-1",
+          "label": "Utah Jazz",
+          "participantId": "nba-utah-jazz",
           "side": "away",
           "line": 10.5,
           "americanOdds": -110
         }
       ],
       "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
+      "lastUpdated": "2026-12-03T12:39:42Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "be2d10da3652e53c2cbb8a42c29a9e3e:FanDuel:spreads"
+        "externalId": "c2d0bca6e7481862bbe33b6af92850ed:FanDuel:spreads"
       }
     },
     {
-      "id": "be2d10da3652e53c2cbb8a42c29a9e3e-fanduel-totals",
-      "gameId": "be2d10da3652e53c2cbb8a42c29a9e3e",
+      "id": "c2d0bca6e7481862bbe33b6af92850ed-fanduel-totals",
+      "gameId": "c2d0bca6e7481862bbe33b6af92850ed",
       "leagueId": "nba",
       "type": "total",
       "label": "Game total",
       "selections": [
         {
-          "id": "be2d10da3652e53c2cbb8a42c29a9e3e-totals-0",
+          "id": "c2d0bca6e7481862bbe33b6af92850ed-totals-0",
           "label": "Over",
           "side": "over",
           "line": 224.5,
           "americanOdds": -110
         },
         {
-          "id": "be2d10da3652e53c2cbb8a42c29a9e3e-totals-1",
+          "id": "c2d0bca6e7481862bbe33b6af92850ed-totals-1",
           "label": "Under",
           "side": "under",
           "line": 224.5,
@@ -884,99 +261,10 @@
         }
       ],
       "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
+      "lastUpdated": "2026-12-03T12:39:42Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "be2d10da3652e53c2cbb8a42c29a9e3e:FanDuel:totals"
-      }
-    },
-    {
-      "id": "5766d2e354a9bec31d848846edcf899e-fanduel-h2h",
-      "gameId": "5766d2e354a9bec31d848846edcf899e",
-      "leagueId": "nba",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "5766d2e354a9bec31d848846edcf899e-h2h-0",
-          "label": "Los Angeles Clippers",
-          "participantId": "nba-los-angeles-clippers",
-          "side": "home",
-          "americanOdds": 168
-        },
-        {
-          "id": "5766d2e354a9bec31d848846edcf899e-h2h-1",
-          "label": "Minnesota Timberwolves",
-          "participantId": "nba-minnesota-timberwolves",
-          "side": "away",
-          "americanOdds": -200
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "5766d2e354a9bec31d848846edcf899e:FanDuel:h2h"
-      }
-    },
-    {
-      "id": "5766d2e354a9bec31d848846edcf899e-fanduel-spreads",
-      "gameId": "5766d2e354a9bec31d848846edcf899e",
-      "leagueId": "nba",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "5766d2e354a9bec31d848846edcf899e-spreads-0",
-          "label": "Los Angeles Clippers",
-          "participantId": "nba-los-angeles-clippers",
-          "side": "home",
-          "line": 4.5,
-          "americanOdds": -105
-        },
-        {
-          "id": "5766d2e354a9bec31d848846edcf899e-spreads-1",
-          "label": "Minnesota Timberwolves",
-          "participantId": "nba-minnesota-timberwolves",
-          "side": "away",
-          "line": -4.5,
-          "americanOdds": -115
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "5766d2e354a9bec31d848846edcf899e:FanDuel:spreads"
-      }
-    },
-    {
-      "id": "5766d2e354a9bec31d848846edcf899e-fanduel-totals",
-      "gameId": "5766d2e354a9bec31d848846edcf899e",
-      "leagueId": "nba",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "5766d2e354a9bec31d848846edcf899e-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 216.5,
-          "americanOdds": -112
-        },
-        {
-          "id": "5766d2e354a9bec31d848846edcf899e-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 216.5,
-          "americanOdds": -108
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-02T08:01:50Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "5766d2e354a9bec31d848846edcf899e:FanDuel:totals"
+        "externalId": "c2d0bca6e7481862bbe33b6af92850ed:FanDuel:totals"
       }
     },
     {
@@ -991,18 +279,18 @@
           "label": "Atlanta Hawks",
           "participantId": "nba-atlanta-hawks",
           "side": "home",
-          "americanOdds": 104
+          "americanOdds": 105
         },
         {
           "id": "9a5909940102f54ed4492ad19236373b-h2h-1",
           "label": "Philadelphia 76ers",
           "participantId": "nba-philadelphia-76ers",
           "side": "away",
-          "americanOdds": -123
+          "americanOdds": -125
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-02T08:01:58Z",
+      "lastUpdated": "2026-12-03T12:39:43Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "9a5909940102f54ed4492ad19236373b:DraftKings:h2h"
@@ -1021,7 +309,7 @@
           "participantId": "nba-atlanta-hawks",
           "side": "home",
           "line": 1.5,
-          "americanOdds": -106
+          "americanOdds": -105
         },
         {
           "id": "9a5909940102f54ed4492ad19236373b-spreads-1",
@@ -1029,11 +317,11 @@
           "participantId": "nba-philadelphia-76ers",
           "side": "away",
           "line": -1.5,
-          "americanOdds": -114
+          "americanOdds": -115
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-02T08:01:58Z",
+      "lastUpdated": "2026-12-03T12:39:43Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "9a5909940102f54ed4492ad19236373b:DraftKings:spreads"
@@ -1050,19 +338,19 @@
           "id": "9a5909940102f54ed4492ad19236373b-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 229.5,
-          "americanOdds": -106
+          "line": 226.5,
+          "americanOdds": -115
         },
         {
           "id": "9a5909940102f54ed4492ad19236373b-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 229.5,
-          "americanOdds": -114
+          "line": 226.5,
+          "americanOdds": -106
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-02T08:01:58Z",
+      "lastUpdated": "2026-12-03T12:39:43Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "9a5909940102f54ed4492ad19236373b:DraftKings:totals"
@@ -1091,7 +379,7 @@
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-02T08:01:58Z",
+      "lastUpdated": "2026-12-03T12:39:43Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "efc7c7c4a8de1f77ebb8ecd5d7282038:DraftKings:h2h"
@@ -1109,20 +397,20 @@
           "label": "Dallas Mavericks",
           "participantId": "nba-dallas-mavericks",
           "side": "home",
-          "line": 8.5,
-          "americanOdds": -105
+          "line": 9.5,
+          "americanOdds": -115
         },
         {
           "id": "efc7c7c4a8de1f77ebb8ecd5d7282038-spreads-1",
           "label": "San Antonio Spurs",
           "participantId": "nba-san-antonio-spurs",
           "side": "away",
-          "line": -8.5,
-          "americanOdds": -115
+          "line": -9.5,
+          "americanOdds": -105
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-02T08:01:58Z",
+      "lastUpdated": "2026-12-03T12:39:43Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "efc7c7c4a8de1f77ebb8ecd5d7282038:DraftKings:spreads"
@@ -1151,7 +439,7 @@
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-02T08:01:58Z",
+      "lastUpdated": "2026-12-03T12:39:43Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "efc7c7c4a8de1f77ebb8ecd5d7282038:DraftKings:totals"
@@ -1169,18 +457,18 @@
           "label": "Boston Celtics",
           "participantId": "nba-boston-celtics",
           "side": "away",
-          "americanOdds": -125
+          "americanOdds": -155
         },
         {
           "id": "660e53501179ad96e6e960f9b259529e-h2h-1",
           "label": "Detroit Pistons",
           "participantId": "nba-detroit-pistons",
           "side": "home",
-          "americanOdds": 105
+          "americanOdds": 130
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-02T08:01:58Z",
+      "lastUpdated": "2026-12-03T12:39:43Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "660e53501179ad96e6e960f9b259529e:DraftKings:h2h"
@@ -1199,7 +487,7 @@
           "participantId": "nba-boston-celtics",
           "side": "away",
           "line": -2.5,
-          "americanOdds": -105
+          "americanOdds": -117
         },
         {
           "id": "660e53501179ad96e6e960f9b259529e-spreads-1",
@@ -1207,11 +495,11 @@
           "participantId": "nba-detroit-pistons",
           "side": "home",
           "line": 2.5,
-          "americanOdds": -115
+          "americanOdds": -104
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-02T08:01:58Z",
+      "lastUpdated": "2026-12-03T12:39:43Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "660e53501179ad96e6e960f9b259529e:DraftKings:spreads"
@@ -1228,19 +516,19 @@
           "id": "660e53501179ad96e6e960f9b259529e-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 208.5,
-          "americanOdds": -110
+          "line": 207.5,
+          "americanOdds": -115
         },
         {
           "id": "660e53501179ad96e6e960f9b259529e-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 208.5,
-          "americanOdds": -110
+          "line": 207.5,
+          "americanOdds": -105
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-02T08:01:58Z",
+      "lastUpdated": "2026-12-03T12:39:43Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "660e53501179ad96e6e960f9b259529e:DraftKings:totals"
@@ -1258,18 +546,18 @@
           "label": "Memphis Grizzlies",
           "participantId": "nba-memphis-grizzlies",
           "side": "away",
-          "americanOdds": 180
+          "americanOdds": 171
         },
         {
           "id": "c831f17ecf92e2899770e70dd077daad-h2h-1",
           "label": "Portland Trail Blazers",
           "participantId": "nba-portland-trail-blazers",
           "side": "home",
-          "americanOdds": -217
+          "americanOdds": -205
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-02T08:01:58Z",
+      "lastUpdated": "2026-12-03T12:39:43Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "c831f17ecf92e2899770e70dd077daad:DraftKings:h2h"
@@ -1287,20 +575,20 @@
           "label": "Memphis Grizzlies",
           "participantId": "nba-memphis-grizzlies",
           "side": "away",
-          "line": 5.5,
-          "americanOdds": -115
+          "line": 4.5,
+          "americanOdds": -105
         },
         {
           "id": "c831f17ecf92e2899770e70dd077daad-spreads-1",
           "label": "Portland Trail Blazers",
           "participantId": "nba-portland-trail-blazers",
           "side": "home",
-          "line": -5.5,
-          "americanOdds": -105
+          "line": -4.5,
+          "americanOdds": -115
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-02T08:01:58Z",
+      "lastUpdated": "2026-12-03T12:39:43Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "c831f17ecf92e2899770e70dd077daad:DraftKings:spreads"
@@ -1329,7 +617,7 @@
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-02T08:01:58Z",
+      "lastUpdated": "2026-12-03T12:39:43Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "c831f17ecf92e2899770e70dd077daad:DraftKings:totals"
@@ -1338,8 +626,8 @@
   ],
   "mode": "live",
   "provider": "the-odds-api-github-snapshot",
-  "fetchedAt": "2026-12-02T08:02:16.336Z",
-  "staleAt": "2026-12-03T14:02:16.337Z",
+  "fetchedAt": "2026-12-03T12:40:10.924Z",
+  "staleAt": "2026-12-04T18:40:10.924Z",
   "delayed": true,
   "warnings": [
     "Real provider snapshot — refreshed daily and on manual workflow runs, not in real time.",
