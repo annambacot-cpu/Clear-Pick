@@ -1,43 +1,11 @@
 {
   "data": [
     {
-      "id": "2cdaecba7c0bff9b58a48a82e6ee17a7",
-      "leagueId": "nfl",
-      "startTime": "2026-12-01T01:16:02Z",
-      "status": "final",
-      "statusDetail": "Final",
-      "homeTeam": {
-        "id": "nfl-tampa-bay-buccaneers",
-        "leagueId": "nfl",
-        "name": "Tampa Bay Buccaneers",
-        "shortName": "Buccaneers",
-        "abbreviation": "TBB"
-      },
-      "awayTeam": {
-        "id": "nfl-carolina-panthers",
-        "leagueId": "nfl",
-        "name": "Carolina Panthers",
-        "shortName": "Panthers",
-        "abbreviation": "CP"
-      },
-      "homeScore": {
-        "teamId": "nfl-tampa-bay-buccaneers",
-        "total": 20
-      },
-      "awayScore": {
-        "teamId": "nfl-carolina-panthers",
-        "total": 38
-      },
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "2cdaecba7c0bff9b58a48a82e6ee17a7"
-      }
-    },
-    {
       "id": "06e52a676b516186989e3b181a37c8a7",
       "leagueId": "nfl",
-      "startTime": "2026-12-04T01:15:00Z",
-      "status": "scheduled",
+      "startTime": "2026-12-04T01:16:51Z",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "nfl-los-angeles-rams",
         "leagueId": "nfl",
@@ -54,11 +22,11 @@
       },
       "homeScore": {
         "teamId": "nfl-los-angeles-rams",
-        "total": null
+        "total": 10
       },
       "awayScore": {
         "teamId": "nfl-kansas-city-chiefs",
-        "total": null
+        "total": 17
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -834,38 +802,6 @@
       }
     },
     {
-      "id": "6174916c7e2df8d1b80a88cfbd259d44",
-      "leagueId": "nfl",
-      "startTime": "2026-12-13T21:25:00Z",
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "nfl-san-francisco-49ers",
-        "leagueId": "nfl",
-        "name": "San Francisco 49ers",
-        "shortName": "49ers",
-        "abbreviation": "SF4"
-      },
-      "awayTeam": {
-        "id": "nfl-los-angeles-rams",
-        "leagueId": "nfl",
-        "name": "Los Angeles Rams",
-        "shortName": "Rams",
-        "abbreviation": "LAR"
-      },
-      "homeScore": {
-        "teamId": "nfl-san-francisco-49ers",
-        "total": null
-      },
-      "awayScore": {
-        "teamId": "nfl-los-angeles-rams",
-        "total": null
-      },
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "6174916c7e2df8d1b80a88cfbd259d44"
-      }
-    },
-    {
       "id": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
       "leagueId": "nfl",
       "startTime": "2026-12-13T21:25:00Z",
@@ -964,8 +900,8 @@
   ],
   "mode": "live",
   "provider": "the-odds-api-github-snapshot",
-  "fetchedAt": "2026-12-03T12:40:10.924Z",
-  "staleAt": "2026-12-04T18:40:10.924Z",
+  "fetchedAt": "2026-12-04T19:11:17.548Z",
+  "staleAt": "2026-12-06T01:11:17.548Z",
   "delayed": true,
   "warnings": [
     "Real provider snapshot — refreshed daily and on manual workflow runs, not in real time.",

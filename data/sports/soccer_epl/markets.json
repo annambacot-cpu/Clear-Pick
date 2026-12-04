@@ -1,99 +1,39 @@
 {
   "data": [
     {
-      "id": "0c1ccc010b185ada698661a21316696c-betmgm-totals",
-      "gameId": "0c1ccc010b185ada698661a21316696c",
-      "leagueId": "soccer_epl",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "0c1ccc010b185ada698661a21316696c-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 2.5,
-          "americanOdds": -120
-        },
-        {
-          "id": "0c1ccc010b185ada698661a21316696c-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 2.5,
-          "americanOdds": -115
-        }
-      ],
-      "bookmaker": "BetMGM",
-      "lastUpdated": "2026-12-03T12:39:59Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "0c1ccc010b185ada698661a21316696c:BetMGM:totals"
-      }
-    },
-    {
-      "id": "0c1ccc010b185ada698661a21316696c-fanduel-h2h",
-      "gameId": "0c1ccc010b185ada698661a21316696c",
+      "id": "04d179c8e39e54b01cb2a4477a92b5f5-betmgm-h2h",
+      "gameId": "04d179c8e39e54b01cb2a4477a92b5f5",
       "leagueId": "soccer_epl",
       "type": "winner",
       "label": "Game winner",
       "selections": [
         {
-          "id": "0c1ccc010b185ada698661a21316696c-h2h-0",
-          "label": "Fulham",
-          "participantId": "soccer_epl-fulham",
-          "side": "away",
-          "americanOdds": 360
-        },
-        {
-          "id": "0c1ccc010b185ada698661a21316696c-h2h-1",
-          "label": "Tottenham Hotspur",
-          "participantId": "soccer_epl-tottenham-hotspur",
+          "id": "04d179c8e39e54b01cb2a4477a92b5f5-h2h-0",
+          "label": "Chelsea",
+          "participantId": "soccer_epl-chelsea",
           "side": "home",
-          "americanOdds": -130
+          "americanOdds": 210
         },
         {
-          "id": "0c1ccc010b185ada698661a21316696c-h2h-2",
+          "id": "04d179c8e39e54b01cb2a4477a92b5f5-h2h-1",
+          "label": "Liverpool",
+          "participantId": "soccer_epl-liverpool",
+          "side": "away",
+          "americanOdds": 100
+        },
+        {
+          "id": "04d179c8e39e54b01cb2a4477a92b5f5-h2h-2",
           "label": "Draw",
           "participantId": "soccer_epl-draw",
           "side": "away",
-          "americanOdds": 270
+          "americanOdds": 290
         }
       ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-03T12:40:09Z",
+      "bookmaker": "BetMGM",
+      "lastUpdated": "2026-12-04T19:10:51Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "0c1ccc010b185ada698661a21316696c:FanDuel:h2h"
-      }
-    },
-    {
-      "id": "0c1ccc010b185ada698661a21316696c-mybookie-ag-spreads",
-      "gameId": "0c1ccc010b185ada698661a21316696c",
-      "leagueId": "soccer_epl",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "0c1ccc010b185ada698661a21316696c-spreads-0",
-          "label": "Fulham",
-          "participantId": "soccer_epl-fulham",
-          "side": "away",
-          "line": 0.5,
-          "americanOdds": 102
-        },
-        {
-          "id": "0c1ccc010b185ada698661a21316696c-spreads-1",
-          "label": "Tottenham Hotspur",
-          "participantId": "soccer_epl-tottenham-hotspur",
-          "side": "home",
-          "line": -0.5,
-          "americanOdds": -136
-        }
-      ],
-      "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "0c1ccc010b185ada698661a21316696c:MyBookie.ag:spreads"
+        "externalId": "04d179c8e39e54b01cb2a4477a92b5f5:BetMGM:h2h"
       }
     },
     {
@@ -108,57 +48,21 @@
           "label": "Over",
           "side": "over",
           "line": 3.5,
-          "americanOdds": 115
+          "americanOdds": 120
         },
         {
           "id": "04d179c8e39e54b01cb2a4477a92b5f5-totals-1",
           "label": "Under",
           "side": "under",
           "line": 3.5,
-          "americanOdds": -160
+          "americanOdds": -165
         }
       ],
       "bookmaker": "BetMGM",
-      "lastUpdated": "2026-12-03T12:39:59Z",
+      "lastUpdated": "2026-12-04T19:10:51Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "04d179c8e39e54b01cb2a4477a92b5f5:BetMGM:totals"
-      }
-    },
-    {
-      "id": "04d179c8e39e54b01cb2a4477a92b5f5-mybookie-ag-h2h",
-      "gameId": "04d179c8e39e54b01cb2a4477a92b5f5",
-      "leagueId": "soccer_epl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "04d179c8e39e54b01cb2a4477a92b5f5-h2h-0",
-          "label": "Chelsea",
-          "participantId": "soccer_epl-chelsea",
-          "side": "home",
-          "americanOdds": 220
-        },
-        {
-          "id": "04d179c8e39e54b01cb2a4477a92b5f5-h2h-1",
-          "label": "Liverpool",
-          "participantId": "soccer_epl-liverpool",
-          "side": "away",
-          "americanOdds": 102
-        },
-        {
-          "id": "04d179c8e39e54b01cb2a4477a92b5f5-h2h-2",
-          "label": "Draw",
-          "participantId": "soccer_epl-draw",
-          "side": "away",
-          "americanOdds": 265
-        }
-      ],
-      "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "04d179c8e39e54b01cb2a4477a92b5f5:MyBookie.ag:h2h"
       }
     },
     {
@@ -182,14 +86,50 @@
           "participantId": "soccer_epl-liverpool",
           "side": "away",
           "line": -0.5,
-          "americanOdds": -101
+          "americanOdds": 103
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "04d179c8e39e54b01cb2a4477a92b5f5:MyBookie.ag:spreads"
+      }
+    },
+    {
+      "id": "c1b32a69a95876364c09e6c6fbae8a18-betmgm-h2h",
+      "gameId": "c1b32a69a95876364c09e6c6fbae8a18",
+      "leagueId": "soccer_epl",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "c1b32a69a95876364c09e6c6fbae8a18-h2h-0",
+          "label": "Aston Villa",
+          "participantId": "soccer_epl-aston-villa",
+          "side": "home",
+          "americanOdds": -160
+        },
+        {
+          "id": "c1b32a69a95876364c09e6c6fbae8a18-h2h-1",
+          "label": "Crystal Palace",
+          "participantId": "soccer_epl-crystal-palace",
+          "side": "away",
+          "americanOdds": 333
+        },
+        {
+          "id": "c1b32a69a95876364c09e6c6fbae8a18-h2h-2",
+          "label": "Draw",
+          "participantId": "soccer_epl-draw",
+          "side": "away",
+          "americanOdds": 350
+        }
+      ],
+      "bookmaker": "BetMGM",
+      "lastUpdated": "2026-12-04T19:10:51Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "c1b32a69a95876364c09e6c6fbae8a18:BetMGM:h2h"
       }
     },
     {
@@ -215,46 +155,10 @@
         }
       ],
       "bookmaker": "BetMGM",
-      "lastUpdated": "2026-12-03T12:39:59Z",
+      "lastUpdated": "2026-12-04T19:10:51Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "c1b32a69a95876364c09e6c6fbae8a18:BetMGM:totals"
-      }
-    },
-    {
-      "id": "c1b32a69a95876364c09e6c6fbae8a18-mybookie-ag-h2h",
-      "gameId": "c1b32a69a95876364c09e6c6fbae8a18",
-      "leagueId": "soccer_epl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "c1b32a69a95876364c09e6c6fbae8a18-h2h-0",
-          "label": "Aston Villa",
-          "participantId": "soccer_epl-aston-villa",
-          "side": "home",
-          "americanOdds": -151
-        },
-        {
-          "id": "c1b32a69a95876364c09e6c6fbae8a18-h2h-1",
-          "label": "Crystal Palace",
-          "participantId": "soccer_epl-crystal-palace",
-          "side": "away",
-          "americanOdds": 340
-        },
-        {
-          "id": "c1b32a69a95876364c09e6c6fbae8a18-h2h-2",
-          "label": "Draw",
-          "participantId": "soccer_epl-draw",
-          "side": "away",
-          "americanOdds": 300
-        }
-      ],
-      "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "c1b32a69a95876364c09e6c6fbae8a18:MyBookie.ag:h2h"
       }
     },
     {
@@ -270,7 +174,7 @@
           "participantId": "soccer_epl-aston-villa",
           "side": "home",
           "line": -0.5,
-          "americanOdds": -154
+          "americanOdds": -157
         },
         {
           "id": "c1b32a69a95876364c09e6c6fbae8a18-spreads-1",
@@ -278,14 +182,50 @@
           "participantId": "soccer_epl-crystal-palace",
           "side": "away",
           "line": 0.5,
-          "americanOdds": 111
+          "americanOdds": 118
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "c1b32a69a95876364c09e6c6fbae8a18:MyBookie.ag:spreads"
+      }
+    },
+    {
+      "id": "88d35821624d281c227d9e8d6aa4e2b8-betmgm-h2h",
+      "gameId": "88d35821624d281c227d9e8d6aa4e2b8",
+      "leagueId": "soccer_epl",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "88d35821624d281c227d9e8d6aa4e2b8-h2h-0",
+          "label": "Bournemouth",
+          "participantId": "soccer_epl-bournemouth",
+          "side": "home",
+          "americanOdds": -250
+        },
+        {
+          "id": "88d35821624d281c227d9e8d6aa4e2b8-h2h-1",
+          "label": "Hull City",
+          "participantId": "soccer_epl-hull-city",
+          "side": "away",
+          "americanOdds": 600
+        },
+        {
+          "id": "88d35821624d281c227d9e8d6aa4e2b8-h2h-2",
+          "label": "Draw",
+          "participantId": "soccer_epl-draw",
+          "side": "away",
+          "americanOdds": 425
+        }
+      ],
+      "bookmaker": "BetMGM",
+      "lastUpdated": "2026-12-04T19:10:51Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "88d35821624d281c227d9e8d6aa4e2b8:BetMGM:h2h"
       }
     },
     {
@@ -300,57 +240,21 @@
           "label": "Over",
           "side": "over",
           "line": 2.5,
-          "americanOdds": -175
+          "americanOdds": -165
         },
         {
           "id": "88d35821624d281c227d9e8d6aa4e2b8-totals-1",
           "label": "Under",
           "side": "under",
           "line": 2.5,
-          "americanOdds": 125
+          "americanOdds": 120
         }
       ],
       "bookmaker": "BetMGM",
-      "lastUpdated": "2026-12-03T12:39:59Z",
+      "lastUpdated": "2026-12-04T19:10:51Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "88d35821624d281c227d9e8d6aa4e2b8:BetMGM:totals"
-      }
-    },
-    {
-      "id": "88d35821624d281c227d9e8d6aa4e2b8-mybookie-ag-h2h",
-      "gameId": "88d35821624d281c227d9e8d6aa4e2b8",
-      "leagueId": "soccer_epl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "88d35821624d281c227d9e8d6aa4e2b8-h2h-0",
-          "label": "Bournemouth",
-          "participantId": "soccer_epl-bournemouth",
-          "side": "home",
-          "americanOdds": -270
-        },
-        {
-          "id": "88d35821624d281c227d9e8d6aa4e2b8-h2h-1",
-          "label": "Hull City",
-          "participantId": "soccer_epl-hull-city",
-          "side": "away",
-          "americanOdds": 600
-        },
-        {
-          "id": "88d35821624d281c227d9e8d6aa4e2b8-h2h-2",
-          "label": "Draw",
-          "participantId": "soccer_epl-draw",
-          "side": "away",
-          "americanOdds": 390
-        }
-      ],
-      "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "88d35821624d281c227d9e8d6aa4e2b8:MyBookie.ag:h2h"
       }
     },
     {
@@ -366,7 +270,7 @@
           "participantId": "soccer_epl-bournemouth",
           "side": "home",
           "line": -1.5,
-          "americanOdds": -101
+          "americanOdds": 104
         },
         {
           "id": "88d35821624d281c227d9e8d6aa4e2b8-spreads-1",
@@ -374,14 +278,50 @@
           "participantId": "soccer_epl-hull-city",
           "side": "away",
           "line": 1.5,
-          "americanOdds": -137
+          "americanOdds": -138
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "88d35821624d281c227d9e8d6aa4e2b8:MyBookie.ag:spreads"
+      }
+    },
+    {
+      "id": "fead8c029f933d58e55e0bd36236e87e-betmgm-h2h",
+      "gameId": "fead8c029f933d58e55e0bd36236e87e",
+      "leagueId": "soccer_epl",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "fead8c029f933d58e55e0bd36236e87e-h2h-0",
+          "label": "Coventry City",
+          "participantId": "soccer_epl-coventry-city",
+          "side": "away",
+          "americanOdds": 400
+        },
+        {
+          "id": "fead8c029f933d58e55e0bd36236e87e-h2h-1",
+          "label": "Manchester United",
+          "participantId": "soccer_epl-manchester-united",
+          "side": "home",
+          "americanOdds": -200
+        },
+        {
+          "id": "fead8c029f933d58e55e0bd36236e87e-h2h-2",
+          "label": "Draw",
+          "participantId": "soccer_epl-draw",
+          "side": "away",
+          "americanOdds": 380
+        }
+      ],
+      "bookmaker": "BetMGM",
+      "lastUpdated": "2026-12-04T19:10:51Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "fead8c029f933d58e55e0bd36236e87e:BetMGM:h2h"
       }
     },
     {
@@ -396,57 +336,21 @@
           "label": "Over",
           "side": "over",
           "line": 3.5,
-          "americanOdds": 110
+          "americanOdds": 115
         },
         {
           "id": "fead8c029f933d58e55e0bd36236e87e-totals-1",
           "label": "Under",
           "side": "under",
           "line": 3.5,
-          "americanOdds": -155
+          "americanOdds": -160
         }
       ],
       "bookmaker": "BetMGM",
-      "lastUpdated": "2026-12-03T12:39:59Z",
+      "lastUpdated": "2026-12-04T19:10:51Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "fead8c029f933d58e55e0bd36236e87e:BetMGM:totals"
-      }
-    },
-    {
-      "id": "fead8c029f933d58e55e0bd36236e87e-mybookie-ag-h2h",
-      "gameId": "fead8c029f933d58e55e0bd36236e87e",
-      "leagueId": "soccer_epl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "fead8c029f933d58e55e0bd36236e87e-h2h-0",
-          "label": "Coventry City",
-          "participantId": "soccer_epl-coventry-city",
-          "side": "away",
-          "americanOdds": 430
-        },
-        {
-          "id": "fead8c029f933d58e55e0bd36236e87e-h2h-1",
-          "label": "Manchester United",
-          "participantId": "soccer_epl-manchester-united",
-          "side": "home",
-          "americanOdds": -206
-        },
-        {
-          "id": "fead8c029f933d58e55e0bd36236e87e-h2h-2",
-          "label": "Draw",
-          "participantId": "soccer_epl-draw",
-          "side": "away",
-          "americanOdds": 360
-        }
-      ],
-      "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "fead8c029f933d58e55e0bd36236e87e:MyBookie.ag:h2h"
       }
     },
     {
@@ -462,7 +366,7 @@
           "participantId": "soccer_epl-coventry-city",
           "side": "away",
           "line": 1.5,
-          "americanOdds": -166
+          "americanOdds": -179
         },
         {
           "id": "fead8c029f933d58e55e0bd36236e87e-spreads-1",
@@ -470,14 +374,50 @@
           "participantId": "soccer_epl-manchester-united",
           "side": "home",
           "line": -1.5,
-          "americanOdds": 120
+          "americanOdds": 134
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "fead8c029f933d58e55e0bd36236e87e:MyBookie.ag:spreads"
+      }
+    },
+    {
+      "id": "d9b748c2294aa4a1c25edef3545c3dc1-betmgm-h2h",
+      "gameId": "d9b748c2294aa4a1c25edef3545c3dc1",
+      "leagueId": "soccer_epl",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "d9b748c2294aa4a1c25edef3545c3dc1-h2h-0",
+          "label": "Ipswich Town",
+          "participantId": "soccer_epl-ipswich-town",
+          "side": "away",
+          "americanOdds": 500
+        },
+        {
+          "id": "d9b748c2294aa4a1c25edef3545c3dc1-h2h-1",
+          "label": "Leeds United",
+          "participantId": "soccer_epl-leeds-united",
+          "side": "home",
+          "americanOdds": -225
+        },
+        {
+          "id": "d9b748c2294aa4a1c25edef3545c3dc1-h2h-2",
+          "label": "Draw",
+          "participantId": "soccer_epl-draw",
+          "side": "away",
+          "americanOdds": 400
+        }
+      ],
+      "bookmaker": "BetMGM",
+      "lastUpdated": "2026-12-04T19:10:51Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "d9b748c2294aa4a1c25edef3545c3dc1:BetMGM:h2h"
       }
     },
     {
@@ -492,7 +432,7 @@
           "label": "Over",
           "side": "over",
           "line": 2.5,
-          "americanOdds": -155
+          "americanOdds": -150
         },
         {
           "id": "d9b748c2294aa4a1c25edef3545c3dc1-totals-1",
@@ -503,46 +443,10 @@
         }
       ],
       "bookmaker": "BetMGM",
-      "lastUpdated": "2026-12-03T12:39:59Z",
+      "lastUpdated": "2026-12-04T19:10:51Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "d9b748c2294aa4a1c25edef3545c3dc1:BetMGM:totals"
-      }
-    },
-    {
-      "id": "d9b748c2294aa4a1c25edef3545c3dc1-mybookie-ag-h2h",
-      "gameId": "d9b748c2294aa4a1c25edef3545c3dc1",
-      "leagueId": "soccer_epl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "d9b748c2294aa4a1c25edef3545c3dc1-h2h-0",
-          "label": "Ipswich Town",
-          "participantId": "soccer_epl-ipswich-town",
-          "side": "away",
-          "americanOdds": 510
-        },
-        {
-          "id": "d9b748c2294aa4a1c25edef3545c3dc1-h2h-1",
-          "label": "Leeds United",
-          "participantId": "soccer_epl-leeds-united",
-          "side": "home",
-          "americanOdds": -224
-        },
-        {
-          "id": "d9b748c2294aa4a1c25edef3545c3dc1-h2h-2",
-          "label": "Draw",
-          "participantId": "soccer_epl-draw",
-          "side": "away",
-          "americanOdds": 350
-        }
-      ],
-      "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "d9b748c2294aa4a1c25edef3545c3dc1:MyBookie.ag:h2h"
       }
     },
     {
@@ -558,7 +462,7 @@
           "participantId": "soccer_epl-ipswich-town",
           "side": "away",
           "line": 1.5,
-          "americanOdds": -167
+          "americanOdds": -155
         },
         {
           "id": "d9b748c2294aa4a1c25edef3545c3dc1-spreads-1",
@@ -566,14 +470,50 @@
           "participantId": "soccer_epl-leeds-united",
           "side": "home",
           "line": -1.5,
-          "americanOdds": 120
+          "americanOdds": 117
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "d9b748c2294aa4a1c25edef3545c3dc1:MyBookie.ag:spreads"
+      }
+    },
+    {
+      "id": "dfaf905afe62b3d0dbfe1757da362f21-betmgm-h2h",
+      "gameId": "dfaf905afe62b3d0dbfe1757da362f21",
+      "leagueId": "soccer_epl",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "dfaf905afe62b3d0dbfe1757da362f21-h2h-0",
+          "label": "Brighton and Hove Albion",
+          "participantId": "soccer_epl-brighton-and-hove-albion",
+          "side": "away",
+          "americanOdds": 138
+        },
+        {
+          "id": "dfaf905afe62b3d0dbfe1757da362f21-h2h-1",
+          "label": "Nottingham Forest",
+          "participantId": "soccer_epl-nottingham-forest",
+          "side": "home",
+          "americanOdds": 175
+        },
+        {
+          "id": "dfaf905afe62b3d0dbfe1757da362f21-h2h-2",
+          "label": "Draw",
+          "participantId": "soccer_epl-draw",
+          "side": "away",
+          "americanOdds": 250
+        }
+      ],
+      "bookmaker": "BetMGM",
+      "lastUpdated": "2026-12-04T19:10:51Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "dfaf905afe62b3d0dbfe1757da362f21:BetMGM:h2h"
       }
     },
     {
@@ -588,57 +528,21 @@
           "label": "Over",
           "side": "over",
           "line": 2.5,
-          "americanOdds": -135
+          "americanOdds": -125
         },
         {
           "id": "dfaf905afe62b3d0dbfe1757da362f21-totals-1",
           "label": "Under",
           "side": "under",
           "line": 2.5,
-          "americanOdds": -105
+          "americanOdds": -110
         }
       ],
       "bookmaker": "BetMGM",
-      "lastUpdated": "2026-12-03T12:39:59Z",
+      "lastUpdated": "2026-12-04T19:10:51Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "dfaf905afe62b3d0dbfe1757da362f21:BetMGM:totals"
-      }
-    },
-    {
-      "id": "dfaf905afe62b3d0dbfe1757da362f21-mybookie-ag-h2h",
-      "gameId": "dfaf905afe62b3d0dbfe1757da362f21",
-      "leagueId": "soccer_epl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "dfaf905afe62b3d0dbfe1757da362f21-h2h-0",
-          "label": "Brighton and Hove Albion",
-          "participantId": "soccer_epl-brighton-and-hove-albion",
-          "side": "away",
-          "americanOdds": 142
-        },
-        {
-          "id": "dfaf905afe62b3d0dbfe1757da362f21-h2h-1",
-          "label": "Nottingham Forest",
-          "participantId": "soccer_epl-nottingham-forest",
-          "side": "home",
-          "americanOdds": 174
-        },
-        {
-          "id": "dfaf905afe62b3d0dbfe1757da362f21-h2h-2",
-          "label": "Draw",
-          "participantId": "soccer_epl-draw",
-          "side": "away",
-          "americanOdds": 230
-        }
-      ],
-      "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "dfaf905afe62b3d0dbfe1757da362f21:MyBookie.ag:h2h"
       }
     },
     {
@@ -654,7 +558,7 @@
           "participantId": "soccer_epl-brighton-and-hove-albion",
           "side": "away",
           "line": -0.5,
-          "americanOdds": 136
+          "americanOdds": 133
         },
         {
           "id": "dfaf905afe62b3d0dbfe1757da362f21-spreads-1",
@@ -662,14 +566,50 @@
           "participantId": "soccer_epl-nottingham-forest",
           "side": "home",
           "line": 0.5,
-          "americanOdds": -191
+          "americanOdds": -179
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "dfaf905afe62b3d0dbfe1757da362f21:MyBookie.ag:spreads"
+      }
+    },
+    {
+      "id": "0914c4bf6d6a0d17ddd946b34b4e8912-betmgm-h2h",
+      "gameId": "0914c4bf6d6a0d17ddd946b34b4e8912",
+      "leagueId": "soccer_epl",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "0914c4bf6d6a0d17ddd946b34b4e8912-h2h-0",
+          "label": "Brentford",
+          "participantId": "soccer_epl-brentford",
+          "side": "home",
+          "americanOdds": 210
+        },
+        {
+          "id": "0914c4bf6d6a0d17ddd946b34b4e8912-h2h-1",
+          "label": "Manchester City",
+          "participantId": "soccer_epl-manchester-city",
+          "side": "away",
+          "americanOdds": -102
+        },
+        {
+          "id": "0914c4bf6d6a0d17ddd946b34b4e8912-h2h-2",
+          "label": "Draw",
+          "participantId": "soccer_epl-draw",
+          "side": "away",
+          "americanOdds": 300
+        }
+      ],
+      "bookmaker": "BetMGM",
+      "lastUpdated": "2026-12-04T19:10:51Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "0914c4bf6d6a0d17ddd946b34b4e8912:BetMGM:h2h"
       }
     },
     {
@@ -695,46 +635,10 @@
         }
       ],
       "bookmaker": "BetMGM",
-      "lastUpdated": "2026-12-03T12:39:59Z",
+      "lastUpdated": "2026-12-04T19:10:51Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "0914c4bf6d6a0d17ddd946b34b4e8912:BetMGM:totals"
-      }
-    },
-    {
-      "id": "0914c4bf6d6a0d17ddd946b34b4e8912-mybookie-ag-h2h",
-      "gameId": "0914c4bf6d6a0d17ddd946b34b4e8912",
-      "leagueId": "soccer_epl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "0914c4bf6d6a0d17ddd946b34b4e8912-h2h-0",
-          "label": "Brentford",
-          "participantId": "soccer_epl-brentford",
-          "side": "home",
-          "americanOdds": 222
-        },
-        {
-          "id": "0914c4bf6d6a0d17ddd946b34b4e8912-h2h-1",
-          "label": "Manchester City",
-          "participantId": "soccer_epl-manchester-city",
-          "side": "away",
-          "americanOdds": -101
-        },
-        {
-          "id": "0914c4bf6d6a0d17ddd946b34b4e8912-h2h-2",
-          "label": "Draw",
-          "participantId": "soccer_epl-draw",
-          "side": "away",
-          "americanOdds": 275
-        }
-      ],
-      "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "0914c4bf6d6a0d17ddd946b34b4e8912:MyBookie.ag:h2h"
       }
     },
     {
@@ -750,7 +654,7 @@
           "participantId": "soccer_epl-brentford",
           "side": "home",
           "line": 0.5,
-          "americanOdds": -132
+          "americanOdds": -136
         },
         {
           "id": "0914c4bf6d6a0d17ddd946b34b4e8912-spreads-1",
@@ -758,14 +662,50 @@
           "participantId": "soccer_epl-manchester-city",
           "side": "away",
           "line": -0.5,
-          "americanOdds": -105
+          "americanOdds": -101
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "0914c4bf6d6a0d17ddd946b34b4e8912:MyBookie.ag:spreads"
+      }
+    },
+    {
+      "id": "b8725d38e30dcd0b3f19e689a65387d9-betmgm-h2h",
+      "gameId": "b8725d38e30dcd0b3f19e689a65387d9",
+      "leagueId": "soccer_epl",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "b8725d38e30dcd0b3f19e689a65387d9-h2h-0",
+          "label": "Everton",
+          "participantId": "soccer_epl-everton",
+          "side": "home",
+          "americanOdds": 130
+        },
+        {
+          "id": "b8725d38e30dcd0b3f19e689a65387d9-h2h-1",
+          "label": "Fulham",
+          "participantId": "soccer_epl-fulham",
+          "side": "away",
+          "americanOdds": 195
+        },
+        {
+          "id": "b8725d38e30dcd0b3f19e689a65387d9-h2h-2",
+          "label": "Draw",
+          "participantId": "soccer_epl-draw",
+          "side": "away",
+          "americanOdds": 250
+        }
+      ],
+      "bookmaker": "BetMGM",
+      "lastUpdated": "2026-12-04T19:10:51Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "b8725d38e30dcd0b3f19e689a65387d9:BetMGM:h2h"
       }
     },
     {
@@ -780,57 +720,21 @@
           "label": "Over",
           "side": "over",
           "line": 2.5,
-          "americanOdds": -112
+          "americanOdds": -110
         },
         {
           "id": "b8725d38e30dcd0b3f19e689a65387d9-totals-1",
           "label": "Under",
           "side": "under",
           "line": 2.5,
-          "americanOdds": -120
+          "americanOdds": -125
         }
       ],
       "bookmaker": "BetMGM",
-      "lastUpdated": "2026-12-03T12:39:59Z",
+      "lastUpdated": "2026-12-04T19:10:51Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "b8725d38e30dcd0b3f19e689a65387d9:BetMGM:totals"
-      }
-    },
-    {
-      "id": "b8725d38e30dcd0b3f19e689a65387d9-mybookie-ag-h2h",
-      "gameId": "b8725d38e30dcd0b3f19e689a65387d9",
-      "leagueId": "soccer_epl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "b8725d38e30dcd0b3f19e689a65387d9-h2h-0",
-          "label": "Everton",
-          "participantId": "soccer_epl-everton",
-          "side": "home",
-          "americanOdds": 133
-        },
-        {
-          "id": "b8725d38e30dcd0b3f19e689a65387d9-h2h-1",
-          "label": "Fulham",
-          "participantId": "soccer_epl-fulham",
-          "side": "away",
-          "americanOdds": 190
-        },
-        {
-          "id": "b8725d38e30dcd0b3f19e689a65387d9-h2h-2",
-          "label": "Draw",
-          "participantId": "soccer_epl-draw",
-          "side": "away",
-          "americanOdds": 226
-        }
-      ],
-      "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "b8725d38e30dcd0b3f19e689a65387d9:MyBookie.ag:h2h"
       }
     },
     {
@@ -858,10 +762,46 @@
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "b8725d38e30dcd0b3f19e689a65387d9:MyBookie.ag:spreads"
+      }
+    },
+    {
+      "id": "e6ead961d2200d2a81bb31c2e3e4b09b-betmgm-h2h",
+      "gameId": "e6ead961d2200d2a81bb31c2e3e4b09b",
+      "leagueId": "soccer_epl",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "e6ead961d2200d2a81bb31c2e3e4b09b-h2h-0",
+          "label": "Newcastle United",
+          "participantId": "soccer_epl-newcastle-united",
+          "side": "home",
+          "americanOdds": -130
+        },
+        {
+          "id": "e6ead961d2200d2a81bb31c2e3e4b09b-h2h-1",
+          "label": "Sunderland",
+          "participantId": "soccer_epl-sunderland",
+          "side": "away",
+          "americanOdds": 320
+        },
+        {
+          "id": "e6ead961d2200d2a81bb31c2e3e4b09b-h2h-2",
+          "label": "Draw",
+          "participantId": "soccer_epl-draw",
+          "side": "away",
+          "americanOdds": 290
+        }
+      ],
+      "bookmaker": "BetMGM",
+      "lastUpdated": "2026-12-04T19:10:51Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "e6ead961d2200d2a81bb31c2e3e4b09b:BetMGM:h2h"
       }
     },
     {
@@ -876,57 +816,21 @@
           "label": "Over",
           "side": "over",
           "line": 2.5,
-          "americanOdds": -135
+          "americanOdds": -125
         },
         {
           "id": "e6ead961d2200d2a81bb31c2e3e4b09b-totals-1",
           "label": "Under",
           "side": "under",
           "line": 2.5,
-          "americanOdds": -105
+          "americanOdds": -110
         }
       ],
       "bookmaker": "BetMGM",
-      "lastUpdated": "2026-12-03T12:39:59Z",
+      "lastUpdated": "2026-12-04T19:10:51Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "e6ead961d2200d2a81bb31c2e3e4b09b:BetMGM:totals"
-      }
-    },
-    {
-      "id": "e6ead961d2200d2a81bb31c2e3e4b09b-mybookie-ag-h2h",
-      "gameId": "e6ead961d2200d2a81bb31c2e3e4b09b",
-      "leagueId": "soccer_epl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "e6ead961d2200d2a81bb31c2e3e4b09b-h2h-0",
-          "label": "Newcastle United",
-          "participantId": "soccer_epl-newcastle-united",
-          "side": "home",
-          "americanOdds": -138
-        },
-        {
-          "id": "e6ead961d2200d2a81bb31c2e3e4b09b-h2h-1",
-          "label": "Sunderland",
-          "participantId": "soccer_epl-sunderland",
-          "side": "away",
-          "americanOdds": 330
-        },
-        {
-          "id": "e6ead961d2200d2a81bb31c2e3e4b09b-h2h-2",
-          "label": "Draw",
-          "participantId": "soccer_epl-draw",
-          "side": "away",
-          "americanOdds": 270
-        }
-      ],
-      "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "e6ead961d2200d2a81bb31c2e3e4b09b:MyBookie.ag:h2h"
       }
     },
     {
@@ -942,7 +846,7 @@
           "participantId": "soccer_epl-newcastle-united",
           "side": "home",
           "line": -0.5,
-          "americanOdds": -142
+          "americanOdds": -132
         },
         {
           "id": "e6ead961d2200d2a81bb31c2e3e4b09b-spreads-1",
@@ -950,14 +854,50 @@
           "participantId": "soccer_epl-sunderland",
           "side": "away",
           "line": 0.5,
-          "americanOdds": 102
+          "americanOdds": -105
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "e6ead961d2200d2a81bb31c2e3e4b09b:MyBookie.ag:spreads"
+      }
+    },
+    {
+      "id": "cd691e8b28d5b604d02299341205b52c-betmgm-h2h",
+      "gameId": "cd691e8b28d5b604d02299341205b52c",
+      "leagueId": "soccer_epl",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "cd691e8b28d5b604d02299341205b52c-h2h-0",
+          "label": "Arsenal",
+          "participantId": "soccer_epl-arsenal",
+          "side": "away",
+          "americanOdds": -105
+        },
+        {
+          "id": "cd691e8b28d5b604d02299341205b52c-h2h-1",
+          "label": "Tottenham Hotspur",
+          "participantId": "soccer_epl-tottenham-hotspur",
+          "side": "home",
+          "americanOdds": 260
+        },
+        {
+          "id": "cd691e8b28d5b604d02299341205b52c-h2h-2",
+          "label": "Draw",
+          "participantId": "soccer_epl-draw",
+          "side": "away",
+          "americanOdds": 260
+        }
+      ],
+      "bookmaker": "BetMGM",
+      "lastUpdated": "2026-12-04T19:10:51Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "cd691e8b28d5b604d02299341205b52c:BetMGM:h2h"
       }
     },
     {
@@ -972,57 +912,21 @@
           "label": "Over",
           "side": "over",
           "line": 2.5,
-          "americanOdds": -118
+          "americanOdds": -120
         },
         {
           "id": "cd691e8b28d5b604d02299341205b52c-totals-1",
           "label": "Under",
           "side": "under",
           "line": 2.5,
-          "americanOdds": -118
+          "americanOdds": -115
         }
       ],
       "bookmaker": "BetMGM",
-      "lastUpdated": "2026-12-03T12:39:59Z",
+      "lastUpdated": "2026-12-04T19:10:51Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "cd691e8b28d5b604d02299341205b52c:BetMGM:totals"
-      }
-    },
-    {
-      "id": "cd691e8b28d5b604d02299341205b52c-mybookie-ag-h2h",
-      "gameId": "cd691e8b28d5b604d02299341205b52c",
-      "leagueId": "soccer_epl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "cd691e8b28d5b604d02299341205b52c-h2h-0",
-          "label": "Arsenal",
-          "participantId": "soccer_epl-arsenal",
-          "side": "away",
-          "americanOdds": 102
-        },
-        {
-          "id": "cd691e8b28d5b604d02299341205b52c-h2h-1",
-          "label": "Tottenham Hotspur",
-          "participantId": "soccer_epl-tottenham-hotspur",
-          "side": "home",
-          "americanOdds": 246
-        },
-        {
-          "id": "cd691e8b28d5b604d02299341205b52c-h2h-2",
-          "label": "Draw",
-          "participantId": "soccer_epl-draw",
-          "side": "away",
-          "americanOdds": 236
-        }
-      ],
-      "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "cd691e8b28d5b604d02299341205b52c:MyBookie.ag:h2h"
       }
     },
     {
@@ -1038,7 +942,7 @@
           "participantId": "soccer_epl-arsenal",
           "side": "away",
           "line": -0.5,
-          "americanOdds": -101
+          "americanOdds": -112
         },
         {
           "id": "cd691e8b28d5b604d02299341205b52c-spreads-1",
@@ -1046,11 +950,11 @@
           "participantId": "soccer_epl-tottenham-hotspur",
           "side": "home",
           "line": 0.5,
-          "americanOdds": -136
+          "americanOdds": -123
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "cd691e8b28d5b604d02299341205b52c:MyBookie.ag:spreads"
@@ -1068,25 +972,25 @@
           "label": "Brentford",
           "participantId": "soccer_epl-brentford",
           "side": "away",
-          "americanOdds": 153
+          "americanOdds": 154
         },
         {
           "id": "801891db3ea7475f18fd0a6454759397-h2h-1",
           "label": "Fulham",
           "participantId": "soccer_epl-fulham",
           "side": "home",
-          "americanOdds": 152
+          "americanOdds": 153
         },
         {
           "id": "801891db3ea7475f18fd0a6454759397-h2h-2",
           "label": "Draw",
           "participantId": "soccer_epl-draw",
           "side": "away",
-          "americanOdds": 246
+          "americanOdds": 244
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "801891db3ea7475f18fd0a6454759397:MyBookie.ag:h2h"
@@ -1105,7 +1009,7 @@
           "participantId": "soccer_epl-brentford",
           "side": "away",
           "line": 0.5,
-          "americanOdds": -204
+          "americanOdds": -206
         },
         {
           "id": "801891db3ea7475f18fd0a6454759397-spreads-1",
@@ -1117,7 +1021,7 @@
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "801891db3ea7475f18fd0a6454759397:MyBookie.ag:spreads"
@@ -1146,7 +1050,7 @@
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "801891db3ea7475f18fd0a6454759397:MyBookie.ag:totals"
@@ -1164,25 +1068,25 @@
           "label": "Ipswich Town",
           "participantId": "soccer_epl-ipswich-town",
           "side": "home",
-          "americanOdds": 191
+          "americanOdds": 193
         },
         {
           "id": "719efb642d4e7a8c77f8eb9bd37e0039-h2h-1",
           "label": "Newcastle United",
           "participantId": "soccer_epl-newcastle-united",
           "side": "away",
-          "americanOdds": 119
+          "americanOdds": 118
         },
         {
           "id": "719efb642d4e7a8c77f8eb9bd37e0039-h2h-2",
           "label": "Draw",
           "participantId": "soccer_epl-draw",
           "side": "away",
-          "americanOdds": 260
+          "americanOdds": 255
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "719efb642d4e7a8c77f8eb9bd37e0039:MyBookie.ag:h2h"
@@ -1201,7 +1105,7 @@
           "participantId": "soccer_epl-ipswich-town",
           "side": "home",
           "line": 0.5,
-          "americanOdds": -159
+          "americanOdds": -158
         },
         {
           "id": "719efb642d4e7a8c77f8eb9bd37e0039-spreads-1",
@@ -1209,11 +1113,11 @@
           "participantId": "soccer_epl-newcastle-united",
           "side": "away",
           "line": -0.5,
-          "americanOdds": 115
+          "americanOdds": 114
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "719efb642d4e7a8c77f8eb9bd37e0039:MyBookie.ag:spreads"
@@ -1242,7 +1146,7 @@
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "719efb642d4e7a8c77f8eb9bd37e0039:MyBookie.ag:totals"
@@ -1278,7 +1182,7 @@
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "6531f078db2bf0b53d3ea3c067f0ea9d:MyBookie.ag:h2h"
@@ -1309,7 +1213,7 @@
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "6531f078db2bf0b53d3ea3c067f0ea9d:MyBookie.ag:spreads"
@@ -1338,7 +1242,7 @@
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "6531f078db2bf0b53d3ea3c067f0ea9d:MyBookie.ag:totals"
@@ -1356,7 +1260,7 @@
           "label": "Chelsea",
           "participantId": "soccer_epl-chelsea",
           "side": "away",
-          "americanOdds": 430
+          "americanOdds": 440
         },
         {
           "id": "6f104e29ae14ebba34d3b1059afbb51b-h2h-1",
@@ -1370,11 +1274,11 @@
           "label": "Draw",
           "participantId": "soccer_epl-draw",
           "side": "away",
-          "americanOdds": 370
+          "americanOdds": 360
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "6f104e29ae14ebba34d3b1059afbb51b:MyBookie.ag:h2h"
@@ -1405,7 +1309,7 @@
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "6f104e29ae14ebba34d3b1059afbb51b:MyBookie.ag:spreads"
@@ -1430,11 +1334,11 @@
           "label": "Under",
           "side": "under",
           "line": 3.5,
-          "americanOdds": -139
+          "americanOdds": -140
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "6f104e29ae14ebba34d3b1059afbb51b:MyBookie.ag:totals"
@@ -1452,14 +1356,14 @@
           "label": "Arsenal",
           "participantId": "soccer_epl-arsenal",
           "side": "home",
-          "americanOdds": -176
+          "americanOdds": -174
         },
         {
           "id": "2c8e89da011b4cea07b855999e1af51d-h2h-1",
           "label": "Bournemouth",
           "participantId": "soccer_epl-bournemouth",
           "side": "away",
-          "americanOdds": 420
+          "americanOdds": 410
         },
         {
           "id": "2c8e89da011b4cea07b855999e1af51d-h2h-2",
@@ -1470,7 +1374,7 @@
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "2c8e89da011b4cea07b855999e1af51d:MyBookie.ag:h2h"
@@ -1489,7 +1393,7 @@
           "participantId": "soccer_epl-arsenal",
           "side": "home",
           "line": -0.5,
-          "americanOdds": -179
+          "americanOdds": -177
         },
         {
           "id": "2c8e89da011b4cea07b855999e1af51d-spreads-1",
@@ -1497,11 +1401,11 @@
           "participantId": "soccer_epl-bournemouth",
           "side": "away",
           "line": 0.5,
-          "americanOdds": 128
+          "americanOdds": 127
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "2c8e89da011b4cea07b855999e1af51d:MyBookie.ag:spreads"
@@ -1530,7 +1434,7 @@
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "2c8e89da011b4cea07b855999e1af51d:MyBookie.ag:totals"
@@ -1548,25 +1452,25 @@
           "label": "Brighton and Hove Albion",
           "participantId": "soccer_epl-brighton-and-hove-albion",
           "side": "home",
-          "americanOdds": -166
+          "americanOdds": -162
         },
         {
           "id": "4ca33aecfb8b326b3972b8d72f3ee179-h2h-1",
           "label": "Everton",
           "participantId": "soccer_epl-everton",
           "side": "away",
-          "americanOdds": 390
+          "americanOdds": 380
         },
         {
           "id": "4ca33aecfb8b326b3972b8d72f3ee179-h2h-2",
           "label": "Draw",
           "participantId": "soccer_epl-draw",
           "side": "away",
-          "americanOdds": 300
+          "americanOdds": 295
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "4ca33aecfb8b326b3972b8d72f3ee179:MyBookie.ag:h2h"
@@ -1585,7 +1489,7 @@
           "participantId": "soccer_epl-brighton-and-hove-albion",
           "side": "home",
           "line": -0.5,
-          "americanOdds": -170
+          "americanOdds": -165
         },
         {
           "id": "4ca33aecfb8b326b3972b8d72f3ee179-spreads-1",
@@ -1593,11 +1497,11 @@
           "participantId": "soccer_epl-everton",
           "side": "away",
           "line": 0.5,
-          "americanOdds": 122
+          "americanOdds": 119
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "4ca33aecfb8b326b3972b8d72f3ee179:MyBookie.ag:spreads"
@@ -1626,7 +1530,7 @@
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "4ca33aecfb8b326b3972b8d72f3ee179:MyBookie.ag:totals"
@@ -1644,25 +1548,25 @@
           "label": "Nottingham Forest",
           "participantId": "soccer_epl-nottingham-forest",
           "side": "away",
-          "americanOdds": 130
+          "americanOdds": 132
         },
         {
           "id": "34d1c7380c6c304f12e434c3c87e430f-h2h-1",
           "label": "Sunderland",
           "participantId": "soccer_epl-sunderland",
           "side": "home",
-          "americanOdds": 199
+          "americanOdds": 200
         },
         {
           "id": "34d1c7380c6c304f12e434c3c87e430f-h2h-2",
           "label": "Draw",
           "participantId": "soccer_epl-draw",
           "side": "away",
-          "americanOdds": 220
+          "americanOdds": 216
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "34d1c7380c6c304f12e434c3c87e430f:MyBookie.ag:h2h"
@@ -1681,7 +1585,7 @@
           "participantId": "soccer_epl-nottingham-forest",
           "side": "away",
           "line": -0.5,
-          "americanOdds": 125
+          "americanOdds": 127
         },
         {
           "id": "34d1c7380c6c304f12e434c3c87e430f-spreads-1",
@@ -1689,11 +1593,11 @@
           "participantId": "soccer_epl-sunderland",
           "side": "home",
           "line": 0.5,
-          "americanOdds": -174
+          "americanOdds": -177
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "34d1c7380c6c304f12e434c3c87e430f:MyBookie.ag:spreads"
@@ -1711,18 +1615,18 @@
           "label": "Over",
           "side": "over",
           "line": 2.5,
-          "americanOdds": 103
+          "americanOdds": 107
         },
         {
           "id": "34d1c7380c6c304f12e434c3c87e430f-totals-1",
           "label": "Under",
           "side": "under",
           "line": 2.5,
-          "americanOdds": -142
+          "americanOdds": -148
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "34d1c7380c6c304f12e434c3c87e430f:MyBookie.ag:totals"
@@ -1740,25 +1644,25 @@
           "label": "Aston Villa",
           "participantId": "soccer_epl-aston-villa",
           "side": "away",
-          "americanOdds": -114
+          "americanOdds": -110
         },
         {
           "id": "df7807df6be2c01cc46b590122c1cd7c-h2h-1",
           "label": "Coventry City",
           "participantId": "soccer_epl-coventry-city",
           "side": "home",
-          "americanOdds": 255
+          "americanOdds": 250
         },
         {
           "id": "df7807df6be2c01cc46b590122c1cd7c-h2h-2",
           "label": "Draw",
           "participantId": "soccer_epl-draw",
           "side": "away",
-          "americanOdds": 275
+          "americanOdds": 270
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "df7807df6be2c01cc46b590122c1cd7c:MyBookie.ag:h2h"
@@ -1777,7 +1681,7 @@
           "participantId": "soccer_epl-aston-villa",
           "side": "away",
           "line": -0.5,
-          "americanOdds": -117
+          "americanOdds": -113
         },
         {
           "id": "df7807df6be2c01cc46b590122c1cd7c-spreads-1",
@@ -1785,11 +1689,11 @@
           "participantId": "soccer_epl-coventry-city",
           "side": "home",
           "line": 0.5,
-          "americanOdds": -118
+          "americanOdds": -122
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "df7807df6be2c01cc46b590122c1cd7c:MyBookie.ag:spreads"
@@ -1807,18 +1711,18 @@
           "label": "Over",
           "side": "over",
           "line": 2.5,
-          "americanOdds": -172
+          "americanOdds": -171
         },
         {
           "id": "df7807df6be2c01cc46b590122c1cd7c-totals-1",
           "label": "Under",
           "side": "under",
           "line": 2.5,
-          "americanOdds": 124
+          "americanOdds": 123
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "df7807df6be2c01cc46b590122c1cd7c:MyBookie.ag:totals"
@@ -1836,25 +1740,25 @@
           "label": "Crystal Palace",
           "participantId": "soccer_epl-crystal-palace",
           "side": "home",
-          "americanOdds": 224
+          "americanOdds": 210
         },
         {
           "id": "547d4be26857a5298eebdcb3e90b2ffa-h2h-1",
           "label": "Manchester United",
           "participantId": "soccer_epl-manchester-united",
           "side": "away",
-          "americanOdds": -101
+          "americanOdds": 106
         },
         {
           "id": "547d4be26857a5298eebdcb3e90b2ffa-h2h-2",
           "label": "Draw",
           "participantId": "soccer_epl-draw",
           "side": "away",
-          "americanOdds": 270
+          "americanOdds": 265
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "547d4be26857a5298eebdcb3e90b2ffa:MyBookie.ag:h2h"
@@ -1873,7 +1777,7 @@
           "participantId": "soccer_epl-crystal-palace",
           "side": "home",
           "line": 0.5,
-          "americanOdds": -132
+          "americanOdds": -141
         },
         {
           "id": "547d4be26857a5298eebdcb3e90b2ffa-spreads-1",
@@ -1881,11 +1785,11 @@
           "participantId": "soccer_epl-manchester-united",
           "side": "away",
           "line": -0.5,
-          "americanOdds": -104
+          "americanOdds": 102
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "547d4be26857a5298eebdcb3e90b2ffa:MyBookie.ag:spreads"
@@ -1903,18 +1807,18 @@
           "label": "Over",
           "side": "over",
           "line": 2.5,
-          "americanOdds": -175
+          "americanOdds": -180
         },
         {
           "id": "547d4be26857a5298eebdcb3e90b2ffa-totals-1",
           "label": "Under",
           "side": "under",
           "line": 2.5,
-          "americanOdds": 125
+          "americanOdds": 129
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "547d4be26857a5298eebdcb3e90b2ffa:MyBookie.ag:totals"
@@ -1932,25 +1836,25 @@
           "label": "Hull City",
           "participantId": "soccer_epl-hull-city",
           "side": "home",
-          "americanOdds": 370
+          "americanOdds": 360
         },
         {
           "id": "3687b7421ae896a7d4f204ac3a424207-h2h-1",
           "label": "Tottenham Hotspur",
           "participantId": "soccer_epl-tottenham-hotspur",
           "side": "away",
-          "americanOdds": -162
+          "americanOdds": -149
         },
         {
           "id": "3687b7421ae896a7d4f204ac3a424207-h2h-2",
           "label": "Draw",
           "participantId": "soccer_epl-draw",
           "side": "away",
-          "americanOdds": 300
+          "americanOdds": 280
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "3687b7421ae896a7d4f204ac3a424207:MyBookie.ag:h2h"
@@ -1969,7 +1873,7 @@
           "participantId": "soccer_epl-hull-city",
           "side": "home",
           "line": 0.5,
-          "americanOdds": 119
+          "americanOdds": 110
         },
         {
           "id": "3687b7421ae896a7d4f204ac3a424207-spreads-1",
@@ -1977,11 +1881,11 @@
           "participantId": "soccer_epl-tottenham-hotspur",
           "side": "away",
           "line": -0.5,
-          "americanOdds": -165
+          "americanOdds": -153
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "3687b7421ae896a7d4f204ac3a424207:MyBookie.ag:spreads"
@@ -1999,18 +1903,18 @@
           "label": "Over",
           "side": "over",
           "line": 2.5,
-          "americanOdds": -160
+          "americanOdds": -144
         },
         {
           "id": "3687b7421ae896a7d4f204ac3a424207-totals-1",
           "label": "Under",
           "side": "under",
           "line": 2.5,
-          "americanOdds": 115
+          "americanOdds": 104
         }
       ],
       "bookmaker": "MyBookie.ag",
-      "lastUpdated": "2026-12-03T12:39:43Z",
+      "lastUpdated": "2026-12-04T19:10:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "3687b7421ae896a7d4f204ac3a424207:MyBookie.ag:totals"
@@ -2019,8 +1923,8 @@
   ],
   "mode": "live",
   "provider": "the-odds-api-github-snapshot",
-  "fetchedAt": "2026-12-03T12:40:10.924Z",
-  "staleAt": "2026-12-04T18:40:10.924Z",
+  "fetchedAt": "2026-12-04T19:11:17.548Z",
+  "staleAt": "2026-12-06T01:11:17.548Z",
   "delayed": true,
   "warnings": [
     "Real provider snapshot — refreshed daily and on manual workflow runs, not in real time.",
