@@ -1,39 +1,6 @@
 {
   "data": [
     {
-      "id": "c7aff6bfea3ca1c4b177694977831b85",
-      "leagueId": "soccer_epl",
-      "startTime": "2026-12-01T20:00:00Z",
-      "status": "final",
-      "statusDetail": "Final",
-      "homeTeam": {
-        "id": "soccer_epl-coventry-city",
-        "leagueId": "soccer_epl",
-        "name": "Coventry City",
-        "shortName": "City",
-        "abbreviation": "CC"
-      },
-      "awayTeam": {
-        "id": "soccer_epl-ipswich-town",
-        "leagueId": "soccer_epl",
-        "name": "Ipswich Town",
-        "shortName": "Town",
-        "abbreviation": "IT"
-      },
-      "homeScore": {
-        "teamId": "soccer_epl-coventry-city",
-        "total": 2
-      },
-      "awayScore": {
-        "teamId": "soccer_epl-ipswich-town",
-        "total": 0
-      },
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "c7aff6bfea3ca1c4b177694977831b85"
-      }
-    },
-    {
       "id": "836ad618789e171f7357649ce8e62b49",
       "leagueId": "soccer_epl",
       "startTime": "2026-12-02T19:30:00Z",
@@ -334,7 +301,8 @@
       "id": "04d179c8e39e54b01cb2a4477a92b5f5",
       "leagueId": "soccer_epl",
       "startTime": "2026-12-05T12:30:00Z",
-      "status": "scheduled",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "soccer_epl-chelsea",
         "leagueId": "soccer_epl",
@@ -351,11 +319,11 @@
       },
       "homeScore": {
         "teamId": "soccer_epl-chelsea",
-        "total": null
+        "total": 3
       },
       "awayScore": {
         "teamId": "soccer_epl-liverpool",
-        "total": null
+        "total": 0
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -366,7 +334,8 @@
       "id": "c1b32a69a95876364c09e6c6fbae8a18",
       "leagueId": "soccer_epl",
       "startTime": "2026-12-05T15:00:00Z",
-      "status": "scheduled",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "soccer_epl-aston-villa",
         "leagueId": "soccer_epl",
@@ -383,11 +352,11 @@
       },
       "homeScore": {
         "teamId": "soccer_epl-aston-villa",
-        "total": null
+        "total": 3
       },
       "awayScore": {
         "teamId": "soccer_epl-crystal-palace",
-        "total": null
+        "total": 3
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -398,7 +367,8 @@
       "id": "88d35821624d281c227d9e8d6aa4e2b8",
       "leagueId": "soccer_epl",
       "startTime": "2026-12-05T15:00:00Z",
-      "status": "scheduled",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "soccer_epl-bournemouth",
         "leagueId": "soccer_epl",
@@ -415,11 +385,11 @@
       },
       "homeScore": {
         "teamId": "soccer_epl-bournemouth",
-        "total": null
+        "total": 0
       },
       "awayScore": {
         "teamId": "soccer_epl-hull-city",
-        "total": null
+        "total": 2
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -427,42 +397,11 @@
       }
     },
     {
-      "id": "fead8c029f933d58e55e0bd36236e87e",
-      "leagueId": "soccer_epl",
-      "startTime": "2026-12-05T15:00:00Z",
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "soccer_epl-manchester-united",
-        "leagueId": "soccer_epl",
-        "name": "Manchester United",
-        "shortName": "United",
-        "abbreviation": "MU"
-      },
-      "awayTeam": {
-        "id": "soccer_epl-coventry-city",
-        "leagueId": "soccer_epl",
-        "name": "Coventry City",
-        "shortName": "City",
-        "abbreviation": "CC"
-      },
-      "homeScore": {
-        "teamId": "soccer_epl-manchester-united",
-        "total": null
-      },
-      "awayScore": {
-        "teamId": "soccer_epl-coventry-city",
-        "total": null
-      },
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "fead8c029f933d58e55e0bd36236e87e"
-      }
-    },
-    {
       "id": "d9b748c2294aa4a1c25edef3545c3dc1",
       "leagueId": "soccer_epl",
       "startTime": "2026-12-05T15:00:00Z",
-      "status": "scheduled",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "soccer_epl-leeds-united",
         "leagueId": "soccer_epl",
@@ -479,11 +418,11 @@
       },
       "homeScore": {
         "teamId": "soccer_epl-leeds-united",
-        "total": null
+        "total": 2
       },
       "awayScore": {
         "teamId": "soccer_epl-ipswich-town",
-        "total": null
+        "total": 1
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -491,10 +430,43 @@
       }
     },
     {
+      "id": "fead8c029f933d58e55e0bd36236e87e",
+      "leagueId": "soccer_epl",
+      "startTime": "2026-12-05T16:35:00Z",
+      "status": "final",
+      "statusDetail": "Final",
+      "homeTeam": {
+        "id": "soccer_epl-manchester-united",
+        "leagueId": "soccer_epl",
+        "name": "Manchester United",
+        "shortName": "United",
+        "abbreviation": "MU"
+      },
+      "awayTeam": {
+        "id": "soccer_epl-coventry-city",
+        "leagueId": "soccer_epl",
+        "name": "Coventry City",
+        "shortName": "City",
+        "abbreviation": "CC"
+      },
+      "homeScore": {
+        "teamId": "soccer_epl-manchester-united",
+        "total": 3
+      },
+      "awayScore": {
+        "teamId": "soccer_epl-coventry-city",
+        "total": 1
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "fead8c029f933d58e55e0bd36236e87e"
+      }
+    },
+    {
       "id": "dfaf905afe62b3d0dbfe1757da362f21",
       "leagueId": "soccer_epl",
       "startTime": "2026-12-05T17:30:00Z",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "soccer_epl-nottingham-forest",
         "leagueId": "soccer_epl",
@@ -511,11 +483,11 @@
       },
       "homeScore": {
         "teamId": "soccer_epl-nottingham-forest",
-        "total": null
+        "total": 0
       },
       "awayScore": {
         "teamId": "soccer_epl-brighton-and-hove-albion",
-        "total": null
+        "total": 0
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -969,12 +941,140 @@
         "provider": "the-odds-api",
         "externalId": "3687b7421ae896a7d4f204ac3a424207"
       }
+    },
+    {
+      "id": "fc73f0c76cc7c7d2a4c371486578dddd",
+      "leagueId": "soccer_epl",
+      "startTime": "2026-12-19T12:30:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "soccer_epl-brentford",
+        "leagueId": "soccer_epl",
+        "name": "Brentford",
+        "shortName": "Brentford",
+        "abbreviation": "BRE"
+      },
+      "awayTeam": {
+        "id": "soccer_epl-newcastle-united",
+        "leagueId": "soccer_epl",
+        "name": "Newcastle United",
+        "shortName": "United",
+        "abbreviation": "NU"
+      },
+      "homeScore": {
+        "teamId": "soccer_epl-brentford",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "soccer_epl-newcastle-united",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "fc73f0c76cc7c7d2a4c371486578dddd"
+      }
+    },
+    {
+      "id": "f5e520d67f4c776f3b24ba967e835d4c",
+      "leagueId": "soccer_epl",
+      "startTime": "2026-12-19T15:00:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "soccer_epl-bournemouth",
+        "leagueId": "soccer_epl",
+        "name": "Bournemouth",
+        "shortName": "Bournemouth",
+        "abbreviation": "BOU"
+      },
+      "awayTeam": {
+        "id": "soccer_epl-coventry-city",
+        "leagueId": "soccer_epl",
+        "name": "Coventry City",
+        "shortName": "City",
+        "abbreviation": "CC"
+      },
+      "homeScore": {
+        "teamId": "soccer_epl-bournemouth",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "soccer_epl-coventry-city",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "f5e520d67f4c776f3b24ba967e835d4c"
+      }
+    },
+    {
+      "id": "66284619d2539becc21eabc92bcfdc67",
+      "leagueId": "soccer_epl",
+      "startTime": "2026-12-19T15:00:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "soccer_epl-leeds-united",
+        "leagueId": "soccer_epl",
+        "name": "Leeds United",
+        "shortName": "United",
+        "abbreviation": "LU"
+      },
+      "awayTeam": {
+        "id": "soccer_epl-fulham",
+        "leagueId": "soccer_epl",
+        "name": "Fulham",
+        "shortName": "Fulham",
+        "abbreviation": "FUL"
+      },
+      "homeScore": {
+        "teamId": "soccer_epl-leeds-united",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "soccer_epl-fulham",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "66284619d2539becc21eabc92bcfdc67"
+      }
+    },
+    {
+      "id": "071f9e0e91b0a046d4ea64ceb0634310",
+      "leagueId": "soccer_epl",
+      "startTime": "2026-12-19T15:00:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "soccer_epl-manchester-city",
+        "leagueId": "soccer_epl",
+        "name": "Manchester City",
+        "shortName": "City",
+        "abbreviation": "MC"
+      },
+      "awayTeam": {
+        "id": "soccer_epl-hull-city",
+        "leagueId": "soccer_epl",
+        "name": "Hull City",
+        "shortName": "City",
+        "abbreviation": "HC"
+      },
+      "homeScore": {
+        "teamId": "soccer_epl-manchester-city",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "soccer_epl-hull-city",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "071f9e0e91b0a046d4ea64ceb0634310"
+      }
     }
   ],
   "mode": "live",
   "provider": "the-odds-api-github-snapshot",
-  "fetchedAt": "2026-12-04T19:11:17.548Z",
-  "staleAt": "2026-12-06T01:11:17.548Z",
+  "fetchedAt": "2026-12-05T18:48:35.124Z",
+  "staleAt": "2026-12-07T00:48:35.124Z",
   "delayed": true,
   "warnings": [
     "Real provider snapshot — refreshed daily and on manual workflow runs, not in real time.",
