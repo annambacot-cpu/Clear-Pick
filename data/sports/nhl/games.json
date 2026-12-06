@@ -1,105 +1,6 @@
 {
   "data": [
     {
-      "id": "81a0c36038e6d89ebe4df0fcce190466",
-      "leagueId": "nhl",
-      "startTime": "2026-12-03T00:45:08Z",
-      "status": "final",
-      "statusDetail": "Final",
-      "homeTeam": {
-        "id": "nhl-montr-al-canadiens",
-        "leagueId": "nhl",
-        "name": "Montréal Canadiens",
-        "shortName": "Canadiens",
-        "abbreviation": "MC"
-      },
-      "awayTeam": {
-        "id": "nhl-tampa-bay-lightning",
-        "leagueId": "nhl",
-        "name": "Tampa Bay Lightning",
-        "shortName": "Lightning",
-        "abbreviation": "TBL"
-      },
-      "homeScore": {
-        "teamId": "nhl-montr-al-canadiens",
-        "total": 1
-      },
-      "awayScore": {
-        "teamId": "nhl-tampa-bay-lightning",
-        "total": 2
-      },
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "81a0c36038e6d89ebe4df0fcce190466"
-      }
-    },
-    {
-      "id": "8a7c76b3c978cbf6c99ae29602b9aae8",
-      "leagueId": "nhl",
-      "startTime": "2026-12-03T01:08:52Z",
-      "status": "final",
-      "statusDetail": "Final",
-      "homeTeam": {
-        "id": "nhl-st-louis-blues",
-        "leagueId": "nhl",
-        "name": "St Louis Blues",
-        "shortName": "Blues",
-        "abbreviation": "SLB"
-      },
-      "awayTeam": {
-        "id": "nhl-pittsburgh-penguins",
-        "leagueId": "nhl",
-        "name": "Pittsburgh Penguins",
-        "shortName": "Penguins",
-        "abbreviation": "PP"
-      },
-      "homeScore": {
-        "teamId": "nhl-st-louis-blues",
-        "total": 2
-      },
-      "awayScore": {
-        "teamId": "nhl-pittsburgh-penguins",
-        "total": 3
-      },
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "8a7c76b3c978cbf6c99ae29602b9aae8"
-      }
-    },
-    {
-      "id": "acc75cbc94e4d331aecc8fbaef409406",
-      "leagueId": "nhl",
-      "startTime": "2026-12-03T02:38:31Z",
-      "status": "final",
-      "statusDetail": "Final",
-      "homeTeam": {
-        "id": "nhl-utah-mammoth",
-        "leagueId": "nhl",
-        "name": "Utah Mammoth",
-        "shortName": "Mammoth",
-        "abbreviation": "UM"
-      },
-      "awayTeam": {
-        "id": "nhl-winnipeg-jets",
-        "leagueId": "nhl",
-        "name": "Winnipeg Jets",
-        "shortName": "Jets",
-        "abbreviation": "WJ"
-      },
-      "homeScore": {
-        "teamId": "nhl-utah-mammoth",
-        "total": 6
-      },
-      "awayScore": {
-        "teamId": "nhl-winnipeg-jets",
-        "total": 5
-      },
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "acc75cbc94e4d331aecc8fbaef409406"
-      }
-    },
-    {
       "id": "0375b6f5d1e52ad15dad40ecb78c8fa1",
       "leagueId": "nhl",
       "startTime": "2026-12-04T00:08:27Z",
@@ -631,7 +532,8 @@
       "id": "7ddbb0a2ef1564cbfd54e9ce2e535aab",
       "leagueId": "nhl",
       "startTime": "2026-12-05T18:08:25Z",
-      "status": "live",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "nhl-montr-al-canadiens",
         "leagueId": "nhl",
@@ -648,11 +550,11 @@
       },
       "homeScore": {
         "teamId": "nhl-montr-al-canadiens",
-        "total": 1
+        "total": 4
       },
       "awayScore": {
         "teamId": "nhl-florida-panthers",
-        "total": 1
+        "total": 2
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -663,7 +565,8 @@
       "id": "52ae2e941683c481406b9de58cd3baa3",
       "leagueId": "nhl",
       "startTime": "2026-12-05T18:08:32Z",
-      "status": "live",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "nhl-boston-bruins",
         "leagueId": "nhl",
@@ -680,11 +583,11 @@
       },
       "homeScore": {
         "teamId": "nhl-boston-bruins",
-        "total": 2
+        "total": 6
       },
       "awayScore": {
         "teamId": "nhl-detroit-red-wings",
-        "total": 1
+        "total": 3
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -694,8 +597,9 @@
     {
       "id": "6c174497d0013941d3e252f8a10d9ddf",
       "leagueId": "nhl",
-      "startTime": "2026-12-05T19:10:00Z",
-      "status": "scheduled",
+      "startTime": "2026-12-05T19:09:01Z",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "nhl-nashville-predators",
         "leagueId": "nhl",
@@ -712,11 +616,11 @@
       },
       "homeScore": {
         "teamId": "nhl-nashville-predators",
-        "total": null
+        "total": 1
       },
       "awayScore": {
         "teamId": "nhl-columbus-blue-jackets",
-        "total": null
+        "total": 2
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -726,8 +630,9 @@
     {
       "id": "e801bea2525f49ff468786f9e634ef23",
       "leagueId": "nhl",
-      "startTime": "2026-12-05T20:10:00Z",
-      "status": "scheduled",
+      "startTime": "2026-12-05T20:08:22Z",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "nhl-pittsburgh-penguins",
         "leagueId": "nhl",
@@ -744,11 +649,11 @@
       },
       "homeScore": {
         "teamId": "nhl-pittsburgh-penguins",
-        "total": null
+        "total": 4
       },
       "awayScore": {
         "teamId": "nhl-new-jersey-devils",
-        "total": null
+        "total": 7
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -758,8 +663,9 @@
     {
       "id": "67ab241d8f91e2f712554f3b544ebd0b",
       "leagueId": "nhl",
-      "startTime": "2026-12-05T20:40:00Z",
-      "status": "scheduled",
+      "startTime": "2026-12-05T20:38:38Z",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "nhl-calgary-flames",
         "leagueId": "nhl",
@@ -776,11 +682,11 @@
       },
       "homeScore": {
         "teamId": "nhl-calgary-flames",
-        "total": null
+        "total": 3
       },
       "awayScore": {
         "teamId": "nhl-washington-capitals",
-        "total": null
+        "total": 10
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -788,74 +694,11 @@
       }
     },
     {
-      "id": "b1ae067c63404367702432053e877779",
-      "leagueId": "nhl",
-      "startTime": "2026-12-06T00:00:00Z",
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "nhl-ottawa-senators",
-        "leagueId": "nhl",
-        "name": "Ottawa Senators",
-        "shortName": "Senators",
-        "abbreviation": "OS"
-      },
-      "awayTeam": {
-        "id": "nhl-tampa-bay-lightning",
-        "leagueId": "nhl",
-        "name": "Tampa Bay Lightning",
-        "shortName": "Lightning",
-        "abbreviation": "TBL"
-      },
-      "homeScore": {
-        "teamId": "nhl-ottawa-senators",
-        "total": null
-      },
-      "awayScore": {
-        "teamId": "nhl-tampa-bay-lightning",
-        "total": null
-      },
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "b1ae067c63404367702432053e877779"
-      }
-    },
-    {
-      "id": "61e8f0aa571c9388ce40cbe7af43b54b",
-      "leagueId": "nhl",
-      "startTime": "2026-12-06T00:10:00Z",
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "nhl-carolina-hurricanes",
-        "leagueId": "nhl",
-        "name": "Carolina Hurricanes",
-        "shortName": "Hurricanes",
-        "abbreviation": "CH"
-      },
-      "awayTeam": {
-        "id": "nhl-toronto-maple-leafs",
-        "leagueId": "nhl",
-        "name": "Toronto Maple Leafs",
-        "shortName": "Leafs",
-        "abbreviation": "TML"
-      },
-      "homeScore": {
-        "teamId": "nhl-carolina-hurricanes",
-        "total": null
-      },
-      "awayScore": {
-        "teamId": "nhl-toronto-maple-leafs",
-        "total": null
-      },
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "61e8f0aa571c9388ce40cbe7af43b54b"
-      }
-    },
-    {
       "id": "6d3f9778321f30aca5cbf1682c7967f5",
       "leagueId": "nhl",
-      "startTime": "2026-12-06T00:10:00Z",
-      "status": "scheduled",
+      "startTime": "2026-12-06T00:08:30Z",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "nhl-new-york-rangers",
         "leagueId": "nhl",
@@ -872,11 +715,11 @@
       },
       "homeScore": {
         "teamId": "nhl-new-york-rangers",
-        "total": null
+        "total": 3
       },
       "awayScore": {
         "teamId": "nhl-colorado-avalanche",
-        "total": null
+        "total": 4
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -884,10 +727,77 @@
       }
     },
     {
+      "id": "b1ae067c63404367702432053e877779",
+      "leagueId": "nhl",
+      "startTime": "2026-12-06T00:15:00Z",
+      "status": "final",
+      "statusDetail": "Final",
+      "homeTeam": {
+        "id": "nhl-ottawa-senators",
+        "leagueId": "nhl",
+        "name": "Ottawa Senators",
+        "shortName": "Senators",
+        "abbreviation": "OS"
+      },
+      "awayTeam": {
+        "id": "nhl-tampa-bay-lightning",
+        "leagueId": "nhl",
+        "name": "Tampa Bay Lightning",
+        "shortName": "Lightning",
+        "abbreviation": "TBL"
+      },
+      "homeScore": {
+        "teamId": "nhl-ottawa-senators",
+        "total": 4
+      },
+      "awayScore": {
+        "teamId": "nhl-tampa-bay-lightning",
+        "total": 0
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "b1ae067c63404367702432053e877779"
+      }
+    },
+    {
+      "id": "61e8f0aa571c9388ce40cbe7af43b54b",
+      "leagueId": "nhl",
+      "startTime": "2026-12-06T00:15:13Z",
+      "status": "final",
+      "statusDetail": "Final",
+      "homeTeam": {
+        "id": "nhl-carolina-hurricanes",
+        "leagueId": "nhl",
+        "name": "Carolina Hurricanes",
+        "shortName": "Hurricanes",
+        "abbreviation": "CH"
+      },
+      "awayTeam": {
+        "id": "nhl-toronto-maple-leafs",
+        "leagueId": "nhl",
+        "name": "Toronto Maple Leafs",
+        "shortName": "Leafs",
+        "abbreviation": "TML"
+      },
+      "homeScore": {
+        "teamId": "nhl-carolina-hurricanes",
+        "total": 4
+      },
+      "awayScore": {
+        "teamId": "nhl-toronto-maple-leafs",
+        "total": 3
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "61e8f0aa571c9388ce40cbe7af43b54b"
+      }
+    },
+    {
       "id": "04739240b7624d53dc2a21983d7f536b",
       "leagueId": "nhl",
-      "startTime": "2026-12-06T00:10:00Z",
-      "status": "scheduled",
+      "startTime": "2026-12-06T00:15:33Z",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "nhl-vegas-golden-knights",
         "leagueId": "nhl",
@@ -904,11 +814,11 @@
       },
       "homeScore": {
         "teamId": "nhl-vegas-golden-knights",
-        "total": null
+        "total": 3
       },
       "awayScore": {
         "teamId": "nhl-winnipeg-jets",
-        "total": null
+        "total": 2
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -918,8 +828,9 @@
     {
       "id": "445739ead4aa8b65c0b90c9f6d47b0c6",
       "leagueId": "nhl",
-      "startTime": "2026-12-06T01:10:00Z",
-      "status": "scheduled",
+      "startTime": "2026-12-06T01:08:51Z",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "nhl-minnesota-wild",
         "leagueId": "nhl",
@@ -936,11 +847,11 @@
       },
       "homeScore": {
         "teamId": "nhl-minnesota-wild",
-        "total": null
+        "total": 2
       },
       "awayScore": {
         "teamId": "nhl-philadelphia-flyers",
-        "total": null
+        "total": 1
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -948,42 +859,11 @@
       }
     },
     {
-      "id": "1b08f39f06abe1bee984e48e7724214d",
-      "leagueId": "nhl",
-      "startTime": "2026-12-06T03:10:00Z",
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "nhl-vancouver-canucks",
-        "leagueId": "nhl",
-        "name": "Vancouver Canucks",
-        "shortName": "Canucks",
-        "abbreviation": "VC"
-      },
-      "awayTeam": {
-        "id": "nhl-dallas-stars",
-        "leagueId": "nhl",
-        "name": "Dallas Stars",
-        "shortName": "Stars",
-        "abbreviation": "DS"
-      },
-      "homeScore": {
-        "teamId": "nhl-vancouver-canucks",
-        "total": null
-      },
-      "awayScore": {
-        "teamId": "nhl-dallas-stars",
-        "total": null
-      },
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "1b08f39f06abe1bee984e48e7724214d"
-      }
-    },
-    {
       "id": "4c584428a1d2fa3d88888188f308bf85",
       "leagueId": "nhl",
-      "startTime": "2026-12-06T03:10:00Z",
-      "status": "scheduled",
+      "startTime": "2026-12-06T03:09:05Z",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "nhl-los-angeles-kings",
         "leagueId": "nhl",
@@ -1000,15 +880,48 @@
       },
       "homeScore": {
         "teamId": "nhl-los-angeles-kings",
-        "total": null
+        "total": 4
       },
       "awayScore": {
         "teamId": "nhl-utah-mammoth",
-        "total": null
+        "total": 1
       },
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "4c584428a1d2fa3d88888188f308bf85"
+      }
+    },
+    {
+      "id": "1b08f39f06abe1bee984e48e7724214d",
+      "leagueId": "nhl",
+      "startTime": "2026-12-06T03:10:09Z",
+      "status": "final",
+      "statusDetail": "Final",
+      "homeTeam": {
+        "id": "nhl-vancouver-canucks",
+        "leagueId": "nhl",
+        "name": "Vancouver Canucks",
+        "shortName": "Canucks",
+        "abbreviation": "VC"
+      },
+      "awayTeam": {
+        "id": "nhl-dallas-stars",
+        "leagueId": "nhl",
+        "name": "Dallas Stars",
+        "shortName": "Stars",
+        "abbreviation": "DS"
+      },
+      "homeScore": {
+        "teamId": "nhl-vancouver-canucks",
+        "total": 2
+      },
+      "awayScore": {
+        "teamId": "nhl-dallas-stars",
+        "total": 5
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "1b08f39f06abe1bee984e48e7724214d"
       }
     },
     {
@@ -1202,12 +1115,140 @@
         "provider": "the-odds-api",
         "externalId": "cf6055f70698c0f9d6223f6a4dc1302e"
       }
+    },
+    {
+      "id": "c45695f1811358f446d3279241687219",
+      "leagueId": "nhl",
+      "startTime": "2026-12-07T18:10:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "nhl-new-york-islanders",
+        "leagueId": "nhl",
+        "name": "New York Islanders",
+        "shortName": "Islanders",
+        "abbreviation": "NYI"
+      },
+      "awayTeam": {
+        "id": "nhl-colorado-avalanche",
+        "leagueId": "nhl",
+        "name": "Colorado Avalanche",
+        "shortName": "Avalanche",
+        "abbreviation": "CA"
+      },
+      "homeScore": {
+        "teamId": "nhl-new-york-islanders",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "nhl-colorado-avalanche",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "c45695f1811358f446d3279241687219"
+      }
+    },
+    {
+      "id": "ff0a8c2b49b00276753ddd05aeb56f7e",
+      "leagueId": "nhl",
+      "startTime": "2026-12-08T00:10:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "nhl-tampa-bay-lightning",
+        "leagueId": "nhl",
+        "name": "Tampa Bay Lightning",
+        "shortName": "Lightning",
+        "abbreviation": "TBL"
+      },
+      "awayTeam": {
+        "id": "nhl-columbus-blue-jackets",
+        "leagueId": "nhl",
+        "name": "Columbus Blue Jackets",
+        "shortName": "Jackets",
+        "abbreviation": "CBJ"
+      },
+      "homeScore": {
+        "teamId": "nhl-tampa-bay-lightning",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "nhl-columbus-blue-jackets",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "ff0a8c2b49b00276753ddd05aeb56f7e"
+      }
+    },
+    {
+      "id": "9d93c623423eec36efdac5ce24a6d018",
+      "leagueId": "nhl",
+      "startTime": "2026-12-08T00:10:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "nhl-new-york-rangers",
+        "leagueId": "nhl",
+        "name": "New York Rangers",
+        "shortName": "Rangers",
+        "abbreviation": "NYR"
+      },
+      "awayTeam": {
+        "id": "nhl-new-jersey-devils",
+        "leagueId": "nhl",
+        "name": "New Jersey Devils",
+        "shortName": "Devils",
+        "abbreviation": "NJD"
+      },
+      "homeScore": {
+        "teamId": "nhl-new-york-rangers",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "nhl-new-jersey-devils",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "9d93c623423eec36efdac5ce24a6d018"
+      }
+    },
+    {
+      "id": "573d9b8ae3e2f618032243b97266ea81",
+      "leagueId": "nhl",
+      "startTime": "2026-12-08T02:10:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "nhl-vancouver-canucks",
+        "leagueId": "nhl",
+        "name": "Vancouver Canucks",
+        "shortName": "Canucks",
+        "abbreviation": "VC"
+      },
+      "awayTeam": {
+        "id": "nhl-washington-capitals",
+        "leagueId": "nhl",
+        "name": "Washington Capitals",
+        "shortName": "Capitals",
+        "abbreviation": "WC"
+      },
+      "homeScore": {
+        "teamId": "nhl-vancouver-canucks",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "nhl-washington-capitals",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "573d9b8ae3e2f618032243b97266ea81"
+      }
     }
   ],
   "mode": "live",
   "provider": "the-odds-api-github-snapshot",
-  "fetchedAt": "2026-12-05T18:48:35.124Z",
-  "staleAt": "2026-12-07T00:48:35.124Z",
+  "fetchedAt": "2026-12-06T18:45:18.018Z",
+  "staleAt": "2026-12-08T00:45:18.018Z",
   "delayed": true,
   "warnings": [
     "Real provider snapshot — refreshed daily and on manual workflow runs, not in real time.",
