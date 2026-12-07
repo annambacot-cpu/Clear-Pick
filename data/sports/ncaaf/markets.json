@@ -12,18 +12,18 @@
           "label": "Army Black Knights",
           "participantId": "ncaaf-army-black-knights",
           "side": "home",
-          "americanOdds": -112
+          "americanOdds": -110
         },
         {
           "id": "ea19c798fc1f9c5f8c38a3a60be9448f-h2h-1",
           "label": "Navy Midshipmen",
           "participantId": "ncaaf-navy-midshipmen",
           "side": "away",
-          "americanOdds": -108
+          "americanOdds": -110
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-06T18:44:46Z",
+      "lastUpdated": "2026-12-07T23:50:18Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "ea19c798fc1f9c5f8c38a3a60be9448f:DraftKings:h2h"
@@ -41,20 +41,20 @@
           "label": "Army Black Knights",
           "participantId": "ncaaf-army-black-knights",
           "side": "home",
-          "line": -1.5,
-          "americanOdds": -102
+          "line": 1.5,
+          "americanOdds": -120
         },
         {
           "id": "ea19c798fc1f9c5f8c38a3a60be9448f-spreads-1",
           "label": "Navy Midshipmen",
           "participantId": "ncaaf-navy-midshipmen",
           "side": "away",
-          "line": 1.5,
-          "americanOdds": -118
+          "line": -1.5,
+          "americanOdds": 100
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-06T18:44:46Z",
+      "lastUpdated": "2026-12-07T23:50:18Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "ea19c798fc1f9c5f8c38a3a60be9448f:DraftKings:spreads"
@@ -71,22 +71,467 @@
           "id": "ea19c798fc1f9c5f8c38a3a60be9448f-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 38.5,
-          "americanOdds": 100
+          "line": 37.5,
+          "americanOdds": -102
         },
         {
           "id": "ea19c798fc1f9c5f8c38a3a60be9448f-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 38.5,
-          "americanOdds": -120
+          "line": 37.5,
+          "americanOdds": -118
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-06T18:44:46Z",
+      "lastUpdated": "2026-12-07T23:50:18Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "ea19c798fc1f9c5f8c38a3a60be9448f:DraftKings:totals"
+      }
+    },
+    {
+      "id": "2b9c57781640f89a366cb84deb8ca152-fanduel-h2h",
+      "gameId": "2b9c57781640f89a366cb84deb8ca152",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "2b9c57781640f89a366cb84deb8ca152-h2h-0",
+          "label": "Kennesaw State Owls",
+          "participantId": "ncaaf-kennesaw-state-owls",
+          "side": "away",
+          "americanOdds": 230
+        },
+        {
+          "id": "2b9c57781640f89a366cb84deb8ca152-h2h-1",
+          "label": "Tulsa Golden Hurricane",
+          "participantId": "ncaaf-tulsa-golden-hurricane",
+          "side": "home",
+          "americanOdds": -285
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "2b9c57781640f89a366cb84deb8ca152:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "2b9c57781640f89a366cb84deb8ca152-fanduel-spreads",
+      "gameId": "2b9c57781640f89a366cb84deb8ca152",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "2b9c57781640f89a366cb84deb8ca152-spreads-0",
+          "label": "Kennesaw State Owls",
+          "participantId": "ncaaf-kennesaw-state-owls",
+          "side": "away",
+          "line": 6.5,
+          "americanOdds": 104
+        },
+        {
+          "id": "2b9c57781640f89a366cb84deb8ca152-spreads-1",
+          "label": "Tulsa Golden Hurricane",
+          "participantId": "ncaaf-tulsa-golden-hurricane",
+          "side": "home",
+          "line": -6.5,
+          "americanOdds": -124
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "2b9c57781640f89a366cb84deb8ca152:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "2b9c57781640f89a366cb84deb8ca152-fanduel-totals",
+      "gameId": "2b9c57781640f89a366cb84deb8ca152",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "2b9c57781640f89a366cb84deb8ca152-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 52.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "2b9c57781640f89a366cb84deb8ca152-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 52.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "2b9c57781640f89a366cb84deb8ca152:FanDuel:totals"
+      }
+    },
+    {
+      "id": "8530fca72fafd8feddc42d15f3300f63-fanduel-h2h",
+      "gameId": "8530fca72fafd8feddc42d15f3300f63",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "8530fca72fafd8feddc42d15f3300f63-h2h-0",
+          "label": "Buffalo Bulls",
+          "participantId": "ncaaf-buffalo-bulls",
+          "side": "home",
+          "americanOdds": 290
+        },
+        {
+          "id": "8530fca72fafd8feddc42d15f3300f63-h2h-1",
+          "label": "North Texas Mean Green",
+          "participantId": "ncaaf-north-texas-mean-green",
+          "side": "away",
+          "americanOdds": -385
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "8530fca72fafd8feddc42d15f3300f63:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "8530fca72fafd8feddc42d15f3300f63-fanduel-spreads",
+      "gameId": "8530fca72fafd8feddc42d15f3300f63",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "8530fca72fafd8feddc42d15f3300f63-spreads-0",
+          "label": "Buffalo Bulls",
+          "participantId": "ncaaf-buffalo-bulls",
+          "side": "home",
+          "line": 10.5,
+          "americanOdds": -114
+        },
+        {
+          "id": "8530fca72fafd8feddc42d15f3300f63-spreads-1",
+          "label": "North Texas Mean Green",
+          "participantId": "ncaaf-north-texas-mean-green",
+          "side": "away",
+          "line": -10.5,
+          "americanOdds": -106
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "8530fca72fafd8feddc42d15f3300f63:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "8530fca72fafd8feddc42d15f3300f63-fanduel-totals",
+      "gameId": "8530fca72fafd8feddc42d15f3300f63",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "8530fca72fafd8feddc42d15f3300f63-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 57.5,
+          "americanOdds": -114
+        },
+        {
+          "id": "8530fca72fafd8feddc42d15f3300f63-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 57.5,
+          "americanOdds": -106
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "8530fca72fafd8feddc42d15f3300f63:FanDuel:totals"
+      }
+    },
+    {
+      "id": "9f52fe1752290861f138520867512ec2-fanduel-h2h",
+      "gameId": "9f52fe1752290861f138520867512ec2",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "9f52fe1752290861f138520867512ec2-h2h-0",
+          "label": "Fresno State Bulldogs",
+          "participantId": "ncaaf-fresno-state-bulldogs",
+          "side": "away",
+          "americanOdds": -205
+        },
+        {
+          "id": "9f52fe1752290861f138520867512ec2-h2h-1",
+          "label": "South Alabama Jaguars",
+          "participantId": "ncaaf-south-alabama-jaguars",
+          "side": "home",
+          "americanOdds": 168
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "9f52fe1752290861f138520867512ec2:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "9f52fe1752290861f138520867512ec2-fanduel-spreads",
+      "gameId": "9f52fe1752290861f138520867512ec2",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "9f52fe1752290861f138520867512ec2-spreads-0",
+          "label": "Fresno State Bulldogs",
+          "participantId": "ncaaf-fresno-state-bulldogs",
+          "side": "away",
+          "line": -5.5,
+          "americanOdds": -115
+        },
+        {
+          "id": "9f52fe1752290861f138520867512ec2-spreads-1",
+          "label": "South Alabama Jaguars",
+          "participantId": "ncaaf-south-alabama-jaguars",
+          "side": "home",
+          "line": 5.5,
+          "americanOdds": -105
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "9f52fe1752290861f138520867512ec2:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "9f52fe1752290861f138520867512ec2-fanduel-totals",
+      "gameId": "9f52fe1752290861f138520867512ec2",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "9f52fe1752290861f138520867512ec2-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 55.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "9f52fe1752290861f138520867512ec2-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 55.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "9f52fe1752290861f138520867512ec2:FanDuel:totals"
+      }
+    },
+    {
+      "id": "bb3628c3e954ea7dfbb3b4469b7a1259-fanduel-h2h",
+      "gameId": "bb3628c3e954ea7dfbb3b4469b7a1259",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "bb3628c3e954ea7dfbb3b4469b7a1259-h2h-0",
+          "label": "Florida Atlantic Owls",
+          "participantId": "ncaaf-florida-atlantic-owls",
+          "side": "home",
+          "americanOdds": 120
+        },
+        {
+          "id": "bb3628c3e954ea7dfbb3b4469b7a1259-h2h-1",
+          "label": "UConn Huskies",
+          "participantId": "ncaaf-uconn-huskies",
+          "side": "away",
+          "americanOdds": -142
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "bb3628c3e954ea7dfbb3b4469b7a1259:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "bb3628c3e954ea7dfbb3b4469b7a1259-fanduel-spreads",
+      "gameId": "bb3628c3e954ea7dfbb3b4469b7a1259",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "bb3628c3e954ea7dfbb3b4469b7a1259-spreads-0",
+          "label": "Florida Atlantic Owls",
+          "participantId": "ncaaf-florida-atlantic-owls",
+          "side": "home",
+          "line": 3.5,
+          "americanOdds": -124
+        },
+        {
+          "id": "bb3628c3e954ea7dfbb3b4469b7a1259-spreads-1",
+          "label": "UConn Huskies",
+          "participantId": "ncaaf-uconn-huskies",
+          "side": "away",
+          "line": -3.5,
+          "americanOdds": 104
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "bb3628c3e954ea7dfbb3b4469b7a1259:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "bb3628c3e954ea7dfbb3b4469b7a1259-fanduel-totals",
+      "gameId": "bb3628c3e954ea7dfbb3b4469b7a1259",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "bb3628c3e954ea7dfbb3b4469b7a1259-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 65.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "bb3628c3e954ea7dfbb3b4469b7a1259-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 65.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "bb3628c3e954ea7dfbb3b4469b7a1259:FanDuel:totals"
+      }
+    },
+    {
+      "id": "8e52a80ab735764d2b74aa0eeeac9978-fanduel-h2h",
+      "gameId": "8e52a80ab735764d2b74aa0eeeac9978",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "8e52a80ab735764d2b74aa0eeeac9978-h2h-0",
+          "label": "Alabama Crimson Tide",
+          "participantId": "ncaaf-alabama-crimson-tide",
+          "side": "home",
+          "americanOdds": -385
+        },
+        {
+          "id": "8e52a80ab735764d2b74aa0eeeac9978-h2h-1",
+          "label": "Cincinnati Bearcats",
+          "participantId": "ncaaf-cincinnati-bearcats",
+          "side": "away",
+          "americanOdds": 310
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "8e52a80ab735764d2b74aa0eeeac9978:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "8e52a80ab735764d2b74aa0eeeac9978-fanduel-spreads",
+      "gameId": "8e52a80ab735764d2b74aa0eeeac9978",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "8e52a80ab735764d2b74aa0eeeac9978-spreads-0",
+          "label": "Alabama Crimson Tide",
+          "participantId": "ncaaf-alabama-crimson-tide",
+          "side": "home",
+          "line": -10.5,
+          "americanOdds": -115
+        },
+        {
+          "id": "8e52a80ab735764d2b74aa0eeeac9978-spreads-1",
+          "label": "Cincinnati Bearcats",
+          "participantId": "ncaaf-cincinnati-bearcats",
+          "side": "away",
+          "line": 10.5,
+          "americanOdds": -105
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "8e52a80ab735764d2b74aa0eeeac9978:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "8e52a80ab735764d2b74aa0eeeac9978-fanduel-totals",
+      "gameId": "8e52a80ab735764d2b74aa0eeeac9978",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "8e52a80ab735764d2b74aa0eeeac9978-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 54.5,
+          "americanOdds": -115
+        },
+        {
+          "id": "8e52a80ab735764d2b74aa0eeeac9978-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 54.5,
+          "americanOdds": -105
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "8e52a80ab735764d2b74aa0eeeac9978:FanDuel:totals"
       }
     },
     {
@@ -101,18 +546,18 @@
           "label": "BYU Cougars",
           "participantId": "ncaaf-byu-cougars",
           "side": "home",
-          "americanOdds": 126
+          "americanOdds": -128
         },
         {
           "id": "3a3e2a092374bb4b00bc443f3feb8abc-h2h-1",
           "label": "Indiana Hoosiers",
           "participantId": "ncaaf-indiana-hoosiers",
           "side": "away",
-          "americanOdds": -150
+          "americanOdds": 106
         }
       ],
       "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-06T18:45:16Z",
+      "lastUpdated": "2026-12-07T23:51:41Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "3a3e2a092374bb4b00bc443f3feb8abc:FanDuel:h2h"
@@ -130,20 +575,20 @@
           "label": "BYU Cougars",
           "participantId": "ncaaf-byu-cougars",
           "side": "home",
-          "line": 2.5,
-          "americanOdds": 100
+          "line": -1.5,
+          "americanOdds": -115
         },
         {
           "id": "3a3e2a092374bb4b00bc443f3feb8abc-spreads-1",
           "label": "Indiana Hoosiers",
           "participantId": "ncaaf-indiana-hoosiers",
           "side": "away",
-          "line": -2.5,
-          "americanOdds": -120
+          "line": 1.5,
+          "americanOdds": -105
         }
       ],
       "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-06T18:45:16Z",
+      "lastUpdated": "2026-12-07T23:51:41Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "3a3e2a092374bb4b00bc443f3feb8abc:FanDuel:spreads"
@@ -160,22 +605,200 @@
           "id": "3a3e2a092374bb4b00bc443f3feb8abc-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 42.5,
-          "americanOdds": -104
+          "line": 43.5,
+          "americanOdds": -106
         },
         {
           "id": "3a3e2a092374bb4b00bc443f3feb8abc-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 42.5,
-          "americanOdds": -116
+          "line": 43.5,
+          "americanOdds": -114
         }
       ],
       "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-06T18:45:16Z",
+      "lastUpdated": "2026-12-07T23:51:41Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "3a3e2a092374bb4b00bc443f3feb8abc:FanDuel:totals"
+      }
+    },
+    {
+      "id": "d94a023332980f94da087d07618884ff-fanduel-h2h",
+      "gameId": "d94a023332980f94da087d07618884ff",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "d94a023332980f94da087d07618884ff-h2h-0",
+          "label": "Iowa Hawkeyes",
+          "participantId": "ncaaf-iowa-hawkeyes",
+          "side": "away",
+          "americanOdds": 164
+        },
+        {
+          "id": "d94a023332980f94da087d07618884ff-h2h-1",
+          "label": "Tennessee Volunteers",
+          "participantId": "ncaaf-tennessee-volunteers",
+          "side": "home",
+          "americanOdds": -200
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "d94a023332980f94da087d07618884ff:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "d94a023332980f94da087d07618884ff-fanduel-spreads",
+      "gameId": "d94a023332980f94da087d07618884ff",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "d94a023332980f94da087d07618884ff-spreads-0",
+          "label": "Iowa Hawkeyes",
+          "participantId": "ncaaf-iowa-hawkeyes",
+          "side": "away",
+          "line": 3.5,
+          "americanOdds": -106
+        },
+        {
+          "id": "d94a023332980f94da087d07618884ff-spreads-1",
+          "label": "Tennessee Volunteers",
+          "participantId": "ncaaf-tennessee-volunteers",
+          "side": "home",
+          "line": -3.5,
+          "americanOdds": -114
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "d94a023332980f94da087d07618884ff:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "d94a023332980f94da087d07618884ff-fanduel-totals",
+      "gameId": "d94a023332980f94da087d07618884ff",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "d94a023332980f94da087d07618884ff-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 36.5,
+          "americanOdds": -115
+        },
+        {
+          "id": "d94a023332980f94da087d07618884ff-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 36.5,
+          "americanOdds": -105
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "d94a023332980f94da087d07618884ff:FanDuel:totals"
+      }
+    },
+    {
+      "id": "72454370ae4133ce910736bd79a3035c-fanduel-h2h",
+      "gameId": "72454370ae4133ce910736bd79a3035c",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "72454370ae4133ce910736bd79a3035c-h2h-0",
+          "label": "Boise State Broncos",
+          "participantId": "ncaaf-boise-state-broncos",
+          "side": "away",
+          "americanOdds": 810
+        },
+        {
+          "id": "72454370ae4133ce910736bd79a3035c-h2h-1",
+          "label": "Texas Longhorns",
+          "participantId": "ncaaf-texas-longhorns",
+          "side": "home",
+          "americanOdds": -1400
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "72454370ae4133ce910736bd79a3035c:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "72454370ae4133ce910736bd79a3035c-fanduel-spreads",
+      "gameId": "72454370ae4133ce910736bd79a3035c",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "72454370ae4133ce910736bd79a3035c-spreads-0",
+          "label": "Boise State Broncos",
+          "participantId": "ncaaf-boise-state-broncos",
+          "side": "away",
+          "line": 20.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "72454370ae4133ce910736bd79a3035c-spreads-1",
+          "label": "Texas Longhorns",
+          "participantId": "ncaaf-texas-longhorns",
+          "side": "home",
+          "line": -20.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "72454370ae4133ce910736bd79a3035c:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "72454370ae4133ce910736bd79a3035c-fanduel-totals",
+      "gameId": "72454370ae4133ce910736bd79a3035c",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "72454370ae4133ce910736bd79a3035c-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 51.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "72454370ae4133ce910736bd79a3035c-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 51.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "72454370ae4133ce910736bd79a3035c:FanDuel:totals"
       }
     },
     {
@@ -190,18 +813,18 @@
           "label": "Miami Hurricanes",
           "participantId": "ncaaf-miami-hurricanes",
           "side": "home",
-          "americanOdds": -245
+          "americanOdds": -250
         },
         {
           "id": "caa5491e80a29e45e2c769070ec1c5eb-h2h-1",
           "label": "Texas Tech Red Raiders",
           "participantId": "ncaaf-texas-tech-red-raiders",
           "side": "away",
-          "americanOdds": 200
+          "americanOdds": 205
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-06T18:44:46Z",
+      "lastUpdated": "2026-12-07T23:50:19Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "caa5491e80a29e45e2c769070ec1c5eb:DraftKings:h2h"
@@ -232,7 +855,7 @@
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-06T18:44:46Z",
+      "lastUpdated": "2026-12-07T23:50:19Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "caa5491e80a29e45e2c769070ec1c5eb:DraftKings:spreads"
@@ -250,199 +873,199 @@
           "label": "Over",
           "side": "over",
           "line": 64.5,
-          "americanOdds": -110
+          "americanOdds": -108
         },
         {
           "id": "caa5491e80a29e45e2c769070ec1c5eb-totals-1",
           "label": "Under",
           "side": "under",
           "line": 64.5,
-          "americanOdds": -110
+          "americanOdds": -112
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-06T18:44:46Z",
+      "lastUpdated": "2026-12-07T23:50:19Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "caa5491e80a29e45e2c769070ec1c5eb:DraftKings:totals"
       }
     },
     {
-      "id": "d94a023332980f94da087d07618884ff-fanduel-h2h",
-      "gameId": "d94a023332980f94da087d07618884ff",
+      "id": "8bf72d4cb8d7d39f79e05702829dedd9-fanduel-h2h",
+      "gameId": "8bf72d4cb8d7d39f79e05702829dedd9",
       "leagueId": "ncaaf",
       "type": "winner",
       "label": "Game winner",
       "selections": [
         {
-          "id": "d94a023332980f94da087d07618884ff-h2h-0",
-          "label": "Iowa Hawkeyes",
-          "participantId": "ncaaf-iowa-hawkeyes",
+          "id": "8bf72d4cb8d7d39f79e05702829dedd9-h2h-0",
+          "label": "Appalachian State Mountaineers",
+          "participantId": "ncaaf-appalachian-state-mountaineers",
           "side": "away",
-          "americanOdds": 215
+          "americanOdds": -166
         },
         {
-          "id": "d94a023332980f94da087d07618884ff-h2h-1",
-          "label": "Tennessee Volunteers",
-          "participantId": "ncaaf-tennessee-volunteers",
+          "id": "8bf72d4cb8d7d39f79e05702829dedd9-h2h-1",
+          "label": "Middle Tennessee Blue Raiders",
+          "participantId": "ncaaf-middle-tennessee-blue-raiders",
           "side": "home",
-          "americanOdds": -265
+          "americanOdds": 140
         }
       ],
       "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-06T18:45:16Z",
+      "lastUpdated": "2026-12-07T23:51:41Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "d94a023332980f94da087d07618884ff:FanDuel:h2h"
+        "externalId": "8bf72d4cb8d7d39f79e05702829dedd9:FanDuel:h2h"
       }
     },
     {
-      "id": "d94a023332980f94da087d07618884ff-fanduel-spreads",
-      "gameId": "d94a023332980f94da087d07618884ff",
+      "id": "8bf72d4cb8d7d39f79e05702829dedd9-fanduel-spreads",
+      "gameId": "8bf72d4cb8d7d39f79e05702829dedd9",
       "leagueId": "ncaaf",
       "type": "spread",
       "label": "Point spread",
       "selections": [
         {
-          "id": "d94a023332980f94da087d07618884ff-spreads-0",
-          "label": "Iowa Hawkeyes",
-          "participantId": "ncaaf-iowa-hawkeyes",
+          "id": "8bf72d4cb8d7d39f79e05702829dedd9-spreads-0",
+          "label": "Appalachian State Mountaineers",
+          "participantId": "ncaaf-appalachian-state-mountaineers",
           "side": "away",
-          "line": 6.5,
-          "americanOdds": -110
-        },
-        {
-          "id": "d94a023332980f94da087d07618884ff-spreads-1",
-          "label": "Tennessee Volunteers",
-          "participantId": "ncaaf-tennessee-volunteers",
-          "side": "home",
-          "line": -6.5,
-          "americanOdds": -110
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-06T18:45:16Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "d94a023332980f94da087d07618884ff:FanDuel:spreads"
-      }
-    },
-    {
-      "id": "d94a023332980f94da087d07618884ff-fanduel-totals",
-      "gameId": "d94a023332980f94da087d07618884ff",
-      "leagueId": "ncaaf",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "d94a023332980f94da087d07618884ff-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 37.5,
-          "americanOdds": -114
-        },
-        {
-          "id": "d94a023332980f94da087d07618884ff-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 37.5,
+          "line": -3.5,
           "americanOdds": -106
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-06T18:45:16Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "d94a023332980f94da087d07618884ff:FanDuel:totals"
-      }
-    },
-    {
-      "id": "72454370ae4133ce910736bd79a3035c-fanduel-h2h",
-      "gameId": "72454370ae4133ce910736bd79a3035c",
-      "leagueId": "ncaaf",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "72454370ae4133ce910736bd79a3035c-h2h-0",
-          "label": "Boise State Broncos",
-          "participantId": "ncaaf-boise-state-broncos",
-          "side": "away",
-          "americanOdds": 1000
         },
         {
-          "id": "72454370ae4133ce910736bd79a3035c-h2h-1",
-          "label": "Texas Longhorns",
-          "participantId": "ncaaf-texas-longhorns",
+          "id": "8bf72d4cb8d7d39f79e05702829dedd9-spreads-1",
+          "label": "Middle Tennessee Blue Raiders",
+          "participantId": "ncaaf-middle-tennessee-blue-raiders",
           "side": "home",
-          "americanOdds": -2000
+          "line": 3.5,
+          "americanOdds": -114
         }
       ],
       "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-06T18:45:16Z",
+      "lastUpdated": "2026-12-07T23:51:41Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "72454370ae4133ce910736bd79a3035c:FanDuel:h2h"
+        "externalId": "8bf72d4cb8d7d39f79e05702829dedd9:FanDuel:spreads"
       }
     },
     {
-      "id": "72454370ae4133ce910736bd79a3035c-fanduel-spreads",
-      "gameId": "72454370ae4133ce910736bd79a3035c",
-      "leagueId": "ncaaf",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "72454370ae4133ce910736bd79a3035c-spreads-0",
-          "label": "Boise State Broncos",
-          "participantId": "ncaaf-boise-state-broncos",
-          "side": "away",
-          "line": 20.5,
-          "americanOdds": 102
-        },
-        {
-          "id": "72454370ae4133ce910736bd79a3035c-spreads-1",
-          "label": "Texas Longhorns",
-          "participantId": "ncaaf-texas-longhorns",
-          "side": "home",
-          "line": -20.5,
-          "americanOdds": -122
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-06T18:45:16Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "72454370ae4133ce910736bd79a3035c:FanDuel:spreads"
-      }
-    },
-    {
-      "id": "72454370ae4133ce910736bd79a3035c-fanduel-totals",
-      "gameId": "72454370ae4133ce910736bd79a3035c",
+      "id": "8bf72d4cb8d7d39f79e05702829dedd9-fanduel-totals",
+      "gameId": "8bf72d4cb8d7d39f79e05702829dedd9",
       "leagueId": "ncaaf",
       "type": "total",
       "label": "Game total",
       "selections": [
         {
-          "id": "72454370ae4133ce910736bd79a3035c-totals-0",
+          "id": "8bf72d4cb8d7d39f79e05702829dedd9-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 51.5,
-          "americanOdds": -115
+          "line": 52.5,
+          "americanOdds": -110
         },
         {
-          "id": "72454370ae4133ce910736bd79a3035c-totals-1",
+          "id": "8bf72d4cb8d7d39f79e05702829dedd9-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 51.5,
-          "americanOdds": -105
+          "line": 52.5,
+          "americanOdds": -110
         }
       ],
       "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-06T18:45:16Z",
+      "lastUpdated": "2026-12-07T23:51:41Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "72454370ae4133ce910736bd79a3035c:FanDuel:totals"
+        "externalId": "8bf72d4cb8d7d39f79e05702829dedd9:FanDuel:totals"
+      }
+    },
+    {
+      "id": "be5b68d6fff3371df67b57000711f8ea-fanduel-h2h",
+      "gameId": "be5b68d6fff3371df67b57000711f8ea",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "be5b68d6fff3371df67b57000711f8ea-h2h-0",
+          "label": "Texas State Bobcats",
+          "participantId": "ncaaf-texas-state-bobcats",
+          "side": "home",
+          "americanOdds": -345
+        },
+        {
+          "id": "be5b68d6fff3371df67b57000711f8ea-h2h-1",
+          "label": "Western Michigan Broncos",
+          "participantId": "ncaaf-western-michigan-broncos",
+          "side": "away",
+          "americanOdds": 275
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "be5b68d6fff3371df67b57000711f8ea:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "be5b68d6fff3371df67b57000711f8ea-fanduel-spreads",
+      "gameId": "be5b68d6fff3371df67b57000711f8ea",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "be5b68d6fff3371df67b57000711f8ea-spreads-0",
+          "label": "Texas State Bobcats",
+          "participantId": "ncaaf-texas-state-bobcats",
+          "side": "home",
+          "line": -9.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "be5b68d6fff3371df67b57000711f8ea-spreads-1",
+          "label": "Western Michigan Broncos",
+          "participantId": "ncaaf-western-michigan-broncos",
+          "side": "away",
+          "line": 9.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "be5b68d6fff3371df67b57000711f8ea:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "be5b68d6fff3371df67b57000711f8ea-fanduel-totals",
+      "gameId": "be5b68d6fff3371df67b57000711f8ea",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "be5b68d6fff3371df67b57000711f8ea-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 55.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "be5b68d6fff3371df67b57000711f8ea-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 55.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "be5b68d6fff3371df67b57000711f8ea:FanDuel:totals"
       }
     },
     {
@@ -457,18 +1080,18 @@
           "label": "Delaware Blue Hens",
           "participantId": "ncaaf-delaware-blue-hens",
           "side": "away",
-          "americanOdds": 114
+          "americanOdds": 104
         },
         {
           "id": "f009fa70a49dbbb086cac6fd37683994-h2h-1",
           "label": "Miami (OH) RedHawks",
           "participantId": "ncaaf-miami-oh-redhawks",
           "side": "home",
-          "americanOdds": -137
+          "americanOdds": -125
         }
       ],
       "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-06T18:45:16Z",
+      "lastUpdated": "2026-12-07T23:51:41Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "f009fa70a49dbbb086cac6fd37683994:FanDuel:h2h"
@@ -487,7 +1110,7 @@
           "participantId": "ncaaf-delaware-blue-hens",
           "side": "away",
           "line": 2.5,
-          "americanOdds": 100
+          "americanOdds": -110
         },
         {
           "id": "f009fa70a49dbbb086cac6fd37683994-spreads-1",
@@ -495,11 +1118,11 @@
           "participantId": "ncaaf-miami-oh-redhawks",
           "side": "home",
           "line": -2.5,
-          "americanOdds": -120
+          "americanOdds": -110
         }
       ],
       "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-06T18:45:16Z",
+      "lastUpdated": "2026-12-07T23:51:41Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "f009fa70a49dbbb086cac6fd37683994:FanDuel:spreads"
@@ -516,29 +1139,3233 @@
           "id": "f009fa70a49dbbb086cac6fd37683994-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 54.5,
-          "americanOdds": -114
+          "line": 55.5,
+          "americanOdds": -106
         },
         {
           "id": "f009fa70a49dbbb086cac6fd37683994-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 54.5,
+          "line": 55.5,
+          "americanOdds": -114
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "f009fa70a49dbbb086cac6fd37683994:FanDuel:totals"
+      }
+    },
+    {
+      "id": "ebb4c46adec63fa370e60207b51e0400-fanduel-h2h",
+      "gameId": "ebb4c46adec63fa370e60207b51e0400",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "ebb4c46adec63fa370e60207b51e0400-h2h-0",
+          "label": "Georgia Southern Eagles",
+          "participantId": "ncaaf-georgia-southern-eagles",
+          "side": "home",
+          "americanOdds": -275
+        },
+        {
+          "id": "ebb4c46adec63fa370e60207b51e0400-h2h-1",
+          "label": "Toledo Rockets",
+          "participantId": "ncaaf-toledo-rockets",
+          "side": "away",
+          "americanOdds": 225
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "ebb4c46adec63fa370e60207b51e0400:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "ebb4c46adec63fa370e60207b51e0400-fanduel-spreads",
+      "gameId": "ebb4c46adec63fa370e60207b51e0400",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "ebb4c46adec63fa370e60207b51e0400-spreads-0",
+          "label": "Georgia Southern Eagles",
+          "participantId": "ncaaf-georgia-southern-eagles",
+          "side": "home",
+          "line": -7.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "ebb4c46adec63fa370e60207b51e0400-spreads-1",
+          "label": "Toledo Rockets",
+          "participantId": "ncaaf-toledo-rockets",
+          "side": "away",
+          "line": 7.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "ebb4c46adec63fa370e60207b51e0400:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "ebb4c46adec63fa370e60207b51e0400-fanduel-totals",
+      "gameId": "ebb4c46adec63fa370e60207b51e0400",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "ebb4c46adec63fa370e60207b51e0400-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 51.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "ebb4c46adec63fa370e60207b51e0400-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 51.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "ebb4c46adec63fa370e60207b51e0400:FanDuel:totals"
+      }
+    },
+    {
+      "id": "d677fdea16b36a6b8db435d9decff508-fanduel-h2h",
+      "gameId": "d677fdea16b36a6b8db435d9decff508",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "d677fdea16b36a6b8db435d9decff508-h2h-0",
+          "label": "Arizona State Sun Devils",
+          "participantId": "ncaaf-arizona-state-sun-devils",
+          "side": "away",
+          "americanOdds": 160
+        },
+        {
+          "id": "d677fdea16b36a6b8db435d9decff508-h2h-1",
+          "label": "Washington Huskies",
+          "participantId": "ncaaf-washington-huskies",
+          "side": "home",
+          "americanOdds": -192
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "d677fdea16b36a6b8db435d9decff508:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "d677fdea16b36a6b8db435d9decff508-fanduel-spreads",
+      "gameId": "d677fdea16b36a6b8db435d9decff508",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "d677fdea16b36a6b8db435d9decff508-spreads-0",
+          "label": "Arizona State Sun Devils",
+          "participantId": "ncaaf-arizona-state-sun-devils",
+          "side": "away",
+          "line": 4.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "d677fdea16b36a6b8db435d9decff508-spreads-1",
+          "label": "Washington Huskies",
+          "participantId": "ncaaf-washington-huskies",
+          "side": "home",
+          "line": -4.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "d677fdea16b36a6b8db435d9decff508:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "d677fdea16b36a6b8db435d9decff508-fanduel-totals",
+      "gameId": "d677fdea16b36a6b8db435d9decff508",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "d677fdea16b36a6b8db435d9decff508-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 50.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "d677fdea16b36a6b8db435d9decff508-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 50.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "d677fdea16b36a6b8db435d9decff508:FanDuel:totals"
+      }
+    },
+    {
+      "id": "f035cad2bdb8b19bf0938d18f4915676-fanduel-h2h",
+      "gameId": "f035cad2bdb8b19bf0938d18f4915676",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "f035cad2bdb8b19bf0938d18f4915676-h2h-0",
+          "label": "Jacksonville State Gamecocks",
+          "participantId": "ncaaf-jacksonville-state-gamecocks",
+          "side": "home",
+          "americanOdds": -113
+        },
+        {
+          "id": "f035cad2bdb8b19bf0938d18f4915676-h2h-1",
+          "label": "Louisiana Ragin Cajuns",
+          "participantId": "ncaaf-louisiana-ragin-cajuns",
+          "side": "away",
           "americanOdds": -106
         }
       ],
       "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-06T18:45:16Z",
+      "lastUpdated": "2026-12-07T23:51:41Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "f009fa70a49dbbb086cac6fd37683994:FanDuel:totals"
+        "externalId": "f035cad2bdb8b19bf0938d18f4915676:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "f035cad2bdb8b19bf0938d18f4915676-fanduel-spreads",
+      "gameId": "f035cad2bdb8b19bf0938d18f4915676",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "f035cad2bdb8b19bf0938d18f4915676-spreads-0",
+          "label": "Jacksonville State Gamecocks",
+          "participantId": "ncaaf-jacksonville-state-gamecocks",
+          "side": "home",
+          "line": -1.5,
+          "americanOdds": -106
+        },
+        {
+          "id": "f035cad2bdb8b19bf0938d18f4915676-spreads-1",
+          "label": "Louisiana Ragin Cajuns",
+          "participantId": "ncaaf-louisiana-ragin-cajuns",
+          "side": "away",
+          "line": 1.5,
+          "americanOdds": -114
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "f035cad2bdb8b19bf0938d18f4915676:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "f035cad2bdb8b19bf0938d18f4915676-fanduel-totals",
+      "gameId": "f035cad2bdb8b19bf0938d18f4915676",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "f035cad2bdb8b19bf0938d18f4915676-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 51.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "f035cad2bdb8b19bf0938d18f4915676-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 51.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "f035cad2bdb8b19bf0938d18f4915676:FanDuel:totals"
+      }
+    },
+    {
+      "id": "af8900e946a6840c2f6e9b3af9282d8e-fanduel-h2h",
+      "gameId": "af8900e946a6840c2f6e9b3af9282d8e",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "af8900e946a6840c2f6e9b3af9282d8e-h2h-0",
+          "label": "Air Force Falcons",
+          "participantId": "ncaaf-air-force-falcons",
+          "side": "home",
+          "americanOdds": -300
+        },
+        {
+          "id": "af8900e946a6840c2f6e9b3af9282d8e-h2h-1",
+          "label": "UTSA Roadrunners",
+          "participantId": "ncaaf-utsa-roadrunners",
+          "side": "away",
+          "americanOdds": 240
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "af8900e946a6840c2f6e9b3af9282d8e:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "af8900e946a6840c2f6e9b3af9282d8e-fanduel-spreads",
+      "gameId": "af8900e946a6840c2f6e9b3af9282d8e",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "af8900e946a6840c2f6e9b3af9282d8e-spreads-0",
+          "label": "Air Force Falcons",
+          "participantId": "ncaaf-air-force-falcons",
+          "side": "home",
+          "line": -7.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "af8900e946a6840c2f6e9b3af9282d8e-spreads-1",
+          "label": "UTSA Roadrunners",
+          "participantId": "ncaaf-utsa-roadrunners",
+          "side": "away",
+          "line": 7.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "af8900e946a6840c2f6e9b3af9282d8e:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "af8900e946a6840c2f6e9b3af9282d8e-fanduel-totals",
+      "gameId": "af8900e946a6840c2f6e9b3af9282d8e",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "af8900e946a6840c2f6e9b3af9282d8e-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 53.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "af8900e946a6840c2f6e9b3af9282d8e-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 53.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "af8900e946a6840c2f6e9b3af9282d8e:FanDuel:totals"
+      }
+    },
+    {
+      "id": "3194427132e289fee47770503fb20f06-fanduel-h2h",
+      "gameId": "3194427132e289fee47770503fb20f06",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "3194427132e289fee47770503fb20f06-h2h-0",
+          "label": "Oregon State Beavers",
+          "participantId": "ncaaf-oregon-state-beavers",
+          "side": "home",
+          "americanOdds": -118
+        },
+        {
+          "id": "3194427132e289fee47770503fb20f06-h2h-1",
+          "label": "Stanford Cardinal",
+          "participantId": "ncaaf-stanford-cardinal",
+          "side": "away",
+          "americanOdds": -102
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "3194427132e289fee47770503fb20f06:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "3194427132e289fee47770503fb20f06-fanduel-spreads",
+      "gameId": "3194427132e289fee47770503fb20f06",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "3194427132e289fee47770503fb20f06-spreads-0",
+          "label": "Oregon State Beavers",
+          "participantId": "ncaaf-oregon-state-beavers",
+          "side": "home",
+          "line": -1.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "3194427132e289fee47770503fb20f06-spreads-1",
+          "label": "Stanford Cardinal",
+          "participantId": "ncaaf-stanford-cardinal",
+          "side": "away",
+          "line": 1.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "3194427132e289fee47770503fb20f06:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "3194427132e289fee47770503fb20f06-fanduel-totals",
+      "gameId": "3194427132e289fee47770503fb20f06",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "3194427132e289fee47770503fb20f06-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 65.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "3194427132e289fee47770503fb20f06-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 65.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "3194427132e289fee47770503fb20f06:FanDuel:totals"
+      }
+    },
+    {
+      "id": "33c9688a56ae6199caaa2686d405f3c6-fanduel-h2h",
+      "gameId": "33c9688a56ae6199caaa2686d405f3c6",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "33c9688a56ae6199caaa2686d405f3c6-h2h-0",
+          "label": "Liberty Flames",
+          "participantId": "ncaaf-liberty-flames",
+          "side": "away",
+          "americanOdds": -166
+        },
+        {
+          "id": "33c9688a56ae6199caaa2686d405f3c6-h2h-1",
+          "label": "New Mexico Lobos",
+          "participantId": "ncaaf-new-mexico-lobos",
+          "side": "home",
+          "americanOdds": 138
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "33c9688a56ae6199caaa2686d405f3c6:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "33c9688a56ae6199caaa2686d405f3c6-fanduel-spreads",
+      "gameId": "33c9688a56ae6199caaa2686d405f3c6",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "33c9688a56ae6199caaa2686d405f3c6-spreads-0",
+          "label": "Liberty Flames",
+          "participantId": "ncaaf-liberty-flames",
+          "side": "away",
+          "line": -3.5,
+          "americanOdds": -105
+        },
+        {
+          "id": "33c9688a56ae6199caaa2686d405f3c6-spreads-1",
+          "label": "New Mexico Lobos",
+          "participantId": "ncaaf-new-mexico-lobos",
+          "side": "home",
+          "line": 3.5,
+          "americanOdds": -115
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "33c9688a56ae6199caaa2686d405f3c6:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "33c9688a56ae6199caaa2686d405f3c6-fanduel-totals",
+      "gameId": "33c9688a56ae6199caaa2686d405f3c6",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "33c9688a56ae6199caaa2686d405f3c6-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 42.5,
+          "americanOdds": 100
+        },
+        {
+          "id": "33c9688a56ae6199caaa2686d405f3c6-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 42.5,
+          "americanOdds": -120
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "33c9688a56ae6199caaa2686d405f3c6:FanDuel:totals"
+      }
+    },
+    {
+      "id": "1d8ed3ff037e6fa3ff36d672ef0468ee-fanduel-h2h",
+      "gameId": "1d8ed3ff037e6fa3ff36d672ef0468ee",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "1d8ed3ff037e6fa3ff36d672ef0468ee-h2h-0",
+          "label": "Tulane Green Wave",
+          "participantId": "ncaaf-tulane-green-wave",
+          "side": "home",
+          "americanOdds": 110
+        },
+        {
+          "id": "1d8ed3ff037e6fa3ff36d672ef0468ee-h2h-1",
+          "label": "Wyoming Cowboys",
+          "participantId": "ncaaf-wyoming-cowboys",
+          "side": "away",
+          "americanOdds": -132
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "1d8ed3ff037e6fa3ff36d672ef0468ee:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "1d8ed3ff037e6fa3ff36d672ef0468ee-fanduel-spreads",
+      "gameId": "1d8ed3ff037e6fa3ff36d672ef0468ee",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "1d8ed3ff037e6fa3ff36d672ef0468ee-spreads-0",
+          "label": "Tulane Green Wave",
+          "participantId": "ncaaf-tulane-green-wave",
+          "side": "home",
+          "line": 2.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "1d8ed3ff037e6fa3ff36d672ef0468ee-spreads-1",
+          "label": "Wyoming Cowboys",
+          "participantId": "ncaaf-wyoming-cowboys",
+          "side": "away",
+          "line": -2.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "1d8ed3ff037e6fa3ff36d672ef0468ee:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "1d8ed3ff037e6fa3ff36d672ef0468ee-fanduel-totals",
+      "gameId": "1d8ed3ff037e6fa3ff36d672ef0468ee",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "1d8ed3ff037e6fa3ff36d672ef0468ee-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 45.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "1d8ed3ff037e6fa3ff36d672ef0468ee-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 45.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "1d8ed3ff037e6fa3ff36d672ef0468ee:FanDuel:totals"
+      }
+    },
+    {
+      "id": "6fd97de30fbff4a569670f4fd117c34f-fanduel-h2h",
+      "gameId": "6fd97de30fbff4a569670f4fd117c34f",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "6fd97de30fbff4a569670f4fd117c34f-h2h-0",
+          "label": "San Diego State Aztecs",
+          "participantId": "ncaaf-san-diego-state-aztecs",
+          "side": "away",
+          "americanOdds": 106
+        },
+        {
+          "id": "6fd97de30fbff4a569670f4fd117c34f-h2h-1",
+          "label": "UNLV Rebels",
+          "participantId": "ncaaf-unlv-rebels",
+          "side": "home",
+          "americanOdds": -128
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "6fd97de30fbff4a569670f4fd117c34f:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "6fd97de30fbff4a569670f4fd117c34f-fanduel-spreads",
+      "gameId": "6fd97de30fbff4a569670f4fd117c34f",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "6fd97de30fbff4a569670f4fd117c34f-spreads-0",
+          "label": "San Diego State Aztecs",
+          "participantId": "ncaaf-san-diego-state-aztecs",
+          "side": "away",
+          "line": 1.5,
+          "americanOdds": -105
+        },
+        {
+          "id": "6fd97de30fbff4a569670f4fd117c34f-spreads-1",
+          "label": "UNLV Rebels",
+          "participantId": "ncaaf-unlv-rebels",
+          "side": "home",
+          "line": -1.5,
+          "americanOdds": -115
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "6fd97de30fbff4a569670f4fd117c34f:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "6fd97de30fbff4a569670f4fd117c34f-fanduel-totals",
+      "gameId": "6fd97de30fbff4a569670f4fd117c34f",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "6fd97de30fbff4a569670f4fd117c34f-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 51.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "6fd97de30fbff4a569670f4fd117c34f-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 51.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "6fd97de30fbff4a569670f4fd117c34f:FanDuel:totals"
+      }
+    },
+    {
+      "id": "e69eb022c3cc916714a48e311539e72e-fanduel-h2h",
+      "gameId": "e69eb022c3cc916714a48e311539e72e",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "e69eb022c3cc916714a48e311539e72e-h2h-0",
+          "label": "Northwestern Wildcats",
+          "participantId": "ncaaf-northwestern-wildcats",
+          "side": "home",
+          "americanOdds": -108
+        },
+        {
+          "id": "e69eb022c3cc916714a48e311539e72e-h2h-1",
+          "label": "Virginia Cavaliers",
+          "participantId": "ncaaf-virginia-cavaliers",
+          "side": "away",
+          "americanOdds": -111
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "e69eb022c3cc916714a48e311539e72e:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "e69eb022c3cc916714a48e311539e72e-fanduel-spreads",
+      "gameId": "e69eb022c3cc916714a48e311539e72e",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "e69eb022c3cc916714a48e311539e72e-spreads-0",
+          "label": "Northwestern Wildcats",
+          "participantId": "ncaaf-northwestern-wildcats",
+          "side": "home",
+          "line": 1.5,
+          "americanOdds": -120
+        },
+        {
+          "id": "e69eb022c3cc916714a48e311539e72e-spreads-1",
+          "label": "Virginia Cavaliers",
+          "participantId": "ncaaf-virginia-cavaliers",
+          "side": "away",
+          "line": -1.5,
+          "americanOdds": 100
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "e69eb022c3cc916714a48e311539e72e:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "e69eb022c3cc916714a48e311539e72e-fanduel-totals",
+      "gameId": "e69eb022c3cc916714a48e311539e72e",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "e69eb022c3cc916714a48e311539e72e-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 42.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "e69eb022c3cc916714a48e311539e72e-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 42.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "e69eb022c3cc916714a48e311539e72e:FanDuel:totals"
+      }
+    },
+    {
+      "id": "59f9bd5bf7d7825ad41dc7ac9d7a331d-fanduel-h2h",
+      "gameId": "59f9bd5bf7d7825ad41dc7ac9d7a331d",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "59f9bd5bf7d7825ad41dc7ac9d7a331d-h2h-0",
+          "label": "James Madison Dukes",
+          "participantId": "ncaaf-james-madison-dukes",
+          "side": "away",
+          "americanOdds": -132
+        },
+        {
+          "id": "59f9bd5bf7d7825ad41dc7ac9d7a331d-h2h-1",
+          "label": "Pittsburgh Panthers",
+          "participantId": "ncaaf-pittsburgh-panthers",
+          "side": "home",
+          "americanOdds": 110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "59f9bd5bf7d7825ad41dc7ac9d7a331d:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "59f9bd5bf7d7825ad41dc7ac9d7a331d-fanduel-spreads",
+      "gameId": "59f9bd5bf7d7825ad41dc7ac9d7a331d",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "59f9bd5bf7d7825ad41dc7ac9d7a331d-spreads-0",
+          "label": "James Madison Dukes",
+          "participantId": "ncaaf-james-madison-dukes",
+          "side": "away",
+          "line": -2.5,
+          "americanOdds": -112
+        },
+        {
+          "id": "59f9bd5bf7d7825ad41dc7ac9d7a331d-spreads-1",
+          "label": "Pittsburgh Panthers",
+          "participantId": "ncaaf-pittsburgh-panthers",
+          "side": "home",
+          "line": 2.5,
+          "americanOdds": -108
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "59f9bd5bf7d7825ad41dc7ac9d7a331d:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "59f9bd5bf7d7825ad41dc7ac9d7a331d-fanduel-totals",
+      "gameId": "59f9bd5bf7d7825ad41dc7ac9d7a331d",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "59f9bd5bf7d7825ad41dc7ac9d7a331d-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 52.5,
+          "americanOdds": -105
+        },
+        {
+          "id": "59f9bd5bf7d7825ad41dc7ac9d7a331d-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 52.5,
+          "americanOdds": -115
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "59f9bd5bf7d7825ad41dc7ac9d7a331d:FanDuel:totals"
+      }
+    },
+    {
+      "id": "81b0c9d71581164c4ad3a7649eb2eb90-fanduel-h2h",
+      "gameId": "81b0c9d71581164c4ad3a7649eb2eb90",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "81b0c9d71581164c4ad3a7649eb2eb90-h2h-0",
+          "label": "Illinois Fighting Illini",
+          "participantId": "ncaaf-illinois-fighting-illini",
+          "side": "away",
+          "americanOdds": 155
+        },
+        {
+          "id": "81b0c9d71581164c4ad3a7649eb2eb90-h2h-1",
+          "label": "North Carolina Tar Heels",
+          "participantId": "ncaaf-north-carolina-tar-heels",
+          "side": "home",
+          "americanOdds": -188
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "81b0c9d71581164c4ad3a7649eb2eb90:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "81b0c9d71581164c4ad3a7649eb2eb90-fanduel-spreads",
+      "gameId": "81b0c9d71581164c4ad3a7649eb2eb90",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "81b0c9d71581164c4ad3a7649eb2eb90-spreads-0",
+          "label": "Illinois Fighting Illini",
+          "participantId": "ncaaf-illinois-fighting-illini",
+          "side": "away",
+          "line": 4.5,
+          "americanOdds": -115
+        },
+        {
+          "id": "81b0c9d71581164c4ad3a7649eb2eb90-spreads-1",
+          "label": "North Carolina Tar Heels",
+          "participantId": "ncaaf-north-carolina-tar-heels",
+          "side": "home",
+          "line": -4.5,
+          "americanOdds": -105
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "81b0c9d71581164c4ad3a7649eb2eb90:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "81b0c9d71581164c4ad3a7649eb2eb90-fanduel-totals",
+      "gameId": "81b0c9d71581164c4ad3a7649eb2eb90",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "81b0c9d71581164c4ad3a7649eb2eb90-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 48.5,
+          "americanOdds": -105
+        },
+        {
+          "id": "81b0c9d71581164c4ad3a7649eb2eb90-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 48.5,
+          "americanOdds": -115
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "81b0c9d71581164c4ad3a7649eb2eb90:FanDuel:totals"
+      }
+    },
+    {
+      "id": "68a4f15bd92b2fba6805710e62db9180-fanduel-h2h",
+      "gameId": "68a4f15bd92b2fba6805710e62db9180",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "68a4f15bd92b2fba6805710e62db9180-h2h-0",
+          "label": "Central Michigan Chippewas",
+          "participantId": "ncaaf-central-michigan-chippewas",
+          "side": "home",
+          "americanOdds": 102
+        },
+        {
+          "id": "68a4f15bd92b2fba6805710e62db9180-h2h-1",
+          "label": "Marshall Thundering Herd",
+          "participantId": "ncaaf-marshall-thundering-herd",
+          "side": "away",
+          "americanOdds": -122
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "68a4f15bd92b2fba6805710e62db9180:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "68a4f15bd92b2fba6805710e62db9180-fanduel-spreads",
+      "gameId": "68a4f15bd92b2fba6805710e62db9180",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "68a4f15bd92b2fba6805710e62db9180-spreads-0",
+          "label": "Central Michigan Chippewas",
+          "participantId": "ncaaf-central-michigan-chippewas",
+          "side": "home",
+          "line": 2.5,
+          "americanOdds": -115
+        },
+        {
+          "id": "68a4f15bd92b2fba6805710e62db9180-spreads-1",
+          "label": "Marshall Thundering Herd",
+          "participantId": "ncaaf-marshall-thundering-herd",
+          "side": "away",
+          "line": -2.5,
+          "americanOdds": -105
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "68a4f15bd92b2fba6805710e62db9180:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "68a4f15bd92b2fba6805710e62db9180-fanduel-totals",
+      "gameId": "68a4f15bd92b2fba6805710e62db9180",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "68a4f15bd92b2fba6805710e62db9180-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 49.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "68a4f15bd92b2fba6805710e62db9180-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 49.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "68a4f15bd92b2fba6805710e62db9180:FanDuel:totals"
+      }
+    },
+    {
+      "id": "91cd365f6b05c2b79cfade8a41549b89-fanduel-h2h",
+      "gameId": "91cd365f6b05c2b79cfade8a41549b89",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "91cd365f6b05c2b79cfade8a41549b89-h2h-0",
+          "label": "Minnesota Golden Gophers",
+          "participantId": "ncaaf-minnesota-golden-gophers",
+          "side": "away",
+          "americanOdds": 128
+        },
+        {
+          "id": "91cd365f6b05c2b79cfade8a41549b89-h2h-1",
+          "label": "UCF Knights",
+          "participantId": "ncaaf-ucf-knights",
+          "side": "home",
+          "americanOdds": -152
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "91cd365f6b05c2b79cfade8a41549b89:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "91cd365f6b05c2b79cfade8a41549b89-fanduel-spreads",
+      "gameId": "91cd365f6b05c2b79cfade8a41549b89",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "91cd365f6b05c2b79cfade8a41549b89-spreads-0",
+          "label": "Minnesota Golden Gophers",
+          "participantId": "ncaaf-minnesota-golden-gophers",
+          "side": "away",
+          "line": 2.5,
+          "americanOdds": 104
+        },
+        {
+          "id": "91cd365f6b05c2b79cfade8a41549b89-spreads-1",
+          "label": "UCF Knights",
+          "participantId": "ncaaf-ucf-knights",
+          "side": "home",
+          "line": -2.5,
+          "americanOdds": -124
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "91cd365f6b05c2b79cfade8a41549b89:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "91cd365f6b05c2b79cfade8a41549b89-fanduel-totals",
+      "gameId": "91cd365f6b05c2b79cfade8a41549b89",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "91cd365f6b05c2b79cfade8a41549b89-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 41.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "91cd365f6b05c2b79cfade8a41549b89-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 41.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "91cd365f6b05c2b79cfade8a41549b89:FanDuel:totals"
+      }
+    },
+    {
+      "id": "a4b7793adf371b39719d8a86e500e038-fanduel-h2h",
+      "gameId": "a4b7793adf371b39719d8a86e500e038",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "a4b7793adf371b39719d8a86e500e038-h2h-0",
+          "label": "Army Black Knights",
+          "participantId": "ncaaf-army-black-knights",
+          "side": "away",
+          "americanOdds": 130
+        },
+        {
+          "id": "a4b7793adf371b39719d8a86e500e038-h2h-1",
+          "label": "Virginia Tech Hokies",
+          "participantId": "ncaaf-virginia-tech-hokies",
+          "side": "home",
+          "americanOdds": -156
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "a4b7793adf371b39719d8a86e500e038:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "a4b7793adf371b39719d8a86e500e038-fanduel-spreads",
+      "gameId": "a4b7793adf371b39719d8a86e500e038",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "a4b7793adf371b39719d8a86e500e038-spreads-0",
+          "label": "Army Black Knights",
+          "participantId": "ncaaf-army-black-knights",
+          "side": "away",
+          "line": 3.5,
+          "americanOdds": -114
+        },
+        {
+          "id": "a4b7793adf371b39719d8a86e500e038-spreads-1",
+          "label": "Virginia Tech Hokies",
+          "participantId": "ncaaf-virginia-tech-hokies",
+          "side": "home",
+          "line": -3.5,
+          "americanOdds": -106
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "a4b7793adf371b39719d8a86e500e038:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "a4b7793adf371b39719d8a86e500e038-fanduel-totals",
+      "gameId": "a4b7793adf371b39719d8a86e500e038",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "a4b7793adf371b39719d8a86e500e038-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 50.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "a4b7793adf371b39719d8a86e500e038-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 50.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "a4b7793adf371b39719d8a86e500e038:FanDuel:totals"
+      }
+    },
+    {
+      "id": "300f25965fc41a09de342864c6acebca-fanduel-h2h",
+      "gameId": "300f25965fc41a09de342864c6acebca",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "300f25965fc41a09de342864c6acebca-h2h-0",
+          "label": "Arizona Wildcats",
+          "participantId": "ncaaf-arizona-wildcats",
+          "side": "home",
+          "americanOdds": -194
+        },
+        {
+          "id": "300f25965fc41a09de342864c6acebca-h2h-1",
+          "label": "Duke Blue Devils",
+          "participantId": "ncaaf-duke-blue-devils",
+          "side": "away",
+          "americanOdds": 162
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "300f25965fc41a09de342864c6acebca:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "300f25965fc41a09de342864c6acebca-fanduel-spreads",
+      "gameId": "300f25965fc41a09de342864c6acebca",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "300f25965fc41a09de342864c6acebca-spreads-0",
+          "label": "Arizona Wildcats",
+          "participantId": "ncaaf-arizona-wildcats",
+          "side": "home",
+          "line": -5.5,
+          "americanOdds": -112
+        },
+        {
+          "id": "300f25965fc41a09de342864c6acebca-spreads-1",
+          "label": "Duke Blue Devils",
+          "participantId": "ncaaf-duke-blue-devils",
+          "side": "away",
+          "line": 5.5,
+          "americanOdds": -108
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "300f25965fc41a09de342864c6acebca:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "300f25965fc41a09de342864c6acebca-fanduel-totals",
+      "gameId": "300f25965fc41a09de342864c6acebca",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "300f25965fc41a09de342864c6acebca-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 51.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "300f25965fc41a09de342864c6acebca-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 51.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "300f25965fc41a09de342864c6acebca:FanDuel:totals"
+      }
+    },
+    {
+      "id": "1959255d1e50cb582a1aaece9ae0fa0e-fanduel-h2h",
+      "gameId": "1959255d1e50cb582a1aaece9ae0fa0e",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "1959255d1e50cb582a1aaece9ae0fa0e-h2h-0",
+          "label": "East Carolina Pirates",
+          "participantId": "ncaaf-east-carolina-pirates",
+          "side": "away",
+          "americanOdds": 420
+        },
+        {
+          "id": "1959255d1e50cb582a1aaece9ae0fa0e-h2h-1",
+          "label": "South Carolina Gamecocks",
+          "participantId": "ncaaf-south-carolina-gamecocks",
+          "side": "home",
+          "americanOdds": -550
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "1959255d1e50cb582a1aaece9ae0fa0e:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "1959255d1e50cb582a1aaece9ae0fa0e-fanduel-spreads",
+      "gameId": "1959255d1e50cb582a1aaece9ae0fa0e",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "1959255d1e50cb582a1aaece9ae0fa0e-spreads-0",
+          "label": "East Carolina Pirates",
+          "participantId": "ncaaf-east-carolina-pirates",
+          "side": "away",
+          "line": 11.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "1959255d1e50cb582a1aaece9ae0fa0e-spreads-1",
+          "label": "South Carolina Gamecocks",
+          "participantId": "ncaaf-south-carolina-gamecocks",
+          "side": "home",
+          "line": -11.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "1959255d1e50cb582a1aaece9ae0fa0e:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "1959255d1e50cb582a1aaece9ae0fa0e-fanduel-totals",
+      "gameId": "1959255d1e50cb582a1aaece9ae0fa0e",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "1959255d1e50cb582a1aaece9ae0fa0e-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 45.5,
+          "americanOdds": -105
+        },
+        {
+          "id": "1959255d1e50cb582a1aaece9ae0fa0e-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 45.5,
+          "americanOdds": -115
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "1959255d1e50cb582a1aaece9ae0fa0e:FanDuel:totals"
+      }
+    },
+    {
+      "id": "c19bc0f5ff3f1da6ee3a1f6bc9ea570d-fanduel-h2h",
+      "gameId": "c19bc0f5ff3f1da6ee3a1f6bc9ea570d",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "c19bc0f5ff3f1da6ee3a1f6bc9ea570d-h2h-0",
+          "label": "Clemson Tigers",
+          "participantId": "ncaaf-clemson-tigers",
+          "side": "home",
+          "americanOdds": 104
+        },
+        {
+          "id": "c19bc0f5ff3f1da6ee3a1f6bc9ea570d-h2h-1",
+          "label": "Oklahoma State Cowboys",
+          "participantId": "ncaaf-oklahoma-state-cowboys",
+          "side": "away",
+          "americanOdds": -126
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "c19bc0f5ff3f1da6ee3a1f6bc9ea570d:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "c19bc0f5ff3f1da6ee3a1f6bc9ea570d-fanduel-spreads",
+      "gameId": "c19bc0f5ff3f1da6ee3a1f6bc9ea570d",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "c19bc0f5ff3f1da6ee3a1f6bc9ea570d-spreads-0",
+          "label": "Clemson Tigers",
+          "participantId": "ncaaf-clemson-tigers",
+          "side": "home",
+          "line": 2.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "c19bc0f5ff3f1da6ee3a1f6bc9ea570d-spreads-1",
+          "label": "Oklahoma State Cowboys",
+          "participantId": "ncaaf-oklahoma-state-cowboys",
+          "side": "away",
+          "line": -2.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "c19bc0f5ff3f1da6ee3a1f6bc9ea570d:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "c19bc0f5ff3f1da6ee3a1f6bc9ea570d-fanduel-totals",
+      "gameId": "c19bc0f5ff3f1da6ee3a1f6bc9ea570d",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "c19bc0f5ff3f1da6ee3a1f6bc9ea570d-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 51.5,
+          "americanOdds": -115
+        },
+        {
+          "id": "c19bc0f5ff3f1da6ee3a1f6bc9ea570d-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 51.5,
+          "americanOdds": -105
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "c19bc0f5ff3f1da6ee3a1f6bc9ea570d:FanDuel:totals"
+      }
+    },
+    {
+      "id": "6c1917fc0261e4f15e82c480e4eccedc-fanduel-h2h",
+      "gameId": "6c1917fc0261e4f15e82c480e4eccedc",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "6c1917fc0261e4f15e82c480e4eccedc-h2h-0",
+          "label": "Houston Cougars",
+          "participantId": "ncaaf-houston-cougars",
+          "side": "away",
+          "americanOdds": 152
+        },
+        {
+          "id": "6c1917fc0261e4f15e82c480e4eccedc-h2h-1",
+          "label": "Oregon Ducks",
+          "participantId": "ncaaf-oregon-ducks",
+          "side": "home",
+          "americanOdds": -182
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "6c1917fc0261e4f15e82c480e4eccedc:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "6c1917fc0261e4f15e82c480e4eccedc-fanduel-spreads",
+      "gameId": "6c1917fc0261e4f15e82c480e4eccedc",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "6c1917fc0261e4f15e82c480e4eccedc-spreads-0",
+          "label": "Houston Cougars",
+          "participantId": "ncaaf-houston-cougars",
+          "side": "away",
+          "line": 3.5,
+          "americanOdds": 100
+        },
+        {
+          "id": "6c1917fc0261e4f15e82c480e4eccedc-spreads-1",
+          "label": "Oregon Ducks",
+          "participantId": "ncaaf-oregon-ducks",
+          "side": "home",
+          "line": -3.5,
+          "americanOdds": -120
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "6c1917fc0261e4f15e82c480e4eccedc:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "6c1917fc0261e4f15e82c480e4eccedc-fanduel-totals",
+      "gameId": "6c1917fc0261e4f15e82c480e4eccedc",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "6c1917fc0261e4f15e82c480e4eccedc-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 55.5,
+          "americanOdds": -108
+        },
+        {
+          "id": "6c1917fc0261e4f15e82c480e4eccedc-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 55.5,
+          "americanOdds": -112
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "6c1917fc0261e4f15e82c480e4eccedc:FanDuel:totals"
+      }
+    },
+    {
+      "id": "bf2ce709283431569460ec0071bc947b-fanduel-h2h",
+      "gameId": "bf2ce709283431569460ec0071bc947b",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "bf2ce709283431569460ec0071bc947b-h2h-0",
+          "label": "Auburn Tigers",
+          "participantId": "ncaaf-auburn-tigers",
+          "side": "home",
+          "americanOdds": -285
+        },
+        {
+          "id": "bf2ce709283431569460ec0071bc947b-h2h-1",
+          "label": "Louisville Cardinals",
+          "participantId": "ncaaf-louisville-cardinals",
+          "side": "away",
+          "americanOdds": 230
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "bf2ce709283431569460ec0071bc947b:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "bf2ce709283431569460ec0071bc947b-fanduel-spreads",
+      "gameId": "bf2ce709283431569460ec0071bc947b",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "bf2ce709283431569460ec0071bc947b-spreads-0",
+          "label": "Auburn Tigers",
+          "participantId": "ncaaf-auburn-tigers",
+          "side": "home",
+          "line": -7.5,
+          "americanOdds": 100
+        },
+        {
+          "id": "bf2ce709283431569460ec0071bc947b-spreads-1",
+          "label": "Louisville Cardinals",
+          "participantId": "ncaaf-louisville-cardinals",
+          "side": "away",
+          "line": 7.5,
+          "americanOdds": -120
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "bf2ce709283431569460ec0071bc947b:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "bf2ce709283431569460ec0071bc947b-fanduel-totals",
+      "gameId": "bf2ce709283431569460ec0071bc947b",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "bf2ce709283431569460ec0071bc947b-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 48.5,
+          "americanOdds": -114
+        },
+        {
+          "id": "bf2ce709283431569460ec0071bc947b-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 48.5,
+          "americanOdds": -106
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "bf2ce709283431569460ec0071bc947b:FanDuel:totals"
+      }
+    },
+    {
+      "id": "2e4a59a16f781cbe48729602229c826b-fanduel-h2h",
+      "gameId": "2e4a59a16f781cbe48729602229c826b",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "2e4a59a16f781cbe48729602229c826b-h2h-0",
+          "label": "Kentucky Wildcats",
+          "participantId": "ncaaf-kentucky-wildcats",
+          "side": "home",
+          "americanOdds": -162
+        },
+        {
+          "id": "2e4a59a16f781cbe48729602229c826b-h2h-1",
+          "label": "Penn State Nittany Lions",
+          "participantId": "ncaaf-penn-state-nittany-lions",
+          "side": "away",
+          "americanOdds": 136
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "2e4a59a16f781cbe48729602229c826b:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "2e4a59a16f781cbe48729602229c826b-fanduel-spreads",
+      "gameId": "2e4a59a16f781cbe48729602229c826b",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "2e4a59a16f781cbe48729602229c826b-spreads-0",
+          "label": "Kentucky Wildcats",
+          "participantId": "ncaaf-kentucky-wildcats",
+          "side": "home",
+          "line": -3.5,
+          "americanOdds": 100
+        },
+        {
+          "id": "2e4a59a16f781cbe48729602229c826b-spreads-1",
+          "label": "Penn State Nittany Lions",
+          "participantId": "ncaaf-penn-state-nittany-lions",
+          "side": "away",
+          "line": 3.5,
+          "americanOdds": -120
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "2e4a59a16f781cbe48729602229c826b:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "2e4a59a16f781cbe48729602229c826b-fanduel-totals",
+      "gameId": "2e4a59a16f781cbe48729602229c826b",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "2e4a59a16f781cbe48729602229c826b-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 46.5,
+          "americanOdds": -112
+        },
+        {
+          "id": "2e4a59a16f781cbe48729602229c826b-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 46.5,
+          "americanOdds": -108
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "2e4a59a16f781cbe48729602229c826b:FanDuel:totals"
+      }
+    },
+    {
+      "id": "3a6f1aa778073678bf480e7ea6a4f2a5-draftkings-h2h",
+      "gameId": "3a6f1aa778073678bf480e7ea6a4f2a5",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "3a6f1aa778073678bf480e7ea6a4f2a5-h2h-0",
+          "label": "Miami Hurricanes",
+          "participantId": "ncaaf-miami-hurricanes",
+          "side": "away",
+          "americanOdds": -142
+        },
+        {
+          "id": "3a6f1aa778073678bf480e7ea6a4f2a5-h2h-1",
+          "label": "Utah Utes",
+          "participantId": "ncaaf-utah-utes",
+          "side": "home",
+          "americanOdds": 120
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-07T23:50:19Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "3a6f1aa778073678bf480e7ea6a4f2a5:DraftKings:h2h"
+      }
+    },
+    {
+      "id": "3a6f1aa778073678bf480e7ea6a4f2a5-draftkings-spreads",
+      "gameId": "3a6f1aa778073678bf480e7ea6a4f2a5",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "3a6f1aa778073678bf480e7ea6a4f2a5-spreads-0",
+          "label": "Miami Hurricanes",
+          "participantId": "ncaaf-miami-hurricanes",
+          "side": "away",
+          "line": -3,
+          "americanOdds": -105
+        },
+        {
+          "id": "3a6f1aa778073678bf480e7ea6a4f2a5-spreads-1",
+          "label": "Utah Utes",
+          "participantId": "ncaaf-utah-utes",
+          "side": "home",
+          "line": 3,
+          "americanOdds": -115
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-07T23:50:19Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "3a6f1aa778073678bf480e7ea6a4f2a5:DraftKings:spreads"
+      }
+    },
+    {
+      "id": "3a6f1aa778073678bf480e7ea6a4f2a5-draftkings-totals",
+      "gameId": "3a6f1aa778073678bf480e7ea6a4f2a5",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "3a6f1aa778073678bf480e7ea6a4f2a5-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 59.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "3a6f1aa778073678bf480e7ea6a4f2a5-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 59.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-07T23:50:19Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "3a6f1aa778073678bf480e7ea6a4f2a5:DraftKings:totals"
+      }
+    },
+    {
+      "id": "af3a5f5c28eba8dc6706fe43c156de6f-draftkings-h2h",
+      "gameId": "af3a5f5c28eba8dc6706fe43c156de6f",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "af3a5f5c28eba8dc6706fe43c156de6f-h2h-0",
+          "label": "Texas Tech Red Raiders",
+          "participantId": "ncaaf-texas-tech-red-raiders",
+          "side": "away",
+          "americanOdds": 105
+        },
+        {
+          "id": "af3a5f5c28eba8dc6706fe43c156de6f-h2h-1",
+          "label": "Utah Utes",
+          "participantId": "ncaaf-utah-utes",
+          "side": "home",
+          "americanOdds": -125
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-07T23:50:19Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "af3a5f5c28eba8dc6706fe43c156de6f:DraftKings:h2h"
+      }
+    },
+    {
+      "id": "af3a5f5c28eba8dc6706fe43c156de6f-draftkings-spreads",
+      "gameId": "af3a5f5c28eba8dc6706fe43c156de6f",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "af3a5f5c28eba8dc6706fe43c156de6f-spreads-0",
+          "label": "Texas Tech Red Raiders",
+          "participantId": "ncaaf-texas-tech-red-raiders",
+          "side": "away",
+          "line": 1.5,
+          "americanOdds": -105
+        },
+        {
+          "id": "af3a5f5c28eba8dc6706fe43c156de6f-spreads-1",
+          "label": "Utah Utes",
+          "participantId": "ncaaf-utah-utes",
+          "side": "home",
+          "line": -1.5,
+          "americanOdds": -115
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-07T23:50:19Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "af3a5f5c28eba8dc6706fe43c156de6f:DraftKings:spreads"
+      }
+    },
+    {
+      "id": "af3a5f5c28eba8dc6706fe43c156de6f-draftkings-totals",
+      "gameId": "af3a5f5c28eba8dc6706fe43c156de6f",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "af3a5f5c28eba8dc6706fe43c156de6f-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 61.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "af3a5f5c28eba8dc6706fe43c156de6f-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 61.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-07T23:50:19Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "af3a5f5c28eba8dc6706fe43c156de6f:DraftKings:totals"
+      }
+    },
+    {
+      "id": "74d55d760fa01449a948b2394e5f9b75-fanduel-h2h",
+      "gameId": "74d55d760fa01449a948b2394e5f9b75",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "74d55d760fa01449a948b2394e5f9b75-h2h-0",
+          "label": "Florida Gators",
+          "participantId": "ncaaf-florida-gators",
+          "side": "away",
+          "americanOdds": -160
+        },
+        {
+          "id": "74d55d760fa01449a948b2394e5f9b75-h2h-1",
+          "label": "Nebraska Cornhuskers",
+          "participantId": "ncaaf-nebraska-cornhuskers",
+          "side": "home",
+          "americanOdds": 134
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "74d55d760fa01449a948b2394e5f9b75:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "74d55d760fa01449a948b2394e5f9b75-fanduel-spreads",
+      "gameId": "74d55d760fa01449a948b2394e5f9b75",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "74d55d760fa01449a948b2394e5f9b75-spreads-0",
+          "label": "Florida Gators",
+          "participantId": "ncaaf-florida-gators",
+          "side": "away",
+          "line": -3.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "74d55d760fa01449a948b2394e5f9b75-spreads-1",
+          "label": "Nebraska Cornhuskers",
+          "participantId": "ncaaf-nebraska-cornhuskers",
+          "side": "home",
+          "line": 3.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "74d55d760fa01449a948b2394e5f9b75:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "74d55d760fa01449a948b2394e5f9b75-fanduel-totals",
+      "gameId": "74d55d760fa01449a948b2394e5f9b75",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "74d55d760fa01449a948b2394e5f9b75-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 47.5,
+          "americanOdds": -108
+        },
+        {
+          "id": "74d55d760fa01449a948b2394e5f9b75-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 47.5,
+          "americanOdds": -112
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "74d55d760fa01449a948b2394e5f9b75:FanDuel:totals"
+      }
+    },
+    {
+      "id": "4ccfae94cd012a831b8e7b9fbcbe8b02-fanduel-h2h",
+      "gameId": "4ccfae94cd012a831b8e7b9fbcbe8b02",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "4ccfae94cd012a831b8e7b9fbcbe8b02-h2h-0",
+          "label": "SMU Mustangs",
+          "participantId": "ncaaf-smu-mustangs",
+          "side": "away",
+          "americanOdds": 160
+        },
+        {
+          "id": "4ccfae94cd012a831b8e7b9fbcbe8b02-h2h-1",
+          "label": "UCLA Bruins",
+          "participantId": "ncaaf-ucla-bruins",
+          "side": "home",
+          "americanOdds": -192
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "4ccfae94cd012a831b8e7b9fbcbe8b02:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "4ccfae94cd012a831b8e7b9fbcbe8b02-fanduel-spreads",
+      "gameId": "4ccfae94cd012a831b8e7b9fbcbe8b02",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "4ccfae94cd012a831b8e7b9fbcbe8b02-spreads-0",
+          "label": "SMU Mustangs",
+          "participantId": "ncaaf-smu-mustangs",
+          "side": "away",
+          "line": 4.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "4ccfae94cd012a831b8e7b9fbcbe8b02-spreads-1",
+          "label": "UCLA Bruins",
+          "participantId": "ncaaf-ucla-bruins",
+          "side": "home",
+          "line": -4.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "4ccfae94cd012a831b8e7b9fbcbe8b02:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "4ccfae94cd012a831b8e7b9fbcbe8b02-fanduel-totals",
+      "gameId": "4ccfae94cd012a831b8e7b9fbcbe8b02",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "4ccfae94cd012a831b8e7b9fbcbe8b02-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 48.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "4ccfae94cd012a831b8e7b9fbcbe8b02-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 48.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "4ccfae94cd012a831b8e7b9fbcbe8b02:FanDuel:totals"
+      }
+    },
+    {
+      "id": "6fb5560b2b032d7240a494cbc5000df2-fanduel-h2h",
+      "gameId": "6fb5560b2b032d7240a494cbc5000df2",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "6fb5560b2b032d7240a494cbc5000df2-h2h-0",
+          "label": "Ole Miss Rebels",
+          "participantId": "ncaaf-ole-miss-rebels",
+          "side": "home",
+          "americanOdds": -108
+        },
+        {
+          "id": "6fb5560b2b032d7240a494cbc5000df2-h2h-1",
+          "label": "USC Trojans",
+          "participantId": "ncaaf-usc-trojans",
+          "side": "away",
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "6fb5560b2b032d7240a494cbc5000df2:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "6fb5560b2b032d7240a494cbc5000df2-fanduel-spreads",
+      "gameId": "6fb5560b2b032d7240a494cbc5000df2",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "6fb5560b2b032d7240a494cbc5000df2-spreads-0",
+          "label": "Ole Miss Rebels",
+          "participantId": "ncaaf-ole-miss-rebels",
+          "side": "home",
+          "line": 1.5,
+          "americanOdds": -120
+        },
+        {
+          "id": "6fb5560b2b032d7240a494cbc5000df2-spreads-1",
+          "label": "USC Trojans",
+          "participantId": "ncaaf-usc-trojans",
+          "side": "away",
+          "line": -1.5,
+          "americanOdds": 100
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "6fb5560b2b032d7240a494cbc5000df2:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "6fb5560b2b032d7240a494cbc5000df2-fanduel-totals",
+      "gameId": "6fb5560b2b032d7240a494cbc5000df2",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "6fb5560b2b032d7240a494cbc5000df2-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 58.5,
+          "americanOdds": -106
+        },
+        {
+          "id": "6fb5560b2b032d7240a494cbc5000df2-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 58.5,
+          "americanOdds": -114
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "6fb5560b2b032d7240a494cbc5000df2:FanDuel:totals"
+      }
+    },
+    {
+      "id": "ed40f38985b21820efafde652ce12530-fanduel-h2h",
+      "gameId": "ed40f38985b21820efafde652ce12530",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "ed40f38985b21820efafde652ce12530-h2h-0",
+          "label": "Baylor Bears",
+          "participantId": "ncaaf-baylor-bears",
+          "side": "away",
+          "americanOdds": 116
+        },
+        {
+          "id": "ed40f38985b21820efafde652ce12530-h2h-1",
+          "label": "Missouri Tigers",
+          "participantId": "ncaaf-missouri-tigers",
+          "side": "home",
+          "americanOdds": -138
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "ed40f38985b21820efafde652ce12530:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "ed40f38985b21820efafde652ce12530-fanduel-spreads",
+      "gameId": "ed40f38985b21820efafde652ce12530",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "ed40f38985b21820efafde652ce12530-spreads-0",
+          "label": "Baylor Bears",
+          "participantId": "ncaaf-baylor-bears",
+          "side": "away",
+          "line": 2.5,
+          "americanOdds": -105
+        },
+        {
+          "id": "ed40f38985b21820efafde652ce12530-spreads-1",
+          "label": "Missouri Tigers",
+          "participantId": "ncaaf-missouri-tigers",
+          "side": "home",
+          "line": -2.5,
+          "americanOdds": -115
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "ed40f38985b21820efafde652ce12530:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "ed40f38985b21820efafde652ce12530-fanduel-totals",
+      "gameId": "ed40f38985b21820efafde652ce12530",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "ed40f38985b21820efafde652ce12530-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 43.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "ed40f38985b21820efafde652ce12530-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 43.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "ed40f38985b21820efafde652ce12530:FanDuel:totals"
+      }
+    },
+    {
+      "id": "366e07cb355b054b5747aa173e789f93-draftkings-h2h",
+      "gameId": "366e07cb355b054b5747aa173e789f93",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "366e07cb355b054b5747aa173e789f93-h2h-0",
+          "label": "Iowa Hawkeyes",
+          "participantId": "ncaaf-iowa-hawkeyes",
+          "side": "away",
+          "americanOdds": 300
+        },
+        {
+          "id": "366e07cb355b054b5747aa173e789f93-h2h-1",
+          "label": "Notre Dame Fighting Irish",
+          "participantId": "ncaaf-notre-dame-fighting-irish",
+          "side": "home",
+          "americanOdds": -380
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-07T23:50:19Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "366e07cb355b054b5747aa173e789f93:DraftKings:h2h"
+      }
+    },
+    {
+      "id": "366e07cb355b054b5747aa173e789f93-draftkings-spreads",
+      "gameId": "366e07cb355b054b5747aa173e789f93",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "366e07cb355b054b5747aa173e789f93-spreads-0",
+          "label": "Iowa Hawkeyes",
+          "participantId": "ncaaf-iowa-hawkeyes",
+          "side": "away",
+          "line": 10.5,
+          "americanOdds": -120
+        },
+        {
+          "id": "366e07cb355b054b5747aa173e789f93-spreads-1",
+          "label": "Notre Dame Fighting Irish",
+          "participantId": "ncaaf-notre-dame-fighting-irish",
+          "side": "home",
+          "line": -10.5,
+          "americanOdds": 100
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-07T23:50:19Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "366e07cb355b054b5747aa173e789f93:DraftKings:spreads"
+      }
+    },
+    {
+      "id": "366e07cb355b054b5747aa173e789f93-draftkings-totals",
+      "gameId": "366e07cb355b054b5747aa173e789f93",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "366e07cb355b054b5747aa173e789f93-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 42.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "366e07cb355b054b5747aa173e789f93-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 42.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-07T23:50:19Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "366e07cb355b054b5747aa173e789f93:DraftKings:totals"
+      }
+    },
+    {
+      "id": "4dccf0f0b6da823c8123e0539eff1250-draftkings-h2h",
+      "gameId": "4dccf0f0b6da823c8123e0539eff1250",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "4dccf0f0b6da823c8123e0539eff1250-h2h-0",
+          "label": "Notre Dame Fighting Irish",
+          "participantId": "ncaaf-notre-dame-fighting-irish",
+          "side": "home",
+          "americanOdds": -285
+        },
+        {
+          "id": "4dccf0f0b6da823c8123e0539eff1250-h2h-1",
+          "label": "Tennessee Volunteers",
+          "participantId": "ncaaf-tennessee-volunteers",
+          "side": "away",
+          "americanOdds": 230
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-07T23:50:19Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "4dccf0f0b6da823c8123e0539eff1250:DraftKings:h2h"
+      }
+    },
+    {
+      "id": "4dccf0f0b6da823c8123e0539eff1250-draftkings-spreads",
+      "gameId": "4dccf0f0b6da823c8123e0539eff1250",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "4dccf0f0b6da823c8123e0539eff1250-spreads-0",
+          "label": "Notre Dame Fighting Irish",
+          "participantId": "ncaaf-notre-dame-fighting-irish",
+          "side": "home",
+          "line": -7.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "4dccf0f0b6da823c8123e0539eff1250-spreads-1",
+          "label": "Tennessee Volunteers",
+          "participantId": "ncaaf-tennessee-volunteers",
+          "side": "away",
+          "line": 7.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-07T23:50:19Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "4dccf0f0b6da823c8123e0539eff1250:DraftKings:spreads"
+      }
+    },
+    {
+      "id": "4dccf0f0b6da823c8123e0539eff1250-draftkings-totals",
+      "gameId": "4dccf0f0b6da823c8123e0539eff1250",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "4dccf0f0b6da823c8123e0539eff1250-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 44.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "4dccf0f0b6da823c8123e0539eff1250-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 44.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-07T23:50:19Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "4dccf0f0b6da823c8123e0539eff1250:DraftKings:totals"
+      }
+    },
+    {
+      "id": "876cebe00ff18f156e21963b04d2db57-draftkings-h2h",
+      "gameId": "876cebe00ff18f156e21963b04d2db57",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "876cebe00ff18f156e21963b04d2db57-h2h-0",
+          "label": "BYU Cougars",
+          "participantId": "ncaaf-byu-cougars",
+          "side": "away",
+          "americanOdds": 550
+        },
+        {
+          "id": "876cebe00ff18f156e21963b04d2db57-h2h-1",
+          "label": "Georgia Bulldogs",
+          "participantId": "ncaaf-georgia-bulldogs",
+          "side": "home",
+          "americanOdds": -800
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-07T23:50:19Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "876cebe00ff18f156e21963b04d2db57:DraftKings:h2h"
+      }
+    },
+    {
+      "id": "876cebe00ff18f156e21963b04d2db57-draftkings-spreads",
+      "gameId": "876cebe00ff18f156e21963b04d2db57",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "876cebe00ff18f156e21963b04d2db57-spreads-0",
+          "label": "BYU Cougars",
+          "participantId": "ncaaf-byu-cougars",
+          "side": "away",
+          "line": 16.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "876cebe00ff18f156e21963b04d2db57-spreads-1",
+          "label": "Georgia Bulldogs",
+          "participantId": "ncaaf-georgia-bulldogs",
+          "side": "home",
+          "line": -16.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-07T23:50:19Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "876cebe00ff18f156e21963b04d2db57:DraftKings:spreads"
+      }
+    },
+    {
+      "id": "876cebe00ff18f156e21963b04d2db57-draftkings-totals",
+      "gameId": "876cebe00ff18f156e21963b04d2db57",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "876cebe00ff18f156e21963b04d2db57-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 48.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "876cebe00ff18f156e21963b04d2db57-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 48.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-07T23:50:19Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "876cebe00ff18f156e21963b04d2db57:DraftKings:totals"
+      }
+    },
+    {
+      "id": "c50ba8aa619a54139df6e3acdfd4307e-draftkings-h2h",
+      "gameId": "c50ba8aa619a54139df6e3acdfd4307e",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "c50ba8aa619a54139df6e3acdfd4307e-h2h-0",
+          "label": "Georgia Bulldogs",
+          "participantId": "ncaaf-georgia-bulldogs",
+          "side": "home",
+          "americanOdds": -600
+        },
+        {
+          "id": "c50ba8aa619a54139df6e3acdfd4307e-h2h-1",
+          "label": "Indiana Hoosiers",
+          "participantId": "ncaaf-indiana-hoosiers",
+          "side": "away",
+          "americanOdds": 440
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-07T23:50:19Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "c50ba8aa619a54139df6e3acdfd4307e:DraftKings:h2h"
+      }
+    },
+    {
+      "id": "c50ba8aa619a54139df6e3acdfd4307e-draftkings-spreads",
+      "gameId": "c50ba8aa619a54139df6e3acdfd4307e",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "c50ba8aa619a54139df6e3acdfd4307e-spreads-0",
+          "label": "Georgia Bulldogs",
+          "participantId": "ncaaf-georgia-bulldogs",
+          "side": "home",
+          "line": -13.5,
+          "americanOdds": -105
+        },
+        {
+          "id": "c50ba8aa619a54139df6e3acdfd4307e-spreads-1",
+          "label": "Indiana Hoosiers",
+          "participantId": "ncaaf-indiana-hoosiers",
+          "side": "away",
+          "line": 13.5,
+          "americanOdds": -115
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-07T23:50:19Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "c50ba8aa619a54139df6e3acdfd4307e:DraftKings:spreads"
+      }
+    },
+    {
+      "id": "c50ba8aa619a54139df6e3acdfd4307e-draftkings-totals",
+      "gameId": "c50ba8aa619a54139df6e3acdfd4307e",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "c50ba8aa619a54139df6e3acdfd4307e-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 45.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "c50ba8aa619a54139df6e3acdfd4307e-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 45.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-07T23:50:19Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "c50ba8aa619a54139df6e3acdfd4307e:DraftKings:totals"
+      }
+    },
+    {
+      "id": "d5cae4cd064ed28305646a7d10837992-draftkings-h2h",
+      "gameId": "d5cae4cd064ed28305646a7d10837992",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "d5cae4cd064ed28305646a7d10837992-h2h-0",
+          "label": "Boise State Broncos",
+          "participantId": "ncaaf-boise-state-broncos",
+          "side": "away",
+          "americanOdds": 525
+        },
+        {
+          "id": "d5cae4cd064ed28305646a7d10837992-h2h-1",
+          "label": "Wake Forest Demon Deacons",
+          "participantId": "ncaaf-wake-forest-demon-deacons",
+          "side": "home",
+          "americanOdds": -750
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-07T23:50:19Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "d5cae4cd064ed28305646a7d10837992:DraftKings:h2h"
+      }
+    },
+    {
+      "id": "d5cae4cd064ed28305646a7d10837992-draftkings-spreads",
+      "gameId": "d5cae4cd064ed28305646a7d10837992",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "d5cae4cd064ed28305646a7d10837992-spreads-0",
+          "label": "Boise State Broncos",
+          "participantId": "ncaaf-boise-state-broncos",
+          "side": "away",
+          "line": 15.5,
+          "americanOdds": -105
+        },
+        {
+          "id": "d5cae4cd064ed28305646a7d10837992-spreads-1",
+          "label": "Wake Forest Demon Deacons",
+          "participantId": "ncaaf-wake-forest-demon-deacons",
+          "side": "home",
+          "line": -15.5,
+          "americanOdds": -115
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-07T23:50:19Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "d5cae4cd064ed28305646a7d10837992:DraftKings:spreads"
+      }
+    },
+    {
+      "id": "d5cae4cd064ed28305646a7d10837992-draftkings-totals",
+      "gameId": "d5cae4cd064ed28305646a7d10837992",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "d5cae4cd064ed28305646a7d10837992-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 60.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "d5cae4cd064ed28305646a7d10837992-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 60.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-07T23:50:19Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "d5cae4cd064ed28305646a7d10837992:DraftKings:totals"
+      }
+    },
+    {
+      "id": "5baeead62b33b3045724e68cfa228992-draftkings-h2h",
+      "gameId": "5baeead62b33b3045724e68cfa228992",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "5baeead62b33b3045724e68cfa228992-h2h-0",
+          "label": "Texas Longhorns",
+          "participantId": "ncaaf-texas-longhorns",
+          "side": "away",
+          "americanOdds": -135
+        },
+        {
+          "id": "5baeead62b33b3045724e68cfa228992-h2h-1",
+          "label": "Wake Forest Demon Deacons",
+          "participantId": "ncaaf-wake-forest-demon-deacons",
+          "side": "home",
+          "americanOdds": 114
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-07T23:50:19Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "5baeead62b33b3045724e68cfa228992:DraftKings:h2h"
+      }
+    },
+    {
+      "id": "5baeead62b33b3045724e68cfa228992-draftkings-spreads",
+      "gameId": "5baeead62b33b3045724e68cfa228992",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "5baeead62b33b3045724e68cfa228992-spreads-0",
+          "label": "Texas Longhorns",
+          "participantId": "ncaaf-texas-longhorns",
+          "side": "away",
+          "line": -2.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "5baeead62b33b3045724e68cfa228992-spreads-1",
+          "label": "Wake Forest Demon Deacons",
+          "participantId": "ncaaf-wake-forest-demon-deacons",
+          "side": "home",
+          "line": 2.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-07T23:50:19Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "5baeead62b33b3045724e68cfa228992:DraftKings:spreads"
+      }
+    },
+    {
+      "id": "5baeead62b33b3045724e68cfa228992-draftkings-totals",
+      "gameId": "5baeead62b33b3045724e68cfa228992",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "5baeead62b33b3045724e68cfa228992-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 48.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "5baeead62b33b3045724e68cfa228992-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 48.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2026-12-07T23:50:19Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "5baeead62b33b3045724e68cfa228992:DraftKings:totals"
+      }
+    },
+    {
+      "id": "497a309c88d6879588346836f8b74c4f-fanduel-h2h",
+      "gameId": "497a309c88d6879588346836f8b74c4f",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "497a309c88d6879588346836f8b74c4f-h2h-0",
+          "label": "Oklahoma Sooners",
+          "participantId": "ncaaf-oklahoma-sooners",
+          "side": "away",
+          "americanOdds": -250
+        },
+        {
+          "id": "497a309c88d6879588346836f8b74c4f-h2h-1",
+          "label": "Wisconsin Badgers",
+          "participantId": "ncaaf-wisconsin-badgers",
+          "side": "home",
+          "americanOdds": 205
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "497a309c88d6879588346836f8b74c4f:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "497a309c88d6879588346836f8b74c4f-fanduel-spreads",
+      "gameId": "497a309c88d6879588346836f8b74c4f",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "497a309c88d6879588346836f8b74c4f-spreads-0",
+          "label": "Oklahoma Sooners",
+          "participantId": "ncaaf-oklahoma-sooners",
+          "side": "away",
+          "line": -6.5,
+          "americanOdds": -105
+        },
+        {
+          "id": "497a309c88d6879588346836f8b74c4f-spreads-1",
+          "label": "Wisconsin Badgers",
+          "participantId": "ncaaf-wisconsin-badgers",
+          "side": "home",
+          "line": 6.5,
+          "americanOdds": -115
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "497a309c88d6879588346836f8b74c4f:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "497a309c88d6879588346836f8b74c4f-fanduel-totals",
+      "gameId": "497a309c88d6879588346836f8b74c4f",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "497a309c88d6879588346836f8b74c4f-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 37.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "497a309c88d6879588346836f8b74c4f-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 37.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "497a309c88d6879588346836f8b74c4f:FanDuel:totals"
+      }
+    },
+    {
+      "id": "500a7e732e1d2743b1e412c987f7a7be-fanduel-h2h",
+      "gameId": "500a7e732e1d2743b1e412c987f7a7be",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "500a7e732e1d2743b1e412c987f7a7be-h2h-0",
+          "label": "Louisiana Tech Bulldogs",
+          "participantId": "ncaaf-louisiana-tech-bulldogs",
+          "side": "home",
+          "americanOdds": -126
+        },
+        {
+          "id": "500a7e732e1d2743b1e412c987f7a7be-h2h-1",
+          "label": "Memphis Tigers",
+          "participantId": "ncaaf-memphis-tigers",
+          "side": "away",
+          "americanOdds": 104
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "500a7e732e1d2743b1e412c987f7a7be:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "500a7e732e1d2743b1e412c987f7a7be-fanduel-spreads",
+      "gameId": "500a7e732e1d2743b1e412c987f7a7be",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "500a7e732e1d2743b1e412c987f7a7be-spreads-0",
+          "label": "Louisiana Tech Bulldogs",
+          "participantId": "ncaaf-louisiana-tech-bulldogs",
+          "side": "home",
+          "line": -2.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "500a7e732e1d2743b1e412c987f7a7be-spreads-1",
+          "label": "Memphis Tigers",
+          "participantId": "ncaaf-memphis-tigers",
+          "side": "away",
+          "line": 2.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "500a7e732e1d2743b1e412c987f7a7be:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "500a7e732e1d2743b1e412c987f7a7be-fanduel-totals",
+      "gameId": "500a7e732e1d2743b1e412c987f7a7be",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "500a7e732e1d2743b1e412c987f7a7be-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 58.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "500a7e732e1d2743b1e412c987f7a7be-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 58.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "500a7e732e1d2743b1e412c987f7a7be:FanDuel:totals"
+      }
+    },
+    {
+      "id": "93abbd32f55bb5a1000a9fb5cb0081dd-fanduel-h2h",
+      "gameId": "93abbd32f55bb5a1000a9fb5cb0081dd",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "93abbd32f55bb5a1000a9fb5cb0081dd-h2h-0",
+          "label": "North Dakota State Bison",
+          "participantId": "ncaaf-north-dakota-state-bison",
+          "side": "home",
+          "americanOdds": -465
+        },
+        {
+          "id": "93abbd32f55bb5a1000a9fb5cb0081dd-h2h-1",
+          "label": "Ohio Bobcats",
+          "participantId": "ncaaf-ohio-bobcats",
+          "side": "away",
+          "americanOdds": 365
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "93abbd32f55bb5a1000a9fb5cb0081dd:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "93abbd32f55bb5a1000a9fb5cb0081dd-fanduel-spreads",
+      "gameId": "93abbd32f55bb5a1000a9fb5cb0081dd",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "93abbd32f55bb5a1000a9fb5cb0081dd-spreads-0",
+          "label": "North Dakota State Bison",
+          "participantId": "ncaaf-north-dakota-state-bison",
+          "side": "home",
+          "line": -10.5,
+          "americanOdds": -114
+        },
+        {
+          "id": "93abbd32f55bb5a1000a9fb5cb0081dd-spreads-1",
+          "label": "Ohio Bobcats",
+          "participantId": "ncaaf-ohio-bobcats",
+          "side": "away",
+          "line": 10.5,
+          "americanOdds": -106
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "93abbd32f55bb5a1000a9fb5cb0081dd:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "93abbd32f55bb5a1000a9fb5cb0081dd-fanduel-totals",
+      "gameId": "93abbd32f55bb5a1000a9fb5cb0081dd",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "93abbd32f55bb5a1000a9fb5cb0081dd-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 44.5,
+          "americanOdds": -115
+        },
+        {
+          "id": "93abbd32f55bb5a1000a9fb5cb0081dd-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 44.5,
+          "americanOdds": -105
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "93abbd32f55bb5a1000a9fb5cb0081dd:FanDuel:totals"
+      }
+    },
+    {
+      "id": "6e7f804bac7b9e6f87abf27f6a6c065f-fanduel-h2h",
+      "gameId": "6e7f804bac7b9e6f87abf27f6a6c065f",
+      "leagueId": "ncaaf",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "6e7f804bac7b9e6f87abf27f6a6c065f-h2h-0",
+          "label": "Iowa State Cyclones",
+          "participantId": "ncaaf-iowa-state-cyclones",
+          "side": "away",
+          "americanOdds": 184
+        },
+        {
+          "id": "6e7f804bac7b9e6f87abf27f6a6c065f-h2h-1",
+          "label": "LSU Tigers",
+          "participantId": "ncaaf-lsu-tigers",
+          "side": "home",
+          "americanOdds": -220
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "6e7f804bac7b9e6f87abf27f6a6c065f:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "6e7f804bac7b9e6f87abf27f6a6c065f-fanduel-spreads",
+      "gameId": "6e7f804bac7b9e6f87abf27f6a6c065f",
+      "leagueId": "ncaaf",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "6e7f804bac7b9e6f87abf27f6a6c065f-spreads-0",
+          "label": "Iowa State Cyclones",
+          "participantId": "ncaaf-iowa-state-cyclones",
+          "side": "away",
+          "line": 6.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "6e7f804bac7b9e6f87abf27f6a6c065f-spreads-1",
+          "label": "LSU Tigers",
+          "participantId": "ncaaf-lsu-tigers",
+          "side": "home",
+          "line": -6.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "6e7f804bac7b9e6f87abf27f6a6c065f:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "6e7f804bac7b9e6f87abf27f6a6c065f-fanduel-totals",
+      "gameId": "6e7f804bac7b9e6f87abf27f6a6c065f",
+      "leagueId": "ncaaf",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "6e7f804bac7b9e6f87abf27f6a6c065f-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 52.5,
+          "americanOdds": -105
+        },
+        {
+          "id": "6e7f804bac7b9e6f87abf27f6a6c065f-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 52.5,
+          "americanOdds": -115
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-07T23:51:41Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "6e7f804bac7b9e6f87abf27f6a6c065f:FanDuel:totals"
       }
     }
   ],
   "mode": "live",
   "provider": "the-odds-api-github-snapshot",
-  "fetchedAt": "2026-12-06T18:45:18.018Z",
-  "staleAt": "2026-12-08T00:45:18.018Z",
+  "fetchedAt": "2026-12-07T23:51:42.483Z",
+  "staleAt": "2026-12-09T05:51:42.484Z",
   "delayed": true,
   "warnings": [
     "Real provider snapshot — refreshed daily and on manual workflow runs, not in real time.",
