@@ -1,72 +1,6 @@
 {
   "data": [
     {
-      "id": "9a5909940102f54ed4492ad19236373b",
-      "leagueId": "nba",
-      "startTime": "2026-12-05T00:13:00Z",
-      "status": "final",
-      "statusDetail": "Final",
-      "homeTeam": {
-        "id": "nba-atlanta-hawks",
-        "leagueId": "nba",
-        "name": "Atlanta Hawks",
-        "shortName": "Hawks",
-        "abbreviation": "AH"
-      },
-      "awayTeam": {
-        "id": "nba-philadelphia-76ers",
-        "leagueId": "nba",
-        "name": "Philadelphia 76ers",
-        "shortName": "76ers",
-        "abbreviation": "P7"
-      },
-      "homeScore": {
-        "teamId": "nba-atlanta-hawks",
-        "total": 107
-      },
-      "awayScore": {
-        "teamId": "nba-philadelphia-76ers",
-        "total": 98
-      },
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "9a5909940102f54ed4492ad19236373b"
-      }
-    },
-    {
-      "id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
-      "leagueId": "nba",
-      "startTime": "2026-12-05T02:47:00Z",
-      "status": "final",
-      "statusDetail": "Final",
-      "homeTeam": {
-        "id": "nba-dallas-mavericks",
-        "leagueId": "nba",
-        "name": "Dallas Mavericks",
-        "shortName": "Mavericks",
-        "abbreviation": "DM"
-      },
-      "awayTeam": {
-        "id": "nba-san-antonio-spurs",
-        "leagueId": "nba",
-        "name": "San Antonio Spurs",
-        "shortName": "Spurs",
-        "abbreviation": "SAS"
-      },
-      "homeScore": {
-        "teamId": "nba-dallas-mavericks",
-        "total": 122
-      },
-      "awayScore": {
-        "teamId": "nba-san-antonio-spurs",
-        "total": 129
-      },
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "efc7c7c4a8de1f77ebb8ecd5d7282038"
-      }
-    },
-    {
       "id": "660e53501179ad96e6e960f9b259529e",
       "leagueId": "nba",
       "startTime": "2026-12-06T00:44:00Z",
@@ -366,8 +300,9 @@
     {
       "id": "940d19d7badf9ce2d7ed05d9a8554024",
       "leagueId": "nba",
-      "startTime": "2026-12-08T00:10:00Z",
-      "status": "scheduled",
+      "startTime": "2026-12-08T00:11:00Z",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "nba-indiana-pacers",
         "leagueId": "nba",
@@ -384,11 +319,11 @@
       },
       "homeScore": {
         "teamId": "nba-indiana-pacers",
-        "total": null
+        "total": 138
       },
       "awayScore": {
         "teamId": "nba-miami-heat",
-        "total": null
+        "total": 110
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -398,8 +333,9 @@
     {
       "id": "59ebce97464775b69a51777d9647b2e8",
       "leagueId": "nba",
-      "startTime": "2026-12-08T00:40:00Z",
-      "status": "scheduled",
+      "startTime": "2026-12-08T00:42:00Z",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "nba-toronto-raptors",
         "leagueId": "nba",
@@ -416,11 +352,11 @@
       },
       "homeScore": {
         "teamId": "nba-toronto-raptors",
-        "total": null
+        "total": 117
       },
       "awayScore": {
         "teamId": "nba-charlotte-hornets",
-        "total": null
+        "total": 111
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -430,8 +366,9 @@
     {
       "id": "47d21aa0e127c074ea66dd811163731b",
       "leagueId": "nba",
-      "startTime": "2026-12-08T01:10:00Z",
-      "status": "scheduled",
+      "startTime": "2026-12-08T01:11:00Z",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "nba-chicago-bulls",
         "leagueId": "nba",
@@ -448,11 +385,11 @@
       },
       "homeScore": {
         "teamId": "nba-chicago-bulls",
-        "total": null
+        "total": 91
       },
       "awayScore": {
         "teamId": "nba-brooklyn-nets",
-        "total": null
+        "total": 118
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -462,8 +399,9 @@
     {
       "id": "a7a7abf6dcc5b365e26e34e4205f08db",
       "leagueId": "nba",
-      "startTime": "2026-12-08T01:10:00Z",
-      "status": "scheduled",
+      "startTime": "2026-12-08T01:11:00Z",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "nba-new-orleans-pelicans",
         "leagueId": "nba",
@@ -480,11 +418,11 @@
       },
       "homeScore": {
         "teamId": "nba-new-orleans-pelicans",
-        "total": null
+        "total": 119
       },
       "awayScore": {
         "teamId": "nba-golden-state-warriors",
-        "total": null
+        "total": 120
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -558,8 +496,8 @@
   ],
   "mode": "live",
   "provider": "the-odds-api-github-snapshot",
-  "fetchedAt": "2026-12-07T23:51:42.483Z",
-  "staleAt": "2026-12-09T05:51:42.484Z",
+  "fetchedAt": "2026-12-08T21:57:56.822Z",
+  "staleAt": "2026-12-10T03:57:56.822Z",
   "delayed": true,
   "warnings": [
     "Real provider snapshot — refreshed daily and on manual workflow runs, not in real time.",

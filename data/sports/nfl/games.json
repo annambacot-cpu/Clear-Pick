@@ -399,8 +399,9 @@
     {
       "id": "0db4646c964ecdff19957373fe707546",
       "leagueId": "nfl",
-      "startTime": "2026-12-08T01:15:00Z",
-      "status": "scheduled",
+      "startTime": "2026-12-08T01:16:04Z",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "nfl-seattle-seahawks",
         "leagueId": "nfl",
@@ -417,11 +418,11 @@
       },
       "homeScore": {
         "teamId": "nfl-seattle-seahawks",
-        "total": null
+        "total": 36
       },
       "awayScore": {
         "teamId": "nfl-dallas-cowboys",
-        "total": null
+        "total": 10
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -907,12 +908,524 @@
         "provider": "the-odds-api",
         "externalId": "690e2ee2ed5f0875f7cbaecdc51373f5"
       }
+    },
+    {
+      "id": "790af233087803c297861901ffa271d7",
+      "leagueId": "nfl",
+      "startTime": "2026-12-18T01:15:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "nfl-los-angeles-chargers",
+        "leagueId": "nfl",
+        "name": "Los Angeles Chargers",
+        "shortName": "Chargers",
+        "abbreviation": "LAC"
+      },
+      "awayTeam": {
+        "id": "nfl-san-francisco-49ers",
+        "leagueId": "nfl",
+        "name": "San Francisco 49ers",
+        "shortName": "49ers",
+        "abbreviation": "SF4"
+      },
+      "homeScore": {
+        "teamId": "nfl-los-angeles-chargers",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "nfl-san-francisco-49ers",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "790af233087803c297861901ffa271d7"
+      }
+    },
+    {
+      "id": "171aba127aaad3dcbe32a02fc194eb32",
+      "leagueId": "nfl",
+      "startTime": "2026-12-19T22:00:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "nfl-philadelphia-eagles",
+        "leagueId": "nfl",
+        "name": "Philadelphia Eagles",
+        "shortName": "Eagles",
+        "abbreviation": "PE"
+      },
+      "awayTeam": {
+        "id": "nfl-seattle-seahawks",
+        "leagueId": "nfl",
+        "name": "Seattle Seahawks",
+        "shortName": "Seahawks",
+        "abbreviation": "SS"
+      },
+      "homeScore": {
+        "teamId": "nfl-philadelphia-eagles",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "nfl-seattle-seahawks",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "171aba127aaad3dcbe32a02fc194eb32"
+      }
+    },
+    {
+      "id": "784568b1df055bf7eb8780c110d5e910",
+      "leagueId": "nfl",
+      "startTime": "2026-12-20T01:20:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "nfl-buffalo-bills",
+        "leagueId": "nfl",
+        "name": "Buffalo Bills",
+        "shortName": "Bills",
+        "abbreviation": "BB"
+      },
+      "awayTeam": {
+        "id": "nfl-chicago-bears",
+        "leagueId": "nfl",
+        "name": "Chicago Bears",
+        "shortName": "Bears",
+        "abbreviation": "CB"
+      },
+      "homeScore": {
+        "teamId": "nfl-buffalo-bills",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "nfl-chicago-bears",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "784568b1df055bf7eb8780c110d5e910"
+      }
+    },
+    {
+      "id": "5931eee49f5f2656a5344e1388a68816",
+      "leagueId": "nfl",
+      "startTime": "2026-12-20T18:00:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "nfl-washington-commanders",
+        "leagueId": "nfl",
+        "name": "Washington Commanders",
+        "shortName": "Commanders",
+        "abbreviation": "WC"
+      },
+      "awayTeam": {
+        "id": "nfl-atlanta-falcons",
+        "leagueId": "nfl",
+        "name": "Atlanta Falcons",
+        "shortName": "Falcons",
+        "abbreviation": "AF"
+      },
+      "homeScore": {
+        "teamId": "nfl-washington-commanders",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "nfl-atlanta-falcons",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "5931eee49f5f2656a5344e1388a68816"
+      }
+    },
+    {
+      "id": "2f4b1899c1c278947920e0254b682d90",
+      "leagueId": "nfl",
+      "startTime": "2026-12-20T18:00:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "nfl-pittsburgh-steelers",
+        "leagueId": "nfl",
+        "name": "Pittsburgh Steelers",
+        "shortName": "Steelers",
+        "abbreviation": "PS"
+      },
+      "awayTeam": {
+        "id": "nfl-baltimore-ravens",
+        "leagueId": "nfl",
+        "name": "Baltimore Ravens",
+        "shortName": "Ravens",
+        "abbreviation": "BR"
+      },
+      "homeScore": {
+        "teamId": "nfl-pittsburgh-steelers",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "nfl-baltimore-ravens",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "2f4b1899c1c278947920e0254b682d90"
+      }
+    },
+    {
+      "id": "000fc688beb4fc004ecdad115d9adb1c",
+      "leagueId": "nfl",
+      "startTime": "2026-12-20T18:00:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "nfl-carolina-panthers",
+        "leagueId": "nfl",
+        "name": "Carolina Panthers",
+        "shortName": "Panthers",
+        "abbreviation": "CP"
+      },
+      "awayTeam": {
+        "id": "nfl-cincinnati-bengals",
+        "leagueId": "nfl",
+        "name": "Cincinnati Bengals",
+        "shortName": "Bengals",
+        "abbreviation": "CB"
+      },
+      "homeScore": {
+        "teamId": "nfl-carolina-panthers",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "nfl-cincinnati-bengals",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "000fc688beb4fc004ecdad115d9adb1c"
+      }
+    },
+    {
+      "id": "1cb23c83ae4af84cffcdae6b31d06e83",
+      "leagueId": "nfl",
+      "startTime": "2026-12-20T18:00:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "nfl-new-york-giants",
+        "leagueId": "nfl",
+        "name": "New York Giants",
+        "shortName": "Giants",
+        "abbreviation": "NYG"
+      },
+      "awayTeam": {
+        "id": "nfl-cleveland-browns",
+        "leagueId": "nfl",
+        "name": "Cleveland Browns",
+        "shortName": "Browns",
+        "abbreviation": "CB"
+      },
+      "homeScore": {
+        "teamId": "nfl-new-york-giants",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "nfl-cleveland-browns",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "1cb23c83ae4af84cffcdae6b31d06e83"
+      }
+    },
+    {
+      "id": "99719df35bc2efdcc72096f865ed8841",
+      "leagueId": "nfl",
+      "startTime": "2026-12-20T18:00:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "nfl-green-bay-packers",
+        "leagueId": "nfl",
+        "name": "Green Bay Packers",
+        "shortName": "Packers",
+        "abbreviation": "GBP"
+      },
+      "awayTeam": {
+        "id": "nfl-miami-dolphins",
+        "leagueId": "nfl",
+        "name": "Miami Dolphins",
+        "shortName": "Dolphins",
+        "abbreviation": "MD"
+      },
+      "homeScore": {
+        "teamId": "nfl-green-bay-packers",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "nfl-miami-dolphins",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "99719df35bc2efdcc72096f865ed8841"
+      }
+    },
+    {
+      "id": "29211b6e78461220a2833184233f70e5",
+      "leagueId": "nfl",
+      "startTime": "2026-12-20T18:00:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "nfl-houston-texans",
+        "leagueId": "nfl",
+        "name": "Houston Texans",
+        "shortName": "Texans",
+        "abbreviation": "HT"
+      },
+      "awayTeam": {
+        "id": "nfl-jacksonville-jaguars",
+        "leagueId": "nfl",
+        "name": "Jacksonville Jaguars",
+        "shortName": "Jaguars",
+        "abbreviation": "JJ"
+      },
+      "homeScore": {
+        "teamId": "nfl-houston-texans",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "nfl-jacksonville-jaguars",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "29211b6e78461220a2833184233f70e5"
+      }
+    },
+    {
+      "id": "3b696c07ff6a1ef461d023a73db17584",
+      "leagueId": "nfl",
+      "startTime": "2026-12-20T18:00:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "nfl-tennessee-titans",
+        "leagueId": "nfl",
+        "name": "Tennessee Titans",
+        "shortName": "Titans",
+        "abbreviation": "TT"
+      },
+      "awayTeam": {
+        "id": "nfl-indianapolis-colts",
+        "leagueId": "nfl",
+        "name": "Indianapolis Colts",
+        "shortName": "Colts",
+        "abbreviation": "IC"
+      },
+      "homeScore": {
+        "teamId": "nfl-tennessee-titans",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "nfl-indianapolis-colts",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "3b696c07ff6a1ef461d023a73db17584"
+      }
+    },
+    {
+      "id": "e15a91cebf3480ff0b93b4fbacb09797",
+      "leagueId": "nfl",
+      "startTime": "2026-12-20T18:00:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "nfl-tampa-bay-buccaneers",
+        "leagueId": "nfl",
+        "name": "Tampa Bay Buccaneers",
+        "shortName": "Buccaneers",
+        "abbreviation": "TBB"
+      },
+      "awayTeam": {
+        "id": "nfl-new-orleans-saints",
+        "leagueId": "nfl",
+        "name": "New Orleans Saints",
+        "shortName": "Saints",
+        "abbreviation": "NOS"
+      },
+      "homeScore": {
+        "teamId": "nfl-tampa-bay-buccaneers",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "nfl-new-orleans-saints",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "e15a91cebf3480ff0b93b4fbacb09797"
+      }
+    },
+    {
+      "id": "d8cd12e7684fa2aa39f5b188ef6e62e0",
+      "leagueId": "nfl",
+      "startTime": "2026-12-20T21:05:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "nfl-arizona-cardinals",
+        "leagueId": "nfl",
+        "name": "Arizona Cardinals",
+        "shortName": "Cardinals",
+        "abbreviation": "AC"
+      },
+      "awayTeam": {
+        "id": "nfl-new-york-jets",
+        "leagueId": "nfl",
+        "name": "New York Jets",
+        "shortName": "Jets",
+        "abbreviation": "NYJ"
+      },
+      "homeScore": {
+        "teamId": "nfl-arizona-cardinals",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "nfl-new-york-jets",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "d8cd12e7684fa2aa39f5b188ef6e62e0"
+      }
+    },
+    {
+      "id": "77396e9d565860fbfd05779028223a8a",
+      "leagueId": "nfl",
+      "startTime": "2026-12-20T21:25:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "nfl-los-angeles-rams",
+        "leagueId": "nfl",
+        "name": "Los Angeles Rams",
+        "shortName": "Rams",
+        "abbreviation": "LAR"
+      },
+      "awayTeam": {
+        "id": "nfl-dallas-cowboys",
+        "leagueId": "nfl",
+        "name": "Dallas Cowboys",
+        "shortName": "Cowboys",
+        "abbreviation": "DC"
+      },
+      "homeScore": {
+        "teamId": "nfl-los-angeles-rams",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "nfl-dallas-cowboys",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "77396e9d565860fbfd05779028223a8a"
+      }
+    },
+    {
+      "id": "9f507007b9c0a7082c1471a5fa841336",
+      "leagueId": "nfl",
+      "startTime": "2026-12-20T21:25:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "nfl-las-vegas-raiders",
+        "leagueId": "nfl",
+        "name": "Las Vegas Raiders",
+        "shortName": "Raiders",
+        "abbreviation": "LVR"
+      },
+      "awayTeam": {
+        "id": "nfl-denver-broncos",
+        "leagueId": "nfl",
+        "name": "Denver Broncos",
+        "shortName": "Broncos",
+        "abbreviation": "DB"
+      },
+      "homeScore": {
+        "teamId": "nfl-las-vegas-raiders",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "nfl-denver-broncos",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "9f507007b9c0a7082c1471a5fa841336"
+      }
+    },
+    {
+      "id": "b34897a0368d570291d44e176c0c2331",
+      "leagueId": "nfl",
+      "startTime": "2026-12-21T01:20:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "nfl-minnesota-vikings",
+        "leagueId": "nfl",
+        "name": "Minnesota Vikings",
+        "shortName": "Vikings",
+        "abbreviation": "MV"
+      },
+      "awayTeam": {
+        "id": "nfl-detroit-lions",
+        "leagueId": "nfl",
+        "name": "Detroit Lions",
+        "shortName": "Lions",
+        "abbreviation": "DL"
+      },
+      "homeScore": {
+        "teamId": "nfl-minnesota-vikings",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "nfl-detroit-lions",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "b34897a0368d570291d44e176c0c2331"
+      }
+    },
+    {
+      "id": "b2759105c27a25289ea1938f290c50fd",
+      "leagueId": "nfl",
+      "startTime": "2026-12-22T01:15:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "nfl-kansas-city-chiefs",
+        "leagueId": "nfl",
+        "name": "Kansas City Chiefs",
+        "shortName": "Chiefs",
+        "abbreviation": "KCC"
+      },
+      "awayTeam": {
+        "id": "nfl-new-england-patriots",
+        "leagueId": "nfl",
+        "name": "New England Patriots",
+        "shortName": "Patriots",
+        "abbreviation": "NEP"
+      },
+      "homeScore": {
+        "teamId": "nfl-kansas-city-chiefs",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "nfl-new-england-patriots",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "b2759105c27a25289ea1938f290c50fd"
+      }
     }
   ],
   "mode": "live",
   "provider": "the-odds-api-github-snapshot",
-  "fetchedAt": "2026-12-07T23:51:42.483Z",
-  "staleAt": "2026-12-09T05:51:42.484Z",
+  "fetchedAt": "2026-12-08T21:57:56.822Z",
+  "staleAt": "2026-12-10T03:57:56.822Z",
   "delayed": true,
   "warnings": [
     "Real provider snapshot — refreshed daily and on manual workflow runs, not in real time.",
