@@ -1,105 +1,6 @@
 {
   "data": [
     {
-      "id": "b8725d38e30dcd0b3f19e689a65387d9",
-      "leagueId": "soccer_epl",
-      "startTime": "2026-12-06T14:00:00Z",
-      "status": "final",
-      "statusDetail": "Final",
-      "homeTeam": {
-        "id": "soccer_epl-everton",
-        "leagueId": "soccer_epl",
-        "name": "Everton",
-        "shortName": "Everton",
-        "abbreviation": "EVE"
-      },
-      "awayTeam": {
-        "id": "soccer_epl-fulham",
-        "leagueId": "soccer_epl",
-        "name": "Fulham",
-        "shortName": "Fulham",
-        "abbreviation": "FUL"
-      },
-      "homeScore": {
-        "teamId": "soccer_epl-everton",
-        "total": 2
-      },
-      "awayScore": {
-        "teamId": "soccer_epl-fulham",
-        "total": 2
-      },
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "b8725d38e30dcd0b3f19e689a65387d9"
-      }
-    },
-    {
-      "id": "e6ead961d2200d2a81bb31c2e3e4b09b",
-      "leagueId": "soccer_epl",
-      "startTime": "2026-12-06T14:00:00Z",
-      "status": "final",
-      "statusDetail": "Final",
-      "homeTeam": {
-        "id": "soccer_epl-newcastle-united",
-        "leagueId": "soccer_epl",
-        "name": "Newcastle United",
-        "shortName": "United",
-        "abbreviation": "NU"
-      },
-      "awayTeam": {
-        "id": "soccer_epl-sunderland",
-        "leagueId": "soccer_epl",
-        "name": "Sunderland",
-        "shortName": "Sunderland",
-        "abbreviation": "SUN"
-      },
-      "homeScore": {
-        "teamId": "soccer_epl-newcastle-united",
-        "total": 0
-      },
-      "awayScore": {
-        "teamId": "soccer_epl-sunderland",
-        "total": 1
-      },
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "e6ead961d2200d2a81bb31c2e3e4b09b"
-      }
-    },
-    {
-      "id": "cd691e8b28d5b604d02299341205b52c",
-      "leagueId": "soccer_epl",
-      "startTime": "2026-12-06T16:30:00Z",
-      "status": "final",
-      "statusDetail": "Final",
-      "homeTeam": {
-        "id": "soccer_epl-tottenham-hotspur",
-        "leagueId": "soccer_epl",
-        "name": "Tottenham Hotspur",
-        "shortName": "Hotspur",
-        "abbreviation": "TH"
-      },
-      "awayTeam": {
-        "id": "soccer_epl-arsenal",
-        "leagueId": "soccer_epl",
-        "name": "Arsenal",
-        "shortName": "Arsenal",
-        "abbreviation": "ARS"
-      },
-      "homeScore": {
-        "teamId": "soccer_epl-tottenham-hotspur",
-        "total": 1
-      },
-      "awayScore": {
-        "teamId": "soccer_epl-arsenal",
-        "total": 1
-      },
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "cd691e8b28d5b604d02299341205b52c"
-      }
-    },
-    {
       "id": "801891db3ea7475f18fd0a6454759397",
       "leagueId": "soccer_epl",
       "startTime": "2026-12-12T15:00:00Z",
@@ -742,8 +643,8 @@
   ],
   "mode": "live",
   "provider": "the-odds-api-github-snapshot",
-  "fetchedAt": "2026-12-08T21:57:56.822Z",
-  "staleAt": "2026-12-10T03:57:56.822Z",
+  "fetchedAt": "2026-12-10T00:56:36.115Z",
+  "staleAt": "2026-12-11T06:56:36.115Z",
   "delayed": true,
   "warnings": [
     "Real provider snapshot — refreshed daily and on manual workflow runs, not in real time.",
