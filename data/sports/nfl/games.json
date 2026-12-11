@@ -1,76 +1,10 @@
 {
   "data": [
     {
-      "id": "26bf8e165d2d273ed0772a355f07ab16",
-      "leagueId": "nfl",
-      "startTime": "2026-12-07T01:22:45Z",
-      "status": "final",
-      "statusDetail": "Final",
-      "homeTeam": {
-        "id": "nfl-pittsburgh-steelers",
-        "leagueId": "nfl",
-        "name": "Pittsburgh Steelers",
-        "shortName": "Steelers",
-        "abbreviation": "PS"
-      },
-      "awayTeam": {
-        "id": "nfl-houston-texans",
-        "leagueId": "nfl",
-        "name": "Houston Texans",
-        "shortName": "Texans",
-        "abbreviation": "HT"
-      },
-      "homeScore": {
-        "teamId": "nfl-pittsburgh-steelers",
-        "total": 13
-      },
-      "awayScore": {
-        "teamId": "nfl-houston-texans",
-        "total": 10
-      },
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "26bf8e165d2d273ed0772a355f07ab16"
-      }
-    },
-    {
-      "id": "0db4646c964ecdff19957373fe707546",
-      "leagueId": "nfl",
-      "startTime": "2026-12-08T01:16:04Z",
-      "status": "final",
-      "statusDetail": "Final",
-      "homeTeam": {
-        "id": "nfl-seattle-seahawks",
-        "leagueId": "nfl",
-        "name": "Seattle Seahawks",
-        "shortName": "Seahawks",
-        "abbreviation": "SS"
-      },
-      "awayTeam": {
-        "id": "nfl-dallas-cowboys",
-        "leagueId": "nfl",
-        "name": "Dallas Cowboys",
-        "shortName": "Cowboys",
-        "abbreviation": "DC"
-      },
-      "homeScore": {
-        "teamId": "nfl-seattle-seahawks",
-        "total": 36
-      },
-      "awayScore": {
-        "teamId": "nfl-dallas-cowboys",
-        "total": 10
-      },
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "0db4646c964ecdff19957373fe707546"
-      }
-    },
-    {
       "id": "01548e41e7ba5318bb25c9bc2a32f73d",
       "leagueId": "nfl",
-      "startTime": "2026-12-11T01:15:00Z",
-      "status": "scheduled",
+      "startTime": "2026-12-11T01:16:08Z",
+      "status": "live",
       "homeTeam": {
         "id": "nfl-new-england-patriots",
         "leagueId": "nfl",
@@ -87,11 +21,11 @@
       },
       "homeScore": {
         "teamId": "nfl-new-england-patriots",
-        "total": null
+        "total": 6
       },
       "awayScore": {
         "teamId": "nfl-minnesota-vikings",
-        "total": null
+        "total": 7
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -993,76 +927,12 @@
         "provider": "the-odds-api",
         "externalId": "9f507007b9c0a7082c1471a5fa841336"
       }
-    },
-    {
-      "id": "b34897a0368d570291d44e176c0c2331",
-      "leagueId": "nfl",
-      "startTime": "2026-12-21T01:20:00Z",
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "nfl-minnesota-vikings",
-        "leagueId": "nfl",
-        "name": "Minnesota Vikings",
-        "shortName": "Vikings",
-        "abbreviation": "MV"
-      },
-      "awayTeam": {
-        "id": "nfl-detroit-lions",
-        "leagueId": "nfl",
-        "name": "Detroit Lions",
-        "shortName": "Lions",
-        "abbreviation": "DL"
-      },
-      "homeScore": {
-        "teamId": "nfl-minnesota-vikings",
-        "total": null
-      },
-      "awayScore": {
-        "teamId": "nfl-detroit-lions",
-        "total": null
-      },
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "b34897a0368d570291d44e176c0c2331"
-      }
-    },
-    {
-      "id": "b2759105c27a25289ea1938f290c50fd",
-      "leagueId": "nfl",
-      "startTime": "2026-12-22T01:15:00Z",
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "nfl-kansas-city-chiefs",
-        "leagueId": "nfl",
-        "name": "Kansas City Chiefs",
-        "shortName": "Chiefs",
-        "abbreviation": "KCC"
-      },
-      "awayTeam": {
-        "id": "nfl-new-england-patriots",
-        "leagueId": "nfl",
-        "name": "New England Patriots",
-        "shortName": "Patriots",
-        "abbreviation": "NEP"
-      },
-      "homeScore": {
-        "teamId": "nfl-kansas-city-chiefs",
-        "total": null
-      },
-      "awayScore": {
-        "teamId": "nfl-new-england-patriots",
-        "total": null
-      },
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "b2759105c27a25289ea1938f290c50fd"
-      }
     }
   ],
   "mode": "live",
   "provider": "the-odds-api-github-snapshot",
-  "fetchedAt": "2026-12-10T00:56:36.115Z",
-  "staleAt": "2026-12-11T06:56:36.115Z",
+  "fetchedAt": "2026-12-11T03:34:43.249Z",
+  "staleAt": "2026-12-12T09:34:43.250Z",
   "delayed": true,
   "warnings": [
     "Real provider snapshot — refreshed daily and on manual workflow runs, not in real time.",
