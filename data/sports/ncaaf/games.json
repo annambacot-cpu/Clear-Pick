@@ -6,25 +6,25 @@
       "startTime": "2026-12-12T20:00:00Z",
       "status": "scheduled",
       "homeTeam": {
-        "id": "ncaaf-army-black-knights",
-        "leagueId": "ncaaf",
-        "name": "Army Black Knights",
-        "shortName": "Knights",
-        "abbreviation": "ABK"
-      },
-      "awayTeam": {
         "id": "ncaaf-navy-midshipmen",
         "leagueId": "ncaaf",
         "name": "Navy Midshipmen",
         "shortName": "Midshipmen",
         "abbreviation": "NM"
       },
+      "awayTeam": {
+        "id": "ncaaf-army-black-knights",
+        "leagueId": "ncaaf",
+        "name": "Army Black Knights",
+        "shortName": "Knights",
+        "abbreviation": "ABK"
+      },
       "homeScore": {
-        "teamId": "ncaaf-army-black-knights",
+        "teamId": "ncaaf-navy-midshipmen",
         "total": null
       },
       "awayScore": {
-        "teamId": "ncaaf-navy-midshipmen",
+        "teamId": "ncaaf-army-black-knights",
         "total": null
       },
       "providerRef": {
@@ -1571,8 +1571,8 @@
   ],
   "mode": "live",
   "provider": "the-odds-api-github-snapshot",
-  "fetchedAt": "2026-12-10T00:56:36.115Z",
-  "staleAt": "2026-12-11T06:56:36.115Z",
+  "fetchedAt": "2026-12-12T03:26:32.928Z",
+  "staleAt": "2026-12-13T09:26:32.928Z",
   "delayed": true,
   "warnings": [
     "Real provider snapshot — refreshed daily and on manual workflow runs, not in real time.",
