@@ -4,7 +4,8 @@
       "id": "801891db3ea7475f18fd0a6454759397",
       "leagueId": "soccer_epl",
       "startTime": "2026-12-12T15:00:00Z",
-      "status": "scheduled",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "soccer_epl-fulham",
         "leagueId": "soccer_epl",
@@ -21,11 +22,11 @@
       },
       "homeScore": {
         "teamId": "soccer_epl-fulham",
-        "total": null
+        "total": 0
       },
       "awayScore": {
         "teamId": "soccer_epl-brentford",
-        "total": null
+        "total": 2
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -36,7 +37,8 @@
       "id": "719efb642d4e7a8c77f8eb9bd37e0039",
       "leagueId": "soccer_epl",
       "startTime": "2026-12-12T15:00:00Z",
-      "status": "scheduled",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "soccer_epl-ipswich-town",
         "leagueId": "soccer_epl",
@@ -53,11 +55,11 @@
       },
       "homeScore": {
         "teamId": "soccer_epl-ipswich-town",
-        "total": null
+        "total": 0
       },
       "awayScore": {
         "teamId": "soccer_epl-newcastle-united",
-        "total": null
+        "total": 3
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -68,7 +70,8 @@
       "id": "6531f078db2bf0b53d3ea3c067f0ea9d",
       "leagueId": "soccer_epl",
       "startTime": "2026-12-12T15:00:00Z",
-      "status": "scheduled",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "soccer_epl-liverpool",
         "leagueId": "soccer_epl",
@@ -85,11 +88,11 @@
       },
       "homeScore": {
         "teamId": "soccer_epl-liverpool",
-        "total": null
+        "total": 0
       },
       "awayScore": {
         "teamId": "soccer_epl-leeds-united",
-        "total": null
+        "total": 0
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -100,7 +103,8 @@
       "id": "6f104e29ae14ebba34d3b1059afbb51b",
       "leagueId": "soccer_epl",
       "startTime": "2026-12-12T17:30:00Z",
-      "status": "scheduled",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "soccer_epl-manchester-city",
         "leagueId": "soccer_epl",
@@ -117,11 +121,11 @@
       },
       "homeScore": {
         "teamId": "soccer_epl-manchester-city",
-        "total": null
+        "total": 3
       },
       "awayScore": {
         "teamId": "soccer_epl-chelsea",
-        "total": null
+        "total": 3
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -639,12 +643,172 @@
         "provider": "the-odds-api",
         "externalId": "99bda48fd8bed04e7157ac15a1b50a9a"
       }
+    },
+    {
+      "id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+      "leagueId": "soccer_epl",
+      "startTime": "2026-12-26T12:30:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "soccer_epl-aston-villa",
+        "leagueId": "soccer_epl",
+        "name": "Aston Villa",
+        "shortName": "Villa",
+        "abbreviation": "AV"
+      },
+      "awayTeam": {
+        "id": "soccer_epl-leeds-united",
+        "leagueId": "soccer_epl",
+        "name": "Leeds United",
+        "shortName": "United",
+        "abbreviation": "LU"
+      },
+      "homeScore": {
+        "teamId": "soccer_epl-aston-villa",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "soccer_epl-leeds-united",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "9b2b8f1670af8c1e03edf1e9f5e2e2f7"
+      }
+    },
+    {
+      "id": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
+      "leagueId": "soccer_epl",
+      "startTime": "2026-12-26T15:00:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "soccer_epl-tottenham-hotspur",
+        "leagueId": "soccer_epl",
+        "name": "Tottenham Hotspur",
+        "shortName": "Hotspur",
+        "abbreviation": "TH"
+      },
+      "awayTeam": {
+        "id": "soccer_epl-bournemouth",
+        "leagueId": "soccer_epl",
+        "name": "Bournemouth",
+        "shortName": "Bournemouth",
+        "abbreviation": "BOU"
+      },
+      "homeScore": {
+        "teamId": "soccer_epl-tottenham-hotspur",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "soccer_epl-bournemouth",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25"
+      }
+    },
+    {
+      "id": "a9308d139486c3c9767c76add61aada4",
+      "leagueId": "soccer_epl",
+      "startTime": "2026-12-26T15:00:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "soccer_epl-ipswich-town",
+        "leagueId": "soccer_epl",
+        "name": "Ipswich Town",
+        "shortName": "Town",
+        "abbreviation": "IT"
+      },
+      "awayTeam": {
+        "id": "soccer_epl-brentford",
+        "leagueId": "soccer_epl",
+        "name": "Brentford",
+        "shortName": "Brentford",
+        "abbreviation": "BRE"
+      },
+      "homeScore": {
+        "teamId": "soccer_epl-ipswich-town",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "soccer_epl-brentford",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "a9308d139486c3c9767c76add61aada4"
+      }
+    },
+    {
+      "id": "e2a2fa09d2bd02cdc67c863c701b4d39",
+      "leagueId": "soccer_epl",
+      "startTime": "2026-12-26T15:00:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "soccer_epl-fulham",
+        "leagueId": "soccer_epl",
+        "name": "Fulham",
+        "shortName": "Fulham",
+        "abbreviation": "FUL"
+      },
+      "awayTeam": {
+        "id": "soccer_epl-brighton-and-hove-albion",
+        "leagueId": "soccer_epl",
+        "name": "Brighton and Hove Albion",
+        "shortName": "Albion",
+        "abbreviation": "BAH"
+      },
+      "homeScore": {
+        "teamId": "soccer_epl-fulham",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "soccer_epl-brighton-and-hove-albion",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "e2a2fa09d2bd02cdc67c863c701b4d39"
+      }
+    },
+    {
+      "id": "7064340b123ba9c9621fc6e531258efa",
+      "leagueId": "soccer_epl",
+      "startTime": "2026-12-26T15:00:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "soccer_epl-everton",
+        "leagueId": "soccer_epl",
+        "name": "Everton",
+        "shortName": "Everton",
+        "abbreviation": "EVE"
+      },
+      "awayTeam": {
+        "id": "soccer_epl-sunderland",
+        "leagueId": "soccer_epl",
+        "name": "Sunderland",
+        "shortName": "Sunderland",
+        "abbreviation": "SUN"
+      },
+      "homeScore": {
+        "teamId": "soccer_epl-everton",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "soccer_epl-sunderland",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "7064340b123ba9c9621fc6e531258efa"
+      }
     }
   ],
   "mode": "live",
   "provider": "the-odds-api-github-snapshot",
-  "fetchedAt": "2026-12-12T03:26:32.928Z",
-  "staleAt": "2026-12-13T09:26:32.928Z",
+  "fetchedAt": "2026-12-13T02:03:40.433Z",
+  "staleAt": "2026-12-14T08:03:40.433Z",
   "delayed": true,
   "warnings": [
     "Real provider snapshot — refreshed daily and on manual workflow runs, not in real time.",

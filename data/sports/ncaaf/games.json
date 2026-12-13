@@ -3,8 +3,9 @@
     {
       "id": "ea19c798fc1f9c5f8c38a3a60be9448f",
       "leagueId": "ncaaf",
-      "startTime": "2026-12-12T20:00:00Z",
-      "status": "scheduled",
+      "startTime": "2026-12-12T20:13:56Z",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "ncaaf-navy-midshipmen",
         "leagueId": "ncaaf",
@@ -21,11 +22,11 @@
       },
       "homeScore": {
         "teamId": "ncaaf-navy-midshipmen",
-        "total": null
+        "total": 24
       },
       "awayScore": {
         "teamId": "ncaaf-army-black-knights",
-        "total": null
+        "total": 27
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -1571,8 +1572,8 @@
   ],
   "mode": "live",
   "provider": "the-odds-api-github-snapshot",
-  "fetchedAt": "2026-12-12T03:26:32.928Z",
-  "staleAt": "2026-12-13T09:26:32.928Z",
+  "fetchedAt": "2026-12-13T02:03:40.433Z",
+  "staleAt": "2026-12-14T08:03:40.433Z",
   "delayed": true,
   "warnings": [
     "Real provider snapshot — refreshed daily and on manual workflow runs, not in real time.",
