@@ -400,7 +400,8 @@
       "id": "c4877c048defcb80e0ab37c0688f37f6",
       "leagueId": "nfl",
       "startTime": "2026-12-14T01:22:57Z",
-      "status": "live",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "nfl-green-bay-packers",
         "leagueId": "nfl",
@@ -417,11 +418,11 @@
       },
       "homeScore": {
         "teamId": "nfl-green-bay-packers",
-        "total": 3
+        "total": 37
       },
       "awayScore": {
         "teamId": "nfl-buffalo-bills",
-        "total": 7
+        "total": 40
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -431,8 +432,9 @@
     {
       "id": "690e2ee2ed5f0875f7cbaecdc51373f5",
       "leagueId": "nfl",
-      "startTime": "2026-12-15T01:15:00Z",
-      "status": "scheduled",
+      "startTime": "2026-12-15T01:15:53Z",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "nfl-jacksonville-jaguars",
         "leagueId": "nfl",
@@ -449,11 +451,11 @@
       },
       "homeScore": {
         "teamId": "nfl-jacksonville-jaguars",
-        "total": null
+        "total": 27
       },
       "awayScore": {
         "teamId": "nfl-pittsburgh-steelers",
-        "total": null
+        "total": 9
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -522,6 +524,38 @@
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "171aba127aaad3dcbe32a02fc194eb32"
+      }
+    },
+    {
+      "id": "784568b1df055bf7eb8780c110d5e910",
+      "leagueId": "nfl",
+      "startTime": "2026-12-20T01:20:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "nfl-buffalo-bills",
+        "leagueId": "nfl",
+        "name": "Buffalo Bills",
+        "shortName": "Bills",
+        "abbreviation": "BB"
+      },
+      "awayTeam": {
+        "id": "nfl-chicago-bears",
+        "leagueId": "nfl",
+        "name": "Chicago Bears",
+        "shortName": "Bears",
+        "abbreviation": "CB"
+      },
+      "homeScore": {
+        "teamId": "nfl-buffalo-bills",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "nfl-chicago-bears",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "784568b1df055bf7eb8780c110d5e910"
       }
     },
     {
@@ -650,6 +684,38 @@
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "1cb23c83ae4af84cffcdae6b31d06e83"
+      }
+    },
+    {
+      "id": "99719df35bc2efdcc72096f865ed8841",
+      "leagueId": "nfl",
+      "startTime": "2026-12-20T18:00:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "nfl-green-bay-packers",
+        "leagueId": "nfl",
+        "name": "Green Bay Packers",
+        "shortName": "Packers",
+        "abbreviation": "GBP"
+      },
+      "awayTeam": {
+        "id": "nfl-miami-dolphins",
+        "leagueId": "nfl",
+        "name": "Miami Dolphins",
+        "shortName": "Dolphins",
+        "abbreviation": "MD"
+      },
+      "homeScore": {
+        "teamId": "nfl-green-bay-packers",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "nfl-miami-dolphins",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "99719df35bc2efdcc72096f865ed8841"
       }
     },
     {
@@ -911,8 +977,8 @@
   ],
   "mode": "live",
   "provider": "the-odds-api-github-snapshot",
-  "fetchedAt": "2026-12-14T01:58:20.721Z",
-  "staleAt": "2026-12-15T07:58:20.721Z",
+  "fetchedAt": "2026-12-15T07:43:25.891Z",
+  "staleAt": "2026-12-16T13:43:25.891Z",
   "delayed": true,
   "warnings": [
     "Real provider snapshot — refreshed daily and on manual workflow runs, not in real time.",

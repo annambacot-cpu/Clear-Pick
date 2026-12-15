@@ -301,7 +301,8 @@
       "id": "3687b7421ae896a7d4f204ac3a424207",
       "leagueId": "soccer_epl",
       "startTime": "2026-12-14T20:00:00Z",
-      "status": "scheduled",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "soccer_epl-hull-city",
         "leagueId": "soccer_epl",
@@ -318,11 +319,11 @@
       },
       "homeScore": {
         "teamId": "soccer_epl-hull-city",
-        "total": null
+        "total": 2
       },
       "awayScore": {
         "teamId": "soccer_epl-tottenham-hotspur",
-        "total": null
+        "total": 0
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -972,8 +973,8 @@
   ],
   "mode": "live",
   "provider": "the-odds-api-github-snapshot",
-  "fetchedAt": "2026-12-14T01:58:20.721Z",
-  "staleAt": "2026-12-15T07:58:20.721Z",
+  "fetchedAt": "2026-12-15T07:43:25.891Z",
+  "staleAt": "2026-12-16T13:43:25.891Z",
   "delayed": true,
   "warnings": [
     "Real provider snapshot — refreshed daily and on manual workflow runs, not in real time.",
