@@ -1,92 +1,32 @@
 {
   "data": [
     {
-      "id": "934ba7a9a8fb375d2a49e18d719c54c9-fanduel-spreads",
-      "gameId": "934ba7a9a8fb375d2a49e18d719c54c9",
-      "leagueId": "ncaab",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "934ba7a9a8fb375d2a49e18d719c54c9-spreads-0",
-          "label": "Austin Peay Governors",
-          "participantId": "ncaab-austin-peay-governors",
-          "side": "away",
-          "line": 21.5,
-          "americanOdds": 100
-        },
-        {
-          "id": "934ba7a9a8fb375d2a49e18d719c54c9-spreads-1",
-          "label": "Seattle Redhawks",
-          "participantId": "ncaab-seattle-redhawks",
-          "side": "home",
-          "line": -21.5,
-          "americanOdds": -132
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-16T04:46:12Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "934ba7a9a8fb375d2a49e18d719c54c9:FanDuel:spreads"
-      }
-    },
-    {
-      "id": "934ba7a9a8fb375d2a49e18d719c54c9-fanduel-totals",
-      "gameId": "934ba7a9a8fb375d2a49e18d719c54c9",
-      "leagueId": "ncaab",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "934ba7a9a8fb375d2a49e18d719c54c9-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 143.5,
-          "americanOdds": -130
-        },
-        {
-          "id": "934ba7a9a8fb375d2a49e18d719c54c9-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 143.5,
-          "americanOdds": -102
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-16T04:46:12Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "934ba7a9a8fb375d2a49e18d719c54c9:FanDuel:totals"
-      }
-    },
-    {
-      "id": "934ba7a9a8fb375d2a49e18d719c54c9-betmgm-h2h",
-      "gameId": "934ba7a9a8fb375d2a49e18d719c54c9",
+      "id": "0d39c8a6c2d8f2be3fa8d9c036291135-betonline-ag-h2h",
+      "gameId": "0d39c8a6c2d8f2be3fa8d9c036291135",
       "leagueId": "ncaab",
       "type": "winner",
       "label": "Game winner",
       "selections": [
         {
-          "id": "934ba7a9a8fb375d2a49e18d719c54c9-h2h-0",
-          "label": "Austin Peay Governors",
-          "participantId": "ncaab-austin-peay-governors",
-          "side": "away",
-          "americanOdds": 3300
+          "id": "0d39c8a6c2d8f2be3fa8d9c036291135-h2h-0",
+          "label": "Columbia Lions",
+          "participantId": "ncaab-columbia-lions",
+          "side": "home",
+          "americanOdds": -600
         },
         {
-          "id": "934ba7a9a8fb375d2a49e18d719c54c9-h2h-1",
-          "label": "Seattle Redhawks",
-          "participantId": "ncaab-seattle-redhawks",
-          "side": "home",
-          "americanOdds": -10000
+          "id": "0d39c8a6c2d8f2be3fa8d9c036291135-h2h-1",
+          "label": "Norfolk St Spartans",
+          "participantId": "ncaab-norfolk-st-spartans",
+          "side": "away",
+          "americanOdds": 446
         }
       ],
-      "bookmaker": "BetMGM",
-      "lastUpdated": "2026-12-16T04:46:10Z",
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "934ba7a9a8fb375d2a49e18d719c54c9:BetMGM:h2h"
+        "externalId": "0d39c8a6c2d8f2be3fa8d9c036291135:BetOnline.ag:h2h"
       }
     },
     {
@@ -101,7 +41,7 @@
           "label": "Columbia Lions",
           "participantId": "ncaab-columbia-lions",
           "side": "home",
-          "line": -12.5,
+          "line": -10.5,
           "americanOdds": -110
         },
         {
@@ -109,12 +49,12 @@
           "label": "Norfolk St Spartans",
           "participantId": "ncaab-norfolk-st-spartans",
           "side": "away",
-          "line": 12.5,
+          "line": 10.5,
           "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "0d39c8a6c2d8f2be3fa8d9c036291135:BetOnline.ag:spreads"
@@ -143,39 +83,10 @@
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "0d39c8a6c2d8f2be3fa8d9c036291135:BetOnline.ag:totals"
-      }
-    },
-    {
-      "id": "0d39c8a6c2d8f2be3fa8d9c036291135-fanduel-h2h",
-      "gameId": "0d39c8a6c2d8f2be3fa8d9c036291135",
-      "leagueId": "ncaab",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "0d39c8a6c2d8f2be3fa8d9c036291135-h2h-0",
-          "label": "Columbia Lions",
-          "participantId": "ncaab-columbia-lions",
-          "side": "home",
-          "americanOdds": -900
-        },
-        {
-          "id": "0d39c8a6c2d8f2be3fa8d9c036291135-h2h-1",
-          "label": "Norfolk St Spartans",
-          "participantId": "ncaab-norfolk-st-spartans",
-          "side": "away",
-          "americanOdds": 610
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-16T04:46:12Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "0d39c8a6c2d8f2be3fa8d9c036291135:FanDuel:h2h"
       }
     },
     {
@@ -190,7 +101,7 @@
           "label": "Georgia Bulldogs",
           "participantId": "ncaab-georgia-bulldogs",
           "side": "home",
-          "line": -30,
+          "line": -27.5,
           "americanOdds": -110
         },
         {
@@ -198,12 +109,12 @@
           "label": "West Georgia Wolves",
           "participantId": "ncaab-west-georgia-wolves",
           "side": "away",
-          "line": 30,
+          "line": 27.5,
           "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "0b210170c11ad79abd878cc29b80a54c:BetOnline.ag:spreads"
@@ -220,19 +131,19 @@
           "id": "0b210170c11ad79abd878cc29b80a54c-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 160.5,
+          "line": 162.5,
           "americanOdds": -115
         },
         {
           "id": "0b210170c11ad79abd878cc29b80a54c-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 160.5,
+          "line": 162.5,
           "americanOdds": -105
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "0b210170c11ad79abd878cc29b80a54c:BetOnline.ag:totals"
@@ -250,7 +161,7 @@
           "label": "Georgia Bulldogs",
           "participantId": "ncaab-georgia-bulldogs",
           "side": "home",
-          "americanOdds": -100000
+          "americanOdds": -30000
         },
         {
           "id": "0b210170c11ad79abd878cc29b80a54c-h2h-1",
@@ -261,7 +172,7 @@
         }
       ],
       "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-16T04:46:12Z",
+      "lastUpdated": "2026-12-16T19:56:42Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "0b210170c11ad79abd878cc29b80a54c:FanDuel:h2h"
@@ -279,18 +190,18 @@
           "label": "Akron Zips",
           "participantId": "ncaab-akron-zips",
           "side": "away",
-          "americanOdds": -174
+          "americanOdds": -180
         },
         {
           "id": "770069fe11019e352e1d0e73da77840c-h2h-1",
           "label": "Buffalo Bulls",
           "participantId": "ncaab-buffalo-bulls",
           "side": "home",
-          "americanOdds": 153
+          "americanOdds": 157
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "770069fe11019e352e1d0e73da77840c:BetOnline.ag:h2h"
@@ -308,7 +219,7 @@
           "label": "Akron Zips",
           "participantId": "ncaab-akron-zips",
           "side": "away",
-          "line": -4.5,
+          "line": -4,
           "americanOdds": -110
         },
         {
@@ -316,12 +227,12 @@
           "label": "Buffalo Bulls",
           "participantId": "ncaab-buffalo-bulls",
           "side": "home",
-          "line": 4.5,
+          "line": 4,
           "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "770069fe11019e352e1d0e73da77840c:BetOnline.ag:spreads"
@@ -338,19 +249,19 @@
           "id": "770069fe11019e352e1d0e73da77840c-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 141,
-          "americanOdds": -113
+          "line": 142,
+          "americanOdds": -116
         },
         {
           "id": "770069fe11019e352e1d0e73da77840c-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 141,
-          "americanOdds": -107
+          "line": 142,
+          "americanOdds": -104
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "770069fe11019e352e1d0e73da77840c:BetOnline.ag:totals"
@@ -368,18 +279,18 @@
           "label": "Dartmouth Big Green",
           "participantId": "ncaab-dartmouth-big-green",
           "side": "away",
-          "americanOdds": 383
+          "americanOdds": 446
         },
         {
           "id": "99243c7f9e1dbc05fadd5f9eeef9bbca-h2h-1",
           "label": "Temple Owls",
           "participantId": "ncaab-temple-owls",
           "side": "home",
-          "americanOdds": -500
+          "americanOdds": -600
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "99243c7f9e1dbc05fadd5f9eeef9bbca:BetOnline.ag:h2h"
@@ -397,20 +308,20 @@
           "label": "Dartmouth Big Green",
           "participantId": "ncaab-dartmouth-big-green",
           "side": "away",
-          "line": 10,
-          "americanOdds": -105
+          "line": 10.5,
+          "americanOdds": -110
         },
         {
           "id": "99243c7f9e1dbc05fadd5f9eeef9bbca-spreads-1",
           "label": "Temple Owls",
           "participantId": "ncaab-temple-owls",
           "side": "home",
-          "line": -10,
-          "americanOdds": -115
+          "line": -10.5,
+          "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "99243c7f9e1dbc05fadd5f9eeef9bbca:BetOnline.ag:spreads"
@@ -427,19 +338,19 @@
           "id": "99243c7f9e1dbc05fadd5f9eeef9bbca-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 150,
+          "line": 147.5,
           "americanOdds": -110
         },
         {
           "id": "99243c7f9e1dbc05fadd5f9eeef9bbca-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 150,
+          "line": 147.5,
           "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "99243c7f9e1dbc05fadd5f9eeef9bbca:BetOnline.ag:totals"
@@ -457,18 +368,18 @@
           "label": "Georgetown Hoyas",
           "participantId": "ncaab-georgetown-hoyas",
           "side": "home",
-          "americanOdds": -8000
+          "americanOdds": -5000
         },
         {
           "id": "db1820c0f174726bfde96826d1856799-h2h-1",
           "label": "Sacred Heart Pioneers",
           "participantId": "ncaab-sacred-heart-pioneers",
           "side": "away",
-          "americanOdds": 1692
+          "americanOdds": 1550
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "db1820c0f174726bfde96826d1856799:BetOnline.ag:h2h"
@@ -487,7 +398,7 @@
           "participantId": "ncaab-georgetown-hoyas",
           "side": "home",
           "line": -21.5,
-          "americanOdds": -115
+          "americanOdds": -112
         },
         {
           "id": "db1820c0f174726bfde96826d1856799-spreads-1",
@@ -495,11 +406,11 @@
           "participantId": "ncaab-sacred-heart-pioneers",
           "side": "away",
           "line": 21.5,
-          "americanOdds": -105
+          "americanOdds": -108
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "db1820c0f174726bfde96826d1856799:BetOnline.ag:spreads"
@@ -516,19 +427,19 @@
           "id": "db1820c0f174726bfde96826d1856799-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 161,
-          "americanOdds": -110
+          "line": 160.5,
+          "americanOdds": -102
         },
         {
           "id": "db1820c0f174726bfde96826d1856799-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 161,
-          "americanOdds": -110
+          "line": 160.5,
+          "americanOdds": -118
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "db1820c0f174726bfde96826d1856799:BetOnline.ag:totals"
@@ -546,18 +457,18 @@
           "label": "Penn State Nittany Lions",
           "participantId": "ncaab-penn-state-nittany-lions",
           "side": "home",
-          "americanOdds": -320
+          "americanOdds": -450
         },
         {
           "id": "bfcd465ce0b4f3b26eba852fddb40e69-h2h-1",
           "label": "Tenn-Martin Skyhawks",
           "participantId": "ncaab-tenn-martin-skyhawks",
           "side": "away",
-          "americanOdds": 260
+          "americanOdds": 350
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "bfcd465ce0b4f3b26eba852fddb40e69:BetOnline.ag:h2h"
@@ -575,20 +486,20 @@
           "label": "Penn State Nittany Lions",
           "participantId": "ncaab-penn-state-nittany-lions",
           "side": "home",
-          "line": -8,
-          "americanOdds": -115
+          "line": -9.5,
+          "americanOdds": -108
         },
         {
           "id": "bfcd465ce0b4f3b26eba852fddb40e69-spreads-1",
           "label": "Tenn-Martin Skyhawks",
           "participantId": "ncaab-tenn-martin-skyhawks",
           "side": "away",
-          "line": 8,
-          "americanOdds": -105
+          "line": 9.5,
+          "americanOdds": -112
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "bfcd465ce0b4f3b26eba852fddb40e69:BetOnline.ag:spreads"
@@ -617,7 +528,7 @@
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "bfcd465ce0b4f3b26eba852fddb40e69:BetOnline.ag:totals"
@@ -646,7 +557,7 @@
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "a0650968feefaf4b43f6c466c7a44050:BetOnline.ag:h2h"
@@ -664,20 +575,20 @@
           "label": "Rutgers Scarlet Knights",
           "participantId": "ncaab-rutgers-scarlet-knights",
           "side": "home",
-          "line": -22.5,
-          "americanOdds": -105
+          "line": -22,
+          "americanOdds": -110
         },
         {
           "id": "a0650968feefaf4b43f6c466c7a44050-spreads-1",
           "label": "Saint Peter's Peacocks",
           "participantId": "ncaab-saint-peter-s-peacocks",
           "side": "away",
-          "line": 22.5,
-          "americanOdds": -115
+          "line": 22,
+          "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "a0650968feefaf4b43f6c466c7a44050:BetOnline.ag:spreads"
@@ -694,19 +605,19 @@
           "id": "a0650968feefaf4b43f6c466c7a44050-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 135.5,
+          "line": 136.5,
           "americanOdds": -110
         },
         {
           "id": "a0650968feefaf4b43f6c466c7a44050-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 135.5,
+          "line": 136.5,
           "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "a0650968feefaf4b43f6c466c7a44050:BetOnline.ag:totals"
@@ -724,18 +635,18 @@
           "label": "Alabama Crimson Tide",
           "participantId": "ncaab-alabama-crimson-tide",
           "side": "away",
-          "americanOdds": -300
+          "americanOdds": -350
         },
         {
           "id": "bd1ff81ba9c728326c091d9a97660538-h2h-1",
           "label": "South Florida Bulls",
           "participantId": "ncaab-south-florida-bulls",
           "side": "home",
-          "americanOdds": 245
+          "americanOdds": 280
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "bd1ff81ba9c728326c091d9a97660538:BetOnline.ag:h2h"
@@ -753,7 +664,7 @@
           "label": "Alabama Crimson Tide",
           "participantId": "ncaab-alabama-crimson-tide",
           "side": "away",
-          "line": -7,
+          "line": -8,
           "americanOdds": -110
         },
         {
@@ -761,12 +672,12 @@
           "label": "South Florida Bulls",
           "participantId": "ncaab-south-florida-bulls",
           "side": "home",
-          "line": 7,
+          "line": 8,
           "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "bd1ff81ba9c728326c091d9a97660538:BetOnline.ag:spreads"
@@ -783,22 +694,51 @@
           "id": "bd1ff81ba9c728326c091d9a97660538-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 176.5,
-          "americanOdds": -105
+          "line": 178.5,
+          "americanOdds": -110
         },
         {
           "id": "bd1ff81ba9c728326c091d9a97660538-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 176.5,
-          "americanOdds": -115
+          "line": 178.5,
+          "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "bd1ff81ba9c728326c091d9a97660538:BetOnline.ag:totals"
+      }
+    },
+    {
+      "id": "bd4a008c93901f59cd2d1bcd340a0548-betonline-ag-h2h",
+      "gameId": "bd4a008c93901f59cd2d1bcd340a0548",
+      "leagueId": "ncaab",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "bd4a008c93901f59cd2d1bcd340a0548-h2h-0",
+          "label": "Alabama St Hornets",
+          "participantId": "ncaab-alabama-st-hornets",
+          "side": "away",
+          "americanOdds": 161
+        },
+        {
+          "id": "bd4a008c93901f59cd2d1bcd340a0548-h2h-1",
+          "label": "West Florida Argonauts",
+          "participantId": "ncaab-west-florida-argonauts",
+          "side": "home",
+          "americanOdds": -185
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:31Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "bd4a008c93901f59cd2d1bcd340a0548:BetOnline.ag:h2h"
       }
     },
     {
@@ -813,20 +753,20 @@
           "label": "Alabama St Hornets",
           "participantId": "ncaab-alabama-st-hornets",
           "side": "away",
-          "line": 3.5,
-          "americanOdds": -105
+          "line": 4.5,
+          "americanOdds": -110
         },
         {
           "id": "bd4a008c93901f59cd2d1bcd340a0548-spreads-1",
           "label": "West Florida Argonauts",
           "participantId": "ncaab-west-florida-argonauts",
           "side": "home",
-          "line": -3.5,
-          "americanOdds": -115
+          "line": -4.5,
+          "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "bd4a008c93901f59cd2d1bcd340a0548:BetOnline.ag:spreads"
@@ -843,51 +783,22 @@
           "id": "bd4a008c93901f59cd2d1bcd340a0548-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 140,
-          "americanOdds": -105
+          "line": 138.5,
+          "americanOdds": -110
         },
         {
           "id": "bd4a008c93901f59cd2d1bcd340a0548-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 140,
-          "americanOdds": -115
+          "line": 138.5,
+          "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "bd4a008c93901f59cd2d1bcd340a0548:BetOnline.ag:totals"
-      }
-    },
-    {
-      "id": "bd4a008c93901f59cd2d1bcd340a0548-draftkings-h2h",
-      "gameId": "bd4a008c93901f59cd2d1bcd340a0548",
-      "leagueId": "ncaab",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "bd4a008c93901f59cd2d1bcd340a0548-h2h-0",
-          "label": "Alabama St Hornets",
-          "participantId": "ncaab-alabama-st-hornets",
-          "side": "away",
-          "americanOdds": 157
-        },
-        {
-          "id": "bd4a008c93901f59cd2d1bcd340a0548-h2h-1",
-          "label": "West Florida Argonauts",
-          "participantId": "ncaab-west-florida-argonauts",
-          "side": "home",
-          "americanOdds": -190
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T04:45:31Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "bd4a008c93901f59cd2d1bcd340a0548:DraftKings:h2h"
       }
     },
     {
@@ -915,7 +826,7 @@
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "35a2be91cee6b1e46f81cdca993942da:BetOnline.ag:spreads"
@@ -932,19 +843,19 @@
           "id": "35a2be91cee6b1e46f81cdca993942da-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 143,
-          "americanOdds": -110
+          "line": 144,
+          "americanOdds": -105
         },
         {
           "id": "35a2be91cee6b1e46f81cdca993942da-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 143,
-          "americanOdds": -110
+          "line": 144,
+          "americanOdds": -115
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "35a2be91cee6b1e46f81cdca993942da:BetOnline.ag:totals"
@@ -973,7 +884,7 @@
         }
       ],
       "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-16T04:46:12Z",
+      "lastUpdated": "2026-12-16T19:56:42Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "35a2be91cee6b1e46f81cdca993942da:FanDuel:h2h"
@@ -991,20 +902,20 @@
           "label": "Alcorn St Braves",
           "participantId": "ncaab-alcorn-st-braves",
           "side": "away",
-          "line": 47.5,
-          "americanOdds": -115
+          "line": 47,
+          "americanOdds": -105
         },
         {
           "id": "92a9e1a9a2851cf60ef9a2ecf9206182-spreads-1",
           "label": "Miami Hurricanes",
           "participantId": "ncaab-miami-hurricanes",
           "side": "home",
-          "line": -47.5,
-          "americanOdds": -105
+          "line": -47,
+          "americanOdds": -115
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "92a9e1a9a2851cf60ef9a2ecf9206182:BetOnline.ag:spreads"
@@ -1021,19 +932,19 @@
           "id": "92a9e1a9a2851cf60ef9a2ecf9206182-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 161,
+          "line": 160,
           "americanOdds": -110
         },
         {
           "id": "92a9e1a9a2851cf60ef9a2ecf9206182-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 161,
+          "line": 160,
           "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "92a9e1a9a2851cf60ef9a2ecf9206182:BetOnline.ag:totals"
@@ -1062,7 +973,7 @@
         }
       ],
       "bookmaker": "BetMGM",
-      "lastUpdated": "2026-12-16T04:46:10Z",
+      "lastUpdated": "2026-12-16T19:55:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "92a9e1a9a2851cf60ef9a2ecf9206182:BetMGM:h2h"
@@ -1080,18 +991,18 @@
           "label": "Ball State Cardinals",
           "participantId": "ncaab-ball-state-cardinals",
           "side": "home",
-          "americanOdds": 154
+          "americanOdds": 183
         },
         {
           "id": "5ed4a21cc3de82f1403baa11bb6973d3-h2h-1",
           "label": "Ohio Bobcats",
           "participantId": "ncaab-ohio-bobcats",
           "side": "away",
-          "americanOdds": -176
+          "americanOdds": -215
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "5ed4a21cc3de82f1403baa11bb6973d3:BetOnline.ag:h2h"
@@ -1109,20 +1020,20 @@
           "label": "Ball State Cardinals",
           "participantId": "ncaab-ball-state-cardinals",
           "side": "home",
-          "line": 4.5,
-          "americanOdds": -115
+          "line": 5,
+          "americanOdds": -105
         },
         {
           "id": "5ed4a21cc3de82f1403baa11bb6973d3-spreads-1",
           "label": "Ohio Bobcats",
           "participantId": "ncaab-ohio-bobcats",
           "side": "away",
-          "line": -4.5,
-          "americanOdds": -105
+          "line": -5,
+          "americanOdds": -115
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "5ed4a21cc3de82f1403baa11bb6973d3:BetOnline.ag:spreads"
@@ -1139,19 +1050,19 @@
           "id": "5ed4a21cc3de82f1403baa11bb6973d3-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 149,
+          "line": 151.5,
           "americanOdds": -115
         },
         {
           "id": "5ed4a21cc3de82f1403baa11bb6973d3-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 149,
+          "line": 151.5,
           "americanOdds": -105
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "5ed4a21cc3de82f1403baa11bb6973d3:BetOnline.ag:totals"
@@ -1169,18 +1080,18 @@
           "label": "Bowling Green Falcons",
           "participantId": "ncaab-bowling-green-falcons",
           "side": "home",
-          "americanOdds": 113
+          "americanOdds": 105
         },
         {
           "id": "978b207186cce9d642900761420f7cfc-h2h-1",
           "label": "Miami (OH) RedHawks",
           "participantId": "ncaab-miami-oh-redhawks",
           "side": "away",
-          "americanOdds": -133
+          "americanOdds": -125
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "978b207186cce9d642900761420f7cfc:BetOnline.ag:h2h"
@@ -1198,20 +1109,20 @@
           "label": "Bowling Green Falcons",
           "participantId": "ncaab-bowling-green-falcons",
           "side": "home",
-          "line": 2.5,
-          "americanOdds": -115
+          "line": 1.5,
+          "americanOdds": -110
         },
         {
           "id": "978b207186cce9d642900761420f7cfc-spreads-1",
           "label": "Miami (OH) RedHawks",
           "participantId": "ncaab-miami-oh-redhawks",
           "side": "away",
-          "line": -2.5,
-          "americanOdds": -105
+          "line": -1.5,
+          "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "978b207186cce9d642900761420f7cfc:BetOnline.ag:spreads"
@@ -1228,19 +1139,19 @@
           "id": "978b207186cce9d642900761420f7cfc-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 157,
-          "americanOdds": -110
+          "line": 156,
+          "americanOdds": -108
         },
         {
           "id": "978b207186cce9d642900761420f7cfc-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 157,
-          "americanOdds": -110
+          "line": 156,
+          "americanOdds": -112
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "978b207186cce9d642900761420f7cfc:BetOnline.ag:totals"
@@ -1259,7 +1170,7 @@
           "participantId": "ncaab-butler-bulldogs",
           "side": "home",
           "line": -23,
-          "americanOdds": -105
+          "americanOdds": -110
         },
         {
           "id": "16afaa64db13f295da5bb4ee2dc22c97-spreads-1",
@@ -1267,11 +1178,11 @@
           "participantId": "ncaab-south-carolina-upstate-spartans",
           "side": "away",
           "line": 23,
-          "americanOdds": -115
+          "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "16afaa64db13f295da5bb4ee2dc22c97:BetOnline.ag:spreads"
@@ -1288,19 +1199,19 @@
           "id": "16afaa64db13f295da5bb4ee2dc22c97-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 155.5,
-          "americanOdds": -110
+          "line": 153.5,
+          "americanOdds": -105
         },
         {
           "id": "16afaa64db13f295da5bb4ee2dc22c97-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 155.5,
-          "americanOdds": -110
+          "line": 153.5,
+          "americanOdds": -115
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "16afaa64db13f295da5bb4ee2dc22c97:BetOnline.ag:totals"
@@ -1325,11 +1236,11 @@
           "label": "South Carolina Upstate Spartans",
           "participantId": "ncaab-south-carolina-upstate-spartans",
           "side": "away",
-          "americanOdds": 2000
+          "americanOdds": 2200
         }
       ],
       "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-16T04:46:12Z",
+      "lastUpdated": "2026-12-16T19:56:42Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "16afaa64db13f295da5bb4ee2dc22c97:FanDuel:h2h"
@@ -1347,20 +1258,20 @@
           "label": "Canisius Golden Griffins",
           "participantId": "ncaab-canisius-golden-griffins",
           "side": "away",
-          "line": 31,
-          "americanOdds": -110
+          "line": 33,
+          "americanOdds": -107
         },
         {
           "id": "bc3eb4f753c3d43df80a268df5eb8a9a-spreads-1",
           "label": "Syracuse Orange",
           "participantId": "ncaab-syracuse-orange",
           "side": "home",
-          "line": -31,
-          "americanOdds": -110
+          "line": -33,
+          "americanOdds": -113
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "bc3eb4f753c3d43df80a268df5eb8a9a:BetOnline.ag:spreads"
@@ -1377,26 +1288,26 @@
           "id": "bc3eb4f753c3d43df80a268df5eb8a9a-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 143.5,
-          "americanOdds": -110
+          "line": 143,
+          "americanOdds": -105
         },
         {
           "id": "bc3eb4f753c3d43df80a268df5eb8a9a-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 143.5,
-          "americanOdds": -110
+          "line": 143,
+          "americanOdds": -115
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "bc3eb4f753c3d43df80a268df5eb8a9a:BetOnline.ag:totals"
       }
     },
     {
-      "id": "bc3eb4f753c3d43df80a268df5eb8a9a-fanduel-h2h",
+      "id": "bc3eb4f753c3d43df80a268df5eb8a9a-betmgm-h2h",
       "gameId": "bc3eb4f753c3d43df80a268df5eb8a9a",
       "leagueId": "ncaab",
       "type": "winner",
@@ -1407,21 +1318,50 @@
           "label": "Canisius Golden Griffins",
           "participantId": "ncaab-canisius-golden-griffins",
           "side": "away",
-          "americanOdds": 3500
+          "americanOdds": 3300
         },
         {
           "id": "bc3eb4f753c3d43df80a268df5eb8a9a-h2h-1",
           "label": "Syracuse Orange",
           "participantId": "ncaab-syracuse-orange",
           "side": "home",
-          "americanOdds": -100000
+          "americanOdds": -10000
         }
       ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-16T04:46:12Z",
+      "bookmaker": "BetMGM",
+      "lastUpdated": "2026-12-16T19:55:52Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "bc3eb4f753c3d43df80a268df5eb8a9a:FanDuel:h2h"
+        "externalId": "bc3eb4f753c3d43df80a268df5eb8a9a:BetMGM:h2h"
+      }
+    },
+    {
+      "id": "5a6fcf2e596c7207f2c877abed1fabdc-betonline-ag-h2h",
+      "gameId": "5a6fcf2e596c7207f2c877abed1fabdc",
+      "leagueId": "ncaab",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "5a6fcf2e596c7207f2c877abed1fabdc-h2h-0",
+          "label": "Charleston Southern Buccaneers",
+          "participantId": "ncaab-charleston-southern-buccaneers",
+          "side": "away",
+          "americanOdds": 120
+        },
+        {
+          "id": "5a6fcf2e596c7207f2c877abed1fabdc-h2h-1",
+          "label": "North Florida Ospreys",
+          "participantId": "ncaab-north-florida-ospreys",
+          "side": "home",
+          "americanOdds": -140
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:31Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "5a6fcf2e596c7207f2c877abed1fabdc:BetOnline.ag:h2h"
       }
     },
     {
@@ -1449,7 +1389,7 @@
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "5a6fcf2e596c7207f2c877abed1fabdc:BetOnline.ag:spreads"
@@ -1466,51 +1406,22 @@
           "id": "5a6fcf2e596c7207f2c877abed1fabdc-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 166,
-          "americanOdds": -110
+          "line": 165,
+          "americanOdds": -115
         },
         {
           "id": "5a6fcf2e596c7207f2c877abed1fabdc-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 166,
-          "americanOdds": -110
+          "line": 165,
+          "americanOdds": -105
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "5a6fcf2e596c7207f2c877abed1fabdc:BetOnline.ag:totals"
-      }
-    },
-    {
-      "id": "5a6fcf2e596c7207f2c877abed1fabdc-fanduel-h2h",
-      "gameId": "5a6fcf2e596c7207f2c877abed1fabdc",
-      "leagueId": "ncaab",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "5a6fcf2e596c7207f2c877abed1fabdc-h2h-0",
-          "label": "Charleston Southern Buccaneers",
-          "participantId": "ncaab-charleston-southern-buccaneers",
-          "side": "away",
-          "americanOdds": 128
-        },
-        {
-          "id": "5a6fcf2e596c7207f2c877abed1fabdc-h2h-1",
-          "label": "North Florida Ospreys",
-          "participantId": "ncaab-north-florida-ospreys",
-          "side": "home",
-          "americanOdds": -152
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-16T04:46:12Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "5a6fcf2e596c7207f2c877abed1fabdc:FanDuel:h2h"
       }
     },
     {
@@ -1525,18 +1436,18 @@
           "label": "Coastal Carolina Chanticleers",
           "participantId": "ncaab-coastal-carolina-chanticleers",
           "side": "away",
-          "americanOdds": 130
+          "americanOdds": 115
         },
         {
           "id": "67c275ef445dd1b392f8825eb6dbdf17-h2h-1",
           "label": "Georgia Southern Eagles",
           "participantId": "ncaab-georgia-southern-eagles",
           "side": "home",
-          "americanOdds": -150
+          "americanOdds": -135
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "67c275ef445dd1b392f8825eb6dbdf17:BetOnline.ag:h2h"
@@ -1554,7 +1465,7 @@
           "label": "Coastal Carolina Chanticleers",
           "participantId": "ncaab-coastal-carolina-chanticleers",
           "side": "away",
-          "line": 3,
+          "line": 2,
           "americanOdds": -110
         },
         {
@@ -1562,12 +1473,12 @@
           "label": "Georgia Southern Eagles",
           "participantId": "ncaab-georgia-southern-eagles",
           "side": "home",
-          "line": -3,
+          "line": -2,
           "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "67c275ef445dd1b392f8825eb6dbdf17:BetOnline.ag:spreads"
@@ -1584,22 +1495,51 @@
           "id": "67c275ef445dd1b392f8825eb6dbdf17-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 153.5,
-          "americanOdds": -115
+          "line": 154.5,
+          "americanOdds": -113
         },
         {
           "id": "67c275ef445dd1b392f8825eb6dbdf17-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 153.5,
-          "americanOdds": -105
+          "line": 154.5,
+          "americanOdds": -107
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "67c275ef445dd1b392f8825eb6dbdf17:BetOnline.ag:totals"
+      }
+    },
+    {
+      "id": "2d4dc7d7f7caafd393fee14da5cf4cf5-betonline-ag-h2h",
+      "gameId": "2d4dc7d7f7caafd393fee14da5cf4cf5",
+      "leagueId": "ncaab",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "2d4dc7d7f7caafd393fee14da5cf4cf5-h2h-0",
+          "label": "Elon Phoenix",
+          "participantId": "ncaab-elon-phoenix",
+          "side": "home",
+          "americanOdds": -225
+        },
+        {
+          "id": "2d4dc7d7f7caafd393fee14da5cf4cf5-h2h-1",
+          "label": "Longwood Lancers",
+          "participantId": "ncaab-longwood-lancers",
+          "side": "away",
+          "americanOdds": 189
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:31Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "2d4dc7d7f7caafd393fee14da5cf4cf5:BetOnline.ag:h2h"
       }
     },
     {
@@ -1614,20 +1554,20 @@
           "label": "Elon Phoenix",
           "participantId": "ncaab-elon-phoenix",
           "side": "home",
-          "line": -4,
-          "americanOdds": -110
+          "line": -5.5,
+          "americanOdds": -105
         },
         {
           "id": "2d4dc7d7f7caafd393fee14da5cf4cf5-spreads-1",
           "label": "Longwood Lancers",
           "participantId": "ncaab-longwood-lancers",
           "side": "away",
-          "line": 4,
-          "americanOdds": -110
+          "line": 5.5,
+          "americanOdds": -115
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "2d4dc7d7f7caafd393fee14da5cf4cf5:BetOnline.ag:spreads"
@@ -1656,39 +1596,10 @@
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "2d4dc7d7f7caafd393fee14da5cf4cf5:BetOnline.ag:totals"
-      }
-    },
-    {
-      "id": "2d4dc7d7f7caafd393fee14da5cf4cf5-fanduel-h2h",
-      "gameId": "2d4dc7d7f7caafd393fee14da5cf4cf5",
-      "leagueId": "ncaab",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "2d4dc7d7f7caafd393fee14da5cf4cf5-h2h-0",
-          "label": "Elon Phoenix",
-          "participantId": "ncaab-elon-phoenix",
-          "side": "home",
-          "americanOdds": -215
-        },
-        {
-          "id": "2d4dc7d7f7caafd393fee14da5cf4cf5-h2h-1",
-          "label": "Longwood Lancers",
-          "participantId": "ncaab-longwood-lancers",
-          "side": "away",
-          "americanOdds": 176
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-16T04:46:12Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "2d4dc7d7f7caafd393fee14da5cf4cf5:FanDuel:h2h"
       }
     },
     {
@@ -1703,18 +1614,18 @@
           "label": "Florida Int'l Golden Panthers",
           "participantId": "ncaab-florida-int-l-golden-panthers",
           "side": "away",
-          "americanOdds": 1156
+          "americanOdds": 1116
         },
         {
           "id": "4f291fc77d40e653f1eba2d3abdeb7c7-h2h-1",
           "label": "UCF Knights",
           "participantId": "ncaab-ucf-knights",
           "side": "home",
-          "americanOdds": -2500
+          "americanOdds": -2300
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "4f291fc77d40e653f1eba2d3abdeb7c7:BetOnline.ag:h2h"
@@ -1732,20 +1643,20 @@
           "label": "Florida Int'l Golden Panthers",
           "participantId": "ncaab-florida-int-l-golden-panthers",
           "side": "away",
-          "line": 17,
-          "americanOdds": -110
+          "line": 16.5,
+          "americanOdds": -114
         },
         {
           "id": "4f291fc77d40e653f1eba2d3abdeb7c7-spreads-1",
           "label": "UCF Knights",
           "participantId": "ncaab-ucf-knights",
           "side": "home",
-          "line": -17,
-          "americanOdds": -110
+          "line": -16.5,
+          "americanOdds": -106
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "4f291fc77d40e653f1eba2d3abdeb7c7:BetOnline.ag:spreads"
@@ -1762,19 +1673,19 @@
           "id": "4f291fc77d40e653f1eba2d3abdeb7c7-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 167,
-          "americanOdds": -115
+          "line": 168.5,
+          "americanOdds": -110
         },
         {
           "id": "4f291fc77d40e653f1eba2d3abdeb7c7-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 167,
-          "americanOdds": -105
+          "line": 168.5,
+          "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "4f291fc77d40e653f1eba2d3abdeb7c7:BetOnline.ag:totals"
@@ -1792,7 +1703,7 @@
           "label": "Florida St Seminoles",
           "participantId": "ncaab-florida-st-seminoles",
           "side": "home",
-          "line": -23.5,
+          "line": -23,
           "americanOdds": -110
         },
         {
@@ -1800,12 +1711,12 @@
           "label": "Jacksonville Dolphins",
           "participantId": "ncaab-jacksonville-dolphins",
           "side": "away",
-          "line": 23.5,
+          "line": 23,
           "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "9667b2ce701e57d2ee83aabf7505f5b6:BetOnline.ag:spreads"
@@ -1822,19 +1733,19 @@
           "id": "9667b2ce701e57d2ee83aabf7505f5b6-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 158,
+          "line": 155.5,
           "americanOdds": -110
         },
         {
           "id": "9667b2ce701e57d2ee83aabf7505f5b6-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 158,
+          "line": 155.5,
           "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "9667b2ce701e57d2ee83aabf7505f5b6:BetOnline.ag:totals"
@@ -1859,11 +1770,11 @@
           "label": "Jacksonville Dolphins",
           "participantId": "ncaab-jacksonville-dolphins",
           "side": "away",
-          "americanOdds": 2000
+          "americanOdds": 2200
         }
       ],
       "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-16T04:46:12Z",
+      "lastUpdated": "2026-12-16T19:56:42Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "9667b2ce701e57d2ee83aabf7505f5b6:FanDuel:h2h"
@@ -1881,18 +1792,18 @@
           "label": "Georgia St Panthers",
           "participantId": "ncaab-georgia-st-panthers",
           "side": "away",
-          "americanOdds": 296
+          "americanOdds": 270
         },
         {
           "id": "59ee9eccb57e35e8adb460ddef0a3040-h2h-1",
           "label": "James Madison Dukes",
           "participantId": "ncaab-james-madison-dukes",
           "side": "home",
-          "americanOdds": -370
+          "americanOdds": -335
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "59ee9eccb57e35e8adb460ddef0a3040:BetOnline.ag:h2h"
@@ -1910,20 +1821,20 @@
           "label": "Georgia St Panthers",
           "participantId": "ncaab-georgia-st-panthers",
           "side": "away",
-          "line": 8,
-          "americanOdds": -115
+          "line": 7.5,
+          "americanOdds": -107
         },
         {
           "id": "59ee9eccb57e35e8adb460ddef0a3040-spreads-1",
           "label": "James Madison Dukes",
           "participantId": "ncaab-james-madison-dukes",
           "side": "home",
-          "line": -8,
-          "americanOdds": -105
+          "line": -7.5,
+          "americanOdds": -113
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "59ee9eccb57e35e8adb460ddef0a3040:BetOnline.ag:spreads"
@@ -1940,19 +1851,19 @@
           "id": "59ee9eccb57e35e8adb460ddef0a3040-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 148.5,
+          "line": 148,
           "americanOdds": -110
         },
         {
           "id": "59ee9eccb57e35e8adb460ddef0a3040-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 148.5,
+          "line": 148,
           "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "59ee9eccb57e35e8adb460ddef0a3040:BetOnline.ag:totals"
@@ -1970,18 +1881,18 @@
           "label": "Marshall Thundering Herd",
           "participantId": "ncaab-marshall-thundering-herd",
           "side": "home",
-          "americanOdds": -130
+          "americanOdds": -140
         },
         {
           "id": "78863275b7ecddfe7a953429adbabf83-h2h-1",
           "label": "Old Dominion Monarchs",
           "participantId": "ncaab-old-dominion-monarchs",
           "side": "away",
-          "americanOdds": 110
+          "americanOdds": 120
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "78863275b7ecddfe7a953429adbabf83:BetOnline.ag:h2h"
@@ -2012,7 +1923,7 @@
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "78863275b7ecddfe7a953429adbabf83:BetOnline.ag:spreads"
@@ -2041,7 +1952,7 @@
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "78863275b7ecddfe7a953429adbabf83:BetOnline.ag:totals"
@@ -2059,7 +1970,7 @@
           "label": "Maryland-Eastern Shore Hawks",
           "participantId": "ncaab-maryland-eastern-shore-hawks",
           "side": "away",
-          "line": 27,
+          "line": 26.5,
           "americanOdds": -110
         },
         {
@@ -2067,12 +1978,12 @@
           "label": "Saint Joseph's Hawks",
           "participantId": "ncaab-saint-joseph-s-hawks",
           "side": "home",
-          "line": -27,
+          "line": -26.5,
           "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "fc16c41ec152fa17594f81047e5aea17:BetOnline.ag:spreads"
@@ -2089,19 +2000,19 @@
           "id": "fc16c41ec152fa17594f81047e5aea17-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 134,
+          "line": 131.5,
           "americanOdds": -110
         },
         {
           "id": "fc16c41ec152fa17594f81047e5aea17-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 134,
+          "line": 131.5,
           "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "fc16c41ec152fa17594f81047e5aea17:BetOnline.ag:totals"
@@ -2130,7 +2041,7 @@
         }
       ],
       "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-16T04:46:12Z",
+      "lastUpdated": "2026-12-16T19:56:42Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "fc16c41ec152fa17594f81047e5aea17:FanDuel:h2h"
@@ -2148,20 +2059,20 @@
           "label": "Northern Arizona Lumberjacks",
           "participantId": "ncaab-northern-arizona-lumberjacks",
           "side": "away",
-          "line": 28,
-          "americanOdds": -110
+          "line": 29,
+          "americanOdds": -105
         },
         {
           "id": "c9ca44e4c67dfa6c6b3fb19778b06c7e-spreads-1",
           "label": "West Virginia Mountaineers",
           "participantId": "ncaab-west-virginia-mountaineers",
           "side": "home",
-          "line": -28,
-          "americanOdds": -110
+          "line": -29,
+          "americanOdds": -115
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "c9ca44e4c67dfa6c6b3fb19778b06c7e:BetOnline.ag:spreads"
@@ -2178,19 +2089,19 @@
           "id": "c9ca44e4c67dfa6c6b3fb19778b06c7e-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 137,
-          "americanOdds": -110
+          "line": 134.5,
+          "americanOdds": -106
         },
         {
           "id": "c9ca44e4c67dfa6c6b3fb19778b06c7e-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 137,
-          "americanOdds": -110
+          "line": 134.5,
+          "americanOdds": -114
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "c9ca44e4c67dfa6c6b3fb19778b06c7e:BetOnline.ag:totals"
@@ -2215,11 +2126,11 @@
           "label": "West Virginia Mountaineers",
           "participantId": "ncaab-west-virginia-mountaineers",
           "side": "home",
-          "americanOdds": -30000
+          "americanOdds": -50000
         }
       ],
       "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-16T04:46:12Z",
+      "lastUpdated": "2026-12-16T19:56:42Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "c9ca44e4c67dfa6c6b3fb19778b06c7e:FanDuel:h2h"
@@ -2237,18 +2148,18 @@
           "label": "Oakland Golden Grizzlies",
           "participantId": "ncaab-oakland-golden-grizzlies",
           "side": "away",
-          "americanOdds": 189
+          "americanOdds": 200
         },
         {
           "id": "df63309ea54cf8e0f51684e047c10eab-h2h-1",
           "label": "Toledo Rockets",
           "participantId": "ncaab-toledo-rockets",
           "side": "home",
-          "americanOdds": -225
+          "americanOdds": -240
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "df63309ea54cf8e0f51684e047c10eab:BetOnline.ag:h2h"
@@ -2266,20 +2177,20 @@
           "label": "Oakland Golden Grizzlies",
           "participantId": "ncaab-oakland-golden-grizzlies",
           "side": "away",
-          "line": 5,
-          "americanOdds": -105
+          "line": 5.5,
+          "americanOdds": -110
         },
         {
           "id": "df63309ea54cf8e0f51684e047c10eab-spreads-1",
           "label": "Toledo Rockets",
           "participantId": "ncaab-toledo-rockets",
           "side": "home",
-          "line": -5,
-          "americanOdds": -115
+          "line": -5.5,
+          "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "df63309ea54cf8e0f51684e047c10eab:BetOnline.ag:spreads"
@@ -2296,22 +2207,51 @@
           "id": "df63309ea54cf8e0f51684e047c10eab-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 153.5,
+          "line": 154.5,
           "americanOdds": -115
         },
         {
           "id": "df63309ea54cf8e0f51684e047c10eab-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 153.5,
+          "line": 154.5,
           "americanOdds": -105
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:52Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "df63309ea54cf8e0f51684e047c10eab:BetOnline.ag:totals"
+      }
+    },
+    {
+      "id": "aa1b17a07ae294b3058b4d7f8d29e7db-betonline-ag-h2h",
+      "gameId": "aa1b17a07ae294b3058b4d7f8d29e7db",
+      "leagueId": "ncaab",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "aa1b17a07ae294b3058b4d7f8d29e7db-h2h-0",
+          "label": "Queens University Royals",
+          "participantId": "ncaab-queens-university-royals",
+          "side": "home",
+          "americanOdds": -445
+        },
+        {
+          "id": "aa1b17a07ae294b3058b4d7f8d29e7db-h2h-1",
+          "label": "UNC Asheville Bulldogs",
+          "participantId": "ncaab-unc-asheville-bulldogs",
+          "side": "away",
+          "americanOdds": 347
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:31Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "aa1b17a07ae294b3058b4d7f8d29e7db:BetOnline.ag:h2h"
       }
     },
     {
@@ -2326,20 +2266,20 @@
           "label": "Queens University Royals",
           "participantId": "ncaab-queens-university-royals",
           "side": "home",
-          "line": -9,
-          "americanOdds": -115
+          "line": -9.5,
+          "americanOdds": -110
         },
         {
           "id": "aa1b17a07ae294b3058b4d7f8d29e7db-spreads-1",
           "label": "UNC Asheville Bulldogs",
           "participantId": "ncaab-unc-asheville-bulldogs",
           "side": "away",
-          "line": 9,
-          "americanOdds": -105
+          "line": 9.5,
+          "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "aa1b17a07ae294b3058b4d7f8d29e7db:BetOnline.ag:spreads"
@@ -2357,50 +2297,50 @@
           "label": "Over",
           "side": "over",
           "line": 164.5,
-          "americanOdds": -115
+          "americanOdds": -110
         },
         {
           "id": "aa1b17a07ae294b3058b4d7f8d29e7db-totals-1",
           "label": "Under",
           "side": "under",
           "line": 164.5,
-          "americanOdds": -105
+          "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "aa1b17a07ae294b3058b4d7f8d29e7db:BetOnline.ag:totals"
       }
     },
     {
-      "id": "aa1b17a07ae294b3058b4d7f8d29e7db-fanduel-h2h",
-      "gameId": "aa1b17a07ae294b3058b4d7f8d29e7db",
+      "id": "e074e494a79b2ffc3d17ab13956c7fdb-betonline-ag-h2h",
+      "gameId": "e074e494a79b2ffc3d17ab13956c7fdb",
       "leagueId": "ncaab",
       "type": "winner",
       "label": "Game winner",
       "selections": [
         {
-          "id": "aa1b17a07ae294b3058b4d7f8d29e7db-h2h-0",
-          "label": "Queens University Royals",
-          "participantId": "ncaab-queens-university-royals",
-          "side": "home",
-          "americanOdds": -430
+          "id": "e074e494a79b2ffc3d17ab13956c7fdb-h2h-0",
+          "label": "Stetson Hatters",
+          "participantId": "ncaab-stetson-hatters",
+          "side": "away",
+          "americanOdds": 1011
         },
         {
-          "id": "aa1b17a07ae294b3058b4d7f8d29e7db-h2h-1",
-          "label": "UNC Asheville Bulldogs",
-          "participantId": "ncaab-unc-asheville-bulldogs",
-          "side": "away",
-          "americanOdds": 330
+          "id": "e074e494a79b2ffc3d17ab13956c7fdb-h2h-1",
+          "label": "Wright St Raiders",
+          "participantId": "ncaab-wright-st-raiders",
+          "side": "home",
+          "americanOdds": -1900
         }
       ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-16T04:46:12Z",
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "aa1b17a07ae294b3058b4d7f8d29e7db:FanDuel:h2h"
+        "externalId": "e074e494a79b2ffc3d17ab13956c7fdb:BetOnline.ag:h2h"
       }
     },
     {
@@ -2415,20 +2355,20 @@
           "label": "Stetson Hatters",
           "participantId": "ncaab-stetson-hatters",
           "side": "away",
-          "line": 16.5,
-          "americanOdds": -110
+          "line": 17,
+          "americanOdds": -105
         },
         {
           "id": "e074e494a79b2ffc3d17ab13956c7fdb-spreads-1",
           "label": "Wright St Raiders",
           "participantId": "ncaab-wright-st-raiders",
           "side": "home",
-          "line": -16.5,
-          "americanOdds": -110
+          "line": -17,
+          "americanOdds": -115
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "e074e494a79b2ffc3d17ab13956c7fdb:BetOnline.ag:spreads"
@@ -2445,51 +2385,51 @@
           "id": "e074e494a79b2ffc3d17ab13956c7fdb-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 147.5,
+          "line": 150.5,
           "americanOdds": -110
         },
         {
           "id": "e074e494a79b2ffc3d17ab13956c7fdb-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 147.5,
+          "line": 150.5,
           "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "e074e494a79b2ffc3d17ab13956c7fdb:BetOnline.ag:totals"
       }
     },
     {
-      "id": "e074e494a79b2ffc3d17ab13956c7fdb-fanduel-h2h",
-      "gameId": "e074e494a79b2ffc3d17ab13956c7fdb",
+      "id": "4df48d2e86c5c539dadb78a869bccf61-betonline-ag-h2h",
+      "gameId": "4df48d2e86c5c539dadb78a869bccf61",
       "leagueId": "ncaab",
       "type": "winner",
       "label": "Game winner",
       "selections": [
         {
-          "id": "e074e494a79b2ffc3d17ab13956c7fdb-h2h-0",
-          "label": "Stetson Hatters",
-          "participantId": "ncaab-stetson-hatters",
-          "side": "away",
-          "americanOdds": 1160
+          "id": "4df48d2e86c5c539dadb78a869bccf61-h2h-0",
+          "label": "Chattanooga Mocs",
+          "participantId": "ncaab-chattanooga-mocs",
+          "side": "home",
+          "americanOdds": -900
         },
         {
-          "id": "e074e494a79b2ffc3d17ab13956c7fdb-h2h-1",
-          "label": "Wright St Raiders",
-          "participantId": "ncaab-wright-st-raiders",
-          "side": "home",
-          "americanOdds": -2800
+          "id": "4df48d2e86c5c539dadb78a869bccf61-h2h-1",
+          "label": "South Carolina St Bulldogs",
+          "participantId": "ncaab-south-carolina-st-bulldogs",
+          "side": "away",
+          "americanOdds": 613
         }
       ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-16T04:46:12Z",
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "e074e494a79b2ffc3d17ab13956c7fdb:FanDuel:h2h"
+        "externalId": "4df48d2e86c5c539dadb78a869bccf61:BetOnline.ag:h2h"
       }
     },
     {
@@ -2504,20 +2444,20 @@
           "label": "Chattanooga Mocs",
           "participantId": "ncaab-chattanooga-mocs",
           "side": "home",
-          "line": -13.5,
-          "americanOdds": -110
+          "line": -12.5,
+          "americanOdds": -115
         },
         {
           "id": "4df48d2e86c5c539dadb78a869bccf61-spreads-1",
           "label": "South Carolina St Bulldogs",
           "participantId": "ncaab-south-carolina-st-bulldogs",
           "side": "away",
-          "line": 13.5,
-          "americanOdds": -110
+          "line": 12.5,
+          "americanOdds": -105
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "4df48d2e86c5c539dadb78a869bccf61:BetOnline.ag:spreads"
@@ -2534,51 +2474,51 @@
           "id": "4df48d2e86c5c539dadb78a869bccf61-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 144.5,
+          "line": 145.5,
           "americanOdds": -110
         },
         {
           "id": "4df48d2e86c5c539dadb78a869bccf61-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 144.5,
+          "line": 145.5,
           "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "4df48d2e86c5c539dadb78a869bccf61:BetOnline.ag:totals"
       }
     },
     {
-      "id": "4df48d2e86c5c539dadb78a869bccf61-fanduel-h2h",
-      "gameId": "4df48d2e86c5c539dadb78a869bccf61",
+      "id": "ef6578ae39d519b9df4a9232a6711f3c-betonline-ag-h2h",
+      "gameId": "ef6578ae39d519b9df4a9232a6711f3c",
       "leagueId": "ncaab",
       "type": "winner",
       "label": "Game winner",
       "selections": [
         {
-          "id": "4df48d2e86c5c539dadb78a869bccf61-h2h-0",
-          "label": "Chattanooga Mocs",
-          "participantId": "ncaab-chattanooga-mocs",
-          "side": "home",
-          "americanOdds": -1000
+          "id": "ef6578ae39d519b9df4a9232a6711f3c-h2h-0",
+          "label": "Lipscomb Bisons",
+          "participantId": "ncaab-lipscomb-bisons",
+          "side": "away",
+          "americanOdds": 836
         },
         {
-          "id": "4df48d2e86c5c539dadb78a869bccf61-h2h-1",
-          "label": "South Carolina St Bulldogs",
-          "participantId": "ncaab-south-carolina-st-bulldogs",
-          "side": "away",
-          "americanOdds": 660
+          "id": "ef6578ae39d519b9df4a9232a6711f3c-h2h-1",
+          "label": "Western Kentucky Hilltoppers",
+          "participantId": "ncaab-western-kentucky-hilltoppers",
+          "side": "home",
+          "americanOdds": -1400
         }
       ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-16T04:46:12Z",
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "4df48d2e86c5c539dadb78a869bccf61:FanDuel:h2h"
+        "externalId": "ef6578ae39d519b9df4a9232a6711f3c:BetOnline.ag:h2h"
       }
     },
     {
@@ -2593,20 +2533,20 @@
           "label": "Lipscomb Bisons",
           "participantId": "ncaab-lipscomb-bisons",
           "side": "away",
-          "line": 13.5,
-          "americanOdds": -102
+          "line": 14.5,
+          "americanOdds": -105
         },
         {
           "id": "ef6578ae39d519b9df4a9232a6711f3c-spreads-1",
           "label": "Western Kentucky Hilltoppers",
           "participantId": "ncaab-western-kentucky-hilltoppers",
           "side": "home",
-          "line": -13.5,
-          "americanOdds": -118
+          "line": -14.5,
+          "americanOdds": -115
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "ef6578ae39d519b9df4a9232a6711f3c:BetOnline.ag:spreads"
@@ -2623,51 +2563,22 @@
           "id": "ef6578ae39d519b9df4a9232a6711f3c-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 160.5,
-          "americanOdds": -115
+          "line": 161,
+          "americanOdds": -110
         },
         {
           "id": "ef6578ae39d519b9df4a9232a6711f3c-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 160.5,
-          "americanOdds": -105
+          "line": 161,
+          "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "ef6578ae39d519b9df4a9232a6711f3c:BetOnline.ag:totals"
-      }
-    },
-    {
-      "id": "ef6578ae39d519b9df4a9232a6711f3c-fanduel-h2h",
-      "gameId": "ef6578ae39d519b9df4a9232a6711f3c",
-      "leagueId": "ncaab",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "ef6578ae39d519b9df4a9232a6711f3c-h2h-0",
-          "label": "Lipscomb Bisons",
-          "participantId": "ncaab-lipscomb-bisons",
-          "side": "away",
-          "americanOdds": 810
-        },
-        {
-          "id": "ef6578ae39d519b9df4a9232a6711f3c-h2h-1",
-          "label": "Western Kentucky Hilltoppers",
-          "participantId": "ncaab-western-kentucky-hilltoppers",
-          "side": "home",
-          "americanOdds": -1400
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-16T04:46:12Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "ef6578ae39d519b9df4a9232a6711f3c:FanDuel:h2h"
       }
     },
     {
@@ -2682,18 +2593,18 @@
           "label": "Arkansas St Red Wolves",
           "participantId": "ncaab-arkansas-st-red-wolves",
           "side": "home",
-          "americanOdds": -275
+          "americanOdds": -325
         },
         {
           "id": "6d2aee0f02711c56dbf46092ea388a29-h2h-1",
           "label": "South Alabama Jaguars",
           "participantId": "ncaab-south-alabama-jaguars",
           "side": "away",
-          "americanOdds": 226
+          "americanOdds": 263
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "6d2aee0f02711c56dbf46092ea388a29:BetOnline.ag:h2h"
@@ -2711,20 +2622,20 @@
           "label": "Arkansas St Red Wolves",
           "participantId": "ncaab-arkansas-st-red-wolves",
           "side": "home",
-          "line": -6.5,
-          "americanOdds": -110
+          "line": -7,
+          "americanOdds": -118
         },
         {
           "id": "6d2aee0f02711c56dbf46092ea388a29-spreads-1",
           "label": "South Alabama Jaguars",
           "participantId": "ncaab-south-alabama-jaguars",
           "side": "away",
-          "line": 6.5,
-          "americanOdds": -110
+          "line": 7,
+          "americanOdds": -102
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "6d2aee0f02711c56dbf46092ea388a29:BetOnline.ag:spreads"
@@ -2742,21 +2653,50 @@
           "label": "Over",
           "side": "over",
           "line": 159,
-          "americanOdds": -105
+          "americanOdds": -110
         },
         {
           "id": "6d2aee0f02711c56dbf46092ea388a29-totals-1",
           "label": "Under",
           "side": "under",
           "line": 159,
-          "americanOdds": -115
+          "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "6d2aee0f02711c56dbf46092ea388a29:BetOnline.ag:totals"
+      }
+    },
+    {
+      "id": "8a16eaa7faff2b27d17e82645b5de153-betonline-ag-h2h",
+      "gameId": "8a16eaa7faff2b27d17e82645b5de153",
+      "leagueId": "ncaab",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "8a16eaa7faff2b27d17e82645b5de153-h2h-0",
+          "label": "Bellarmine Knights",
+          "participantId": "ncaab-bellarmine-knights",
+          "side": "away",
+          "americanOdds": -130
+        },
+        {
+          "id": "8a16eaa7faff2b27d17e82645b5de153-h2h-1",
+          "label": "Southern Indiana Screaming Eagles",
+          "participantId": "ncaab-southern-indiana-screaming-eagles",
+          "side": "home",
+          "americanOdds": 110
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:31Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "8a16eaa7faff2b27d17e82645b5de153:BetOnline.ag:h2h"
       }
     },
     {
@@ -2771,7 +2711,7 @@
           "label": "Bellarmine Knights",
           "participantId": "ncaab-bellarmine-knights",
           "side": "away",
-          "line": -3,
+          "line": -2,
           "americanOdds": -110
         },
         {
@@ -2779,12 +2719,12 @@
           "label": "Southern Indiana Screaming Eagles",
           "participantId": "ncaab-southern-indiana-screaming-eagles",
           "side": "home",
-          "line": 3,
+          "line": 2,
           "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "8a16eaa7faff2b27d17e82645b5de153:BetOnline.ag:spreads"
@@ -2801,51 +2741,22 @@
           "id": "8a16eaa7faff2b27d17e82645b5de153-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 137.5,
+          "line": 137,
           "americanOdds": -110
         },
         {
           "id": "8a16eaa7faff2b27d17e82645b5de153-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 137.5,
+          "line": 137,
           "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "8a16eaa7faff2b27d17e82645b5de153:BetOnline.ag:totals"
-      }
-    },
-    {
-      "id": "8a16eaa7faff2b27d17e82645b5de153-fanduel-h2h",
-      "gameId": "8a16eaa7faff2b27d17e82645b5de153",
-      "leagueId": "ncaab",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "8a16eaa7faff2b27d17e82645b5de153-h2h-0",
-          "label": "Bellarmine Knights",
-          "participantId": "ncaab-bellarmine-knights",
-          "side": "away",
-          "americanOdds": -146
-        },
-        {
-          "id": "8a16eaa7faff2b27d17e82645b5de153-h2h-1",
-          "label": "Southern Indiana Screaming Eagles",
-          "participantId": "ncaab-southern-indiana-screaming-eagles",
-          "side": "home",
-          "americanOdds": 122
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-16T04:46:12Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "8a16eaa7faff2b27d17e82645b5de153:FanDuel:h2h"
       }
     },
     {
@@ -2860,18 +2771,18 @@
           "label": "Louisiana Ragin' Cajuns",
           "participantId": "ncaab-louisiana-ragin-cajuns",
           "side": "home",
-          "americanOdds": -400
+          "americanOdds": -535
         },
         {
           "id": "9e6564fc834a2f53a556cb914be354f3-h2h-1",
           "label": "UL Monroe Warhawks",
           "participantId": "ncaab-ul-monroe-warhawks",
           "side": "away",
-          "americanOdds": 316
+          "americanOdds": 406
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "9e6564fc834a2f53a556cb914be354f3:BetOnline.ag:h2h"
@@ -2889,7 +2800,7 @@
           "label": "Louisiana Ragin' Cajuns",
           "participantId": "ncaab-louisiana-ragin-cajuns",
           "side": "home",
-          "line": -8.5,
+          "line": -10,
           "americanOdds": -115
         },
         {
@@ -2897,12 +2808,12 @@
           "label": "UL Monroe Warhawks",
           "participantId": "ncaab-ul-monroe-warhawks",
           "side": "away",
-          "line": 8.5,
+          "line": 10,
           "americanOdds": -105
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "9e6564fc834a2f53a556cb914be354f3:BetOnline.ag:spreads"
@@ -2919,22 +2830,51 @@
           "id": "9e6564fc834a2f53a556cb914be354f3-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 135.5,
-          "americanOdds": -110
+          "line": 134.5,
+          "americanOdds": -115
         },
         {
           "id": "9e6564fc834a2f53a556cb914be354f3-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 135.5,
-          "americanOdds": -110
+          "line": 134.5,
+          "americanOdds": -105
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "9e6564fc834a2f53a556cb914be354f3:BetOnline.ag:totals"
+      }
+    },
+    {
+      "id": "96ecf1a356a006fb09e516bfdb228990-betonline-ag-h2h",
+      "gameId": "96ecf1a356a006fb09e516bfdb228990",
+      "leagueId": "ncaab",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "96ecf1a356a006fb09e516bfdb228990-h2h-0",
+          "label": "Mercyhurst Lakers",
+          "participantId": "ncaab-mercyhurst-lakers",
+          "side": "away",
+          "americanOdds": 1011
+        },
+        {
+          "id": "96ecf1a356a006fb09e516bfdb228990-h2h-1",
+          "label": "Northwestern Wildcats",
+          "participantId": "ncaab-northwestern-wildcats",
+          "side": "home",
+          "americanOdds": -1900
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:31Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "96ecf1a356a006fb09e516bfdb228990:BetOnline.ag:h2h"
       }
     },
     {
@@ -2949,7 +2889,7 @@
           "label": "Mercyhurst Lakers",
           "participantId": "ncaab-mercyhurst-lakers",
           "side": "away",
-          "line": 15.5,
+          "line": 16,
           "americanOdds": -110
         },
         {
@@ -2957,12 +2897,12 @@
           "label": "Northwestern Wildcats",
           "participantId": "ncaab-northwestern-wildcats",
           "side": "home",
-          "line": -15.5,
+          "line": -16,
           "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "96ecf1a356a006fb09e516bfdb228990:BetOnline.ag:spreads"
@@ -2979,51 +2919,22 @@
           "id": "96ecf1a356a006fb09e516bfdb228990-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 131.5,
-          "americanOdds": -115
+          "line": 134,
+          "americanOdds": -110
         },
         {
           "id": "96ecf1a356a006fb09e516bfdb228990-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 131.5,
-          "americanOdds": -105
+          "line": 134,
+          "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "96ecf1a356a006fb09e516bfdb228990:BetOnline.ag:totals"
-      }
-    },
-    {
-      "id": "96ecf1a356a006fb09e516bfdb228990-draftkings-h2h",
-      "gameId": "96ecf1a356a006fb09e516bfdb228990",
-      "leagueId": "ncaab",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "96ecf1a356a006fb09e516bfdb228990-h2h-0",
-          "label": "Mercyhurst Lakers",
-          "participantId": "ncaab-mercyhurst-lakers",
-          "side": "away",
-          "americanOdds": 940
-        },
-        {
-          "id": "96ecf1a356a006fb09e516bfdb228990-h2h-1",
-          "label": "Northwestern Wildcats",
-          "participantId": "ncaab-northwestern-wildcats",
-          "side": "home",
-          "americanOdds": -1440
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T04:45:31Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "96ecf1a356a006fb09e516bfdb228990:DraftKings:h2h"
       }
     },
     {
@@ -3039,7 +2950,7 @@
           "participantId": "ncaab-morehead-st-eagles",
           "side": "away",
           "line": 31.5,
-          "americanOdds": -110
+          "americanOdds": -105
         },
         {
           "id": "e0fd44b2b3741aec12e78e5779783359-spreads-1",
@@ -3047,11 +2958,11 @@
           "participantId": "ncaab-tennessee-volunteers",
           "side": "home",
           "line": -31.5,
-          "americanOdds": -110
+          "americanOdds": -115
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "e0fd44b2b3741aec12e78e5779783359:BetOnline.ag:spreads"
@@ -3080,14 +2991,14 @@
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "e0fd44b2b3741aec12e78e5779783359:BetOnline.ag:totals"
       }
     },
     {
-      "id": "e0fd44b2b3741aec12e78e5779783359-betmgm-h2h",
+      "id": "e0fd44b2b3741aec12e78e5779783359-fanduel-h2h",
       "gameId": "e0fd44b2b3741aec12e78e5779783359",
       "leagueId": "ncaab",
       "type": "winner",
@@ -3098,21 +3009,50 @@
           "label": "Morehead St Eagles",
           "participantId": "ncaab-morehead-st-eagles",
           "side": "away",
-          "americanOdds": 3300
+          "americanOdds": 3500
         },
         {
           "id": "e0fd44b2b3741aec12e78e5779783359-h2h-1",
           "label": "Tennessee Volunteers",
           "participantId": "ncaab-tennessee-volunteers",
           "side": "home",
-          "americanOdds": -10000
+          "americanOdds": -50000
         }
       ],
-      "bookmaker": "BetMGM",
-      "lastUpdated": "2026-12-16T04:46:10Z",
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-16T19:56:42Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "e0fd44b2b3741aec12e78e5779783359:BetMGM:h2h"
+        "externalId": "e0fd44b2b3741aec12e78e5779783359:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "1487b768fe2ff0f35771f226f07bfcbd-betonline-ag-h2h",
+      "gameId": "1487b768fe2ff0f35771f226f07bfcbd",
+      "leagueId": "ncaab",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "1487b768fe2ff0f35771f226f07bfcbd-h2h-0",
+          "label": "North Texas Mean Green",
+          "participantId": "ncaab-north-texas-mean-green",
+          "side": "home",
+          "americanOdds": -1250
+        },
+        {
+          "id": "1487b768fe2ff0f35771f226f07bfcbd-h2h-1",
+          "label": "Winthrop Eagles",
+          "participantId": "ncaab-winthrop-eagles",
+          "side": "away",
+          "americanOdds": 776
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:31Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "1487b768fe2ff0f35771f226f07bfcbd:BetOnline.ag:h2h"
       }
     },
     {
@@ -3127,7 +3067,7 @@
           "label": "North Texas Mean Green",
           "participantId": "ncaab-north-texas-mean-green",
           "side": "home",
-          "line": -14,
+          "line": -13.5,
           "americanOdds": -110
         },
         {
@@ -3135,12 +3075,12 @@
           "label": "Winthrop Eagles",
           "participantId": "ncaab-winthrop-eagles",
           "side": "away",
-          "line": 14,
+          "line": 13.5,
           "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "1487b768fe2ff0f35771f226f07bfcbd:BetOnline.ag:spreads"
@@ -3157,51 +3097,22 @@
           "id": "1487b768fe2ff0f35771f226f07bfcbd-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 158.5,
-          "americanOdds": -110
+          "line": 158,
+          "americanOdds": -115
         },
         {
           "id": "1487b768fe2ff0f35771f226f07bfcbd-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 158.5,
-          "americanOdds": -110
+          "line": 158,
+          "americanOdds": -105
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "1487b768fe2ff0f35771f226f07bfcbd:BetOnline.ag:totals"
-      }
-    },
-    {
-      "id": "1487b768fe2ff0f35771f226f07bfcbd-fanduel-h2h",
-      "gameId": "1487b768fe2ff0f35771f226f07bfcbd",
-      "leagueId": "ncaab",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "1487b768fe2ff0f35771f226f07bfcbd-h2h-0",
-          "label": "North Texas Mean Green",
-          "participantId": "ncaab-north-texas-mean-green",
-          "side": "home",
-          "americanOdds": -1450
-        },
-        {
-          "id": "1487b768fe2ff0f35771f226f07bfcbd-h2h-1",
-          "label": "Winthrop Eagles",
-          "participantId": "ncaab-winthrop-eagles",
-          "side": "away",
-          "americanOdds": 860
-        }
-      ],
-      "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-16T04:46:12Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "1487b768fe2ff0f35771f226f07bfcbd:FanDuel:h2h"
       }
     },
     {
@@ -3216,18 +3127,18 @@
           "label": "Oklahoma St Cowboys",
           "participantId": "ncaab-oklahoma-st-cowboys",
           "side": "home",
-          "americanOdds": -10000
+          "americanOdds": -9800
         },
         {
           "id": "7cfc39abd3a0663966fb5db36c3f3d2c-h2h-1",
           "label": "Oral Roberts Golden Eagles",
           "participantId": "ncaab-oral-roberts-golden-eagles",
           "side": "away",
-          "americanOdds": 1787
+          "americanOdds": 1782
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "7cfc39abd3a0663966fb5db36c3f3d2c:BetOnline.ag:h2h"
@@ -3245,7 +3156,7 @@
           "label": "Oklahoma St Cowboys",
           "participantId": "ncaab-oklahoma-st-cowboys",
           "side": "home",
-          "line": -24.5,
+          "line": -24,
           "americanOdds": -110
         },
         {
@@ -3253,12 +3164,12 @@
           "label": "Oral Roberts Golden Eagles",
           "participantId": "ncaab-oral-roberts-golden-eagles",
           "side": "away",
-          "line": 24.5,
+          "line": 24,
           "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "7cfc39abd3a0663966fb5db36c3f3d2c:BetOnline.ag:spreads"
@@ -3275,19 +3186,19 @@
           "id": "7cfc39abd3a0663966fb5db36c3f3d2c-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 154,
+          "line": 157,
           "americanOdds": -110
         },
         {
           "id": "7cfc39abd3a0663966fb5db36c3f3d2c-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 154,
+          "line": 157,
           "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "7cfc39abd3a0663966fb5db36c3f3d2c:BetOnline.ag:totals"
@@ -3305,18 +3216,18 @@
           "label": "Louisiana Tech Bulldogs",
           "participantId": "ncaab-louisiana-tech-bulldogs",
           "side": "away",
-          "americanOdds": -135
+          "americanOdds": -148
         },
         {
           "id": "af8483d8a7159f73fddd74979251ea1a-h2h-1",
           "label": "Troy Trojans",
           "participantId": "ncaab-troy-trojans",
           "side": "home",
-          "americanOdds": 115
+          "americanOdds": 128
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "af8483d8a7159f73fddd74979251ea1a:BetOnline.ag:h2h"
@@ -3334,20 +3245,20 @@
           "label": "Louisiana Tech Bulldogs",
           "participantId": "ncaab-louisiana-tech-bulldogs",
           "side": "away",
-          "line": -2.5,
-          "americanOdds": -111
+          "line": -3,
+          "americanOdds": -108
         },
         {
           "id": "af8483d8a7159f73fddd74979251ea1a-spreads-1",
           "label": "Troy Trojans",
           "participantId": "ncaab-troy-trojans",
           "side": "home",
-          "line": 2.5,
-          "americanOdds": -109
+          "line": 3,
+          "americanOdds": -112
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "af8483d8a7159f73fddd74979251ea1a:BetOnline.ag:spreads"
@@ -3364,19 +3275,19 @@
           "id": "af8483d8a7159f73fddd74979251ea1a-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 134.5,
+          "line": 133.5,
           "americanOdds": -110
         },
         {
           "id": "af8483d8a7159f73fddd74979251ea1a-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 134.5,
+          "line": 133.5,
           "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "af8483d8a7159f73fddd74979251ea1a:BetOnline.ag:totals"
@@ -3394,20 +3305,20 @@
           "label": "Minnesota Golden Gophers",
           "participantId": "ncaab-minnesota-golden-gophers",
           "side": "home",
-          "line": -30.5,
-          "americanOdds": -110
+          "line": -29.5,
+          "americanOdds": -105
         },
         {
           "id": "4683e5b0b61c5196253ad79412294d47-spreads-1",
           "label": "Texas Southern Tigers",
           "participantId": "ncaab-texas-southern-tigers",
           "side": "away",
-          "line": 30.5,
-          "americanOdds": -110
+          "line": 29.5,
+          "americanOdds": -115
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "4683e5b0b61c5196253ad79412294d47:BetOnline.ag:spreads"
@@ -3424,19 +3335,19 @@
           "id": "4683e5b0b61c5196253ad79412294d47-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 149,
+          "line": 145,
           "americanOdds": -110
         },
         {
           "id": "4683e5b0b61c5196253ad79412294d47-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 149,
+          "line": 145,
           "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "4683e5b0b61c5196253ad79412294d47:BetOnline.ag:totals"
@@ -3465,7 +3376,7 @@
         }
       ],
       "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-16T04:46:12Z",
+      "lastUpdated": "2026-12-16T19:56:42Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "4683e5b0b61c5196253ad79412294d47:FanDuel:h2h"
@@ -3483,18 +3394,18 @@
           "label": "San Francisco Dons",
           "participantId": "ncaab-san-francisco-dons",
           "side": "away",
-          "americanOdds": 324
+          "americanOdds": 350
         },
         {
           "id": "f35c65fab6966da6e008ef09d7b72f6f-h2h-1",
           "label": "Texas State Bobcats",
           "participantId": "ncaab-texas-state-bobcats",
           "side": "home",
-          "americanOdds": -410
+          "americanOdds": -450
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "f35c65fab6966da6e008ef09d7b72f6f:BetOnline.ag:h2h"
@@ -3512,20 +3423,20 @@
           "label": "San Francisco Dons",
           "participantId": "ncaab-san-francisco-dons",
           "side": "away",
-          "line": 8,
-          "americanOdds": -104
+          "line": 9,
+          "americanOdds": -112
         },
         {
           "id": "f35c65fab6966da6e008ef09d7b72f6f-spreads-1",
           "label": "Texas State Bobcats",
           "participantId": "ncaab-texas-state-bobcats",
           "side": "home",
-          "line": -8,
-          "americanOdds": -116
+          "line": -9,
+          "americanOdds": -108
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "f35c65fab6966da6e008ef09d7b72f6f:BetOnline.ag:spreads"
@@ -3554,7 +3465,7 @@
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "f35c65fab6966da6e008ef09d7b72f6f:BetOnline.ag:totals"
@@ -3572,18 +3483,18 @@
           "label": "Boise State Broncos",
           "participantId": "ncaab-boise-state-broncos",
           "side": "home",
-          "americanOdds": -1700
+          "americanOdds": -1600
         },
         {
           "id": "c8dd4830445257c753e0753651dfd444-h2h-1",
           "label": "Utah Valley Wolverines",
           "participantId": "ncaab-utah-valley-wolverines",
           "side": "away",
-          "americanOdds": 945
+          "americanOdds": 910
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "c8dd4830445257c753e0753651dfd444:BetOnline.ag:h2h"
@@ -3601,20 +3512,20 @@
           "label": "Boise State Broncos",
           "participantId": "ncaab-boise-state-broncos",
           "side": "home",
-          "line": -17,
-          "americanOdds": -105
+          "line": -16.5,
+          "americanOdds": -113
         },
         {
           "id": "c8dd4830445257c753e0753651dfd444-spreads-1",
           "label": "Utah Valley Wolverines",
           "participantId": "ncaab-utah-valley-wolverines",
           "side": "away",
-          "line": 17,
-          "americanOdds": -115
+          "line": 16.5,
+          "americanOdds": -107
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "c8dd4830445257c753e0753651dfd444:BetOnline.ag:spreads"
@@ -3631,19 +3542,19 @@
           "id": "c8dd4830445257c753e0753651dfd444-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 161,
-          "americanOdds": -110
+          "line": 161.5,
+          "americanOdds": -113
         },
         {
           "id": "c8dd4830445257c753e0753651dfd444-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 161,
-          "americanOdds": -110
+          "line": 161.5,
+          "americanOdds": -107
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "c8dd4830445257c753e0753651dfd444:BetOnline.ag:totals"
@@ -3661,20 +3572,20 @@
           "label": "LIU Sharks",
           "participantId": "ncaab-liu-sharks",
           "side": "away",
-          "line": 32.5,
-          "americanOdds": -115
+          "line": 34,
+          "americanOdds": -110
         },
         {
           "id": "f933b445b3cb210d539c10a25ba23092-spreads-1",
           "label": "Louisville Cardinals",
           "participantId": "ncaab-louisville-cardinals",
           "side": "home",
-          "line": -32.5,
-          "americanOdds": -105
+          "line": -34,
+          "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "f933b445b3cb210d539c10a25ba23092:BetOnline.ag:spreads"
@@ -3691,19 +3602,19 @@
           "id": "f933b445b3cb210d539c10a25ba23092-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 152,
-          "americanOdds": -110
+          "line": 148.5,
+          "americanOdds": -105
         },
         {
           "id": "f933b445b3cb210d539c10a25ba23092-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 152,
-          "americanOdds": -110
+          "line": 148.5,
+          "americanOdds": -115
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "f933b445b3cb210d539c10a25ba23092:BetOnline.ag:totals"
@@ -3732,7 +3643,7 @@
         }
       ],
       "bookmaker": "BetMGM",
-      "lastUpdated": "2026-12-16T04:46:10Z",
+      "lastUpdated": "2026-12-16T19:55:52Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "f933b445b3cb210d539c10a25ba23092:BetMGM:h2h"
@@ -3750,18 +3661,18 @@
           "label": "Memphis Tigers",
           "participantId": "ncaab-memphis-tigers",
           "side": "away",
-          "americanOdds": 856
+          "americanOdds": 874
         },
         {
           "id": "37890d5f774a31f9941a2c4a66062aa6-h2h-1",
           "label": "Texas Longhorns",
           "participantId": "ncaab-texas-longhorns",
           "side": "home",
-          "americanOdds": -1450
+          "americanOdds": -1500
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "37890d5f774a31f9941a2c4a66062aa6:BetOnline.ag:h2h"
@@ -3780,7 +3691,7 @@
           "participantId": "ncaab-memphis-tigers",
           "side": "away",
           "line": 15.5,
-          "americanOdds": -110
+          "americanOdds": -112
         },
         {
           "id": "37890d5f774a31f9941a2c4a66062aa6-spreads-1",
@@ -3788,11 +3699,11 @@
           "participantId": "ncaab-texas-longhorns",
           "side": "home",
           "line": -15.5,
-          "americanOdds": -110
+          "americanOdds": -108
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "37890d5f774a31f9941a2c4a66062aa6:BetOnline.ag:spreads"
@@ -3809,19 +3720,19 @@
           "id": "37890d5f774a31f9941a2c4a66062aa6-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 161.5,
-          "americanOdds": -115
+          "line": 161,
+          "americanOdds": -104
         },
         {
           "id": "37890d5f774a31f9941a2c4a66062aa6-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 161.5,
-          "americanOdds": -105
+          "line": 161,
+          "americanOdds": -116
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "37890d5f774a31f9941a2c4a66062aa6:BetOnline.ag:totals"
@@ -3839,18 +3750,18 @@
           "label": "Portland Pilots",
           "participantId": "ncaab-portland-pilots",
           "side": "away",
-          "americanOdds": 476
+          "americanOdds": 485
         },
         {
           "id": "de93a1b1ee596699cf7908e578f4a3c9-h2h-1",
           "label": "Utah Utes",
           "participantId": "ncaab-utah-utes",
           "side": "home",
-          "americanOdds": -650
+          "americanOdds": -665
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "de93a1b1ee596699cf7908e578f4a3c9:BetOnline.ag:h2h"
@@ -3868,20 +3779,20 @@
           "label": "Portland Pilots",
           "participantId": "ncaab-portland-pilots",
           "side": "away",
-          "line": 11.5,
-          "americanOdds": -115
+          "line": 11,
+          "americanOdds": -103
         },
         {
           "id": "de93a1b1ee596699cf7908e578f4a3c9-spreads-1",
           "label": "Utah Utes",
           "participantId": "ncaab-utah-utes",
           "side": "home",
-          "line": -11.5,
-          "americanOdds": -105
+          "line": -11,
+          "americanOdds": -117
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "de93a1b1ee596699cf7908e578f4a3c9:BetOnline.ag:spreads"
@@ -3898,19 +3809,19 @@
           "id": "de93a1b1ee596699cf7908e578f4a3c9-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 150,
-          "americanOdds": -110
+          "line": 150.5,
+          "americanOdds": -111
         },
         {
           "id": "de93a1b1ee596699cf7908e578f4a3c9-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 150,
-          "americanOdds": -110
+          "line": 150.5,
+          "americanOdds": -109
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:30Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "de93a1b1ee596699cf7908e578f4a3c9:BetOnline.ag:totals"
@@ -3928,7 +3839,7 @@
           "label": "Oregon Ducks",
           "participantId": "ncaab-oregon-ducks",
           "side": "home",
-          "line": -27,
+          "line": -28.5,
           "americanOdds": -110
         },
         {
@@ -3936,12 +3847,12 @@
           "label": "Southern Jaguars",
           "participantId": "ncaab-southern-jaguars",
           "side": "away",
-          "line": 27,
+          "line": 28.5,
           "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "bcf875df0c5d4bfa6c27654eead8bec2:BetOnline.ag:spreads"
@@ -3958,19 +3869,19 @@
           "id": "bcf875df0c5d4bfa6c27654eead8bec2-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 155,
+          "line": 153,
           "americanOdds": -110
         },
         {
           "id": "bcf875df0c5d4bfa6c27654eead8bec2-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 155,
+          "line": 153,
           "americanOdds": -110
         }
       ],
       "bookmaker": "BetOnline.ag",
-      "lastUpdated": "2026-12-16T04:45:53Z",
+      "lastUpdated": "2026-12-16T19:56:31Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "bcf875df0c5d4bfa6c27654eead8bec2:BetOnline.ag:totals"
@@ -3999,17 +3910,882 @@
         }
       ],
       "bookmaker": "FanDuel",
-      "lastUpdated": "2026-12-16T04:46:12Z",
+      "lastUpdated": "2026-12-16T19:56:42Z",
       "providerRef": {
         "provider": "the-odds-api",
         "externalId": "bcf875df0c5d4bfa6c27654eead8bec2:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "db43c8c03694fbf0c7db046dec911fd9-betonline-ag-spreads",
+      "gameId": "db43c8c03694fbf0c7db046dec911fd9",
+      "leagueId": "ncaab",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "db43c8c03694fbf0c7db046dec911fd9-spreads-0",
+          "label": "Illinois St Redbirds",
+          "participantId": "ncaab-illinois-st-redbirds",
+          "side": "away",
+          "line": 9,
+          "americanOdds": -105
+        },
+        {
+          "id": "db43c8c03694fbf0c7db046dec911fd9-spreads-1",
+          "label": "Murray St Racers",
+          "participantId": "ncaab-murray-st-racers",
+          "side": "home",
+          "line": -9,
+          "americanOdds": -115
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:30Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "db43c8c03694fbf0c7db046dec911fd9:BetOnline.ag:spreads"
+      }
+    },
+    {
+      "id": "db43c8c03694fbf0c7db046dec911fd9-betonline-ag-totals",
+      "gameId": "db43c8c03694fbf0c7db046dec911fd9",
+      "leagueId": "ncaab",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "db43c8c03694fbf0c7db046dec911fd9-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 149.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "db43c8c03694fbf0c7db046dec911fd9-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 149.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:30Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "db43c8c03694fbf0c7db046dec911fd9:BetOnline.ag:totals"
+      }
+    },
+    {
+      "id": "db43c8c03694fbf0c7db046dec911fd9-fanduel-h2h",
+      "gameId": "db43c8c03694fbf0c7db046dec911fd9",
+      "leagueId": "ncaab",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "db43c8c03694fbf0c7db046dec911fd9-h2h-0",
+          "label": "Illinois St Redbirds",
+          "participantId": "ncaab-illinois-st-redbirds",
+          "side": "away",
+          "americanOdds": 320
+        },
+        {
+          "id": "db43c8c03694fbf0c7db046dec911fd9-h2h-1",
+          "label": "Murray St Racers",
+          "participantId": "ncaab-murray-st-racers",
+          "side": "home",
+          "americanOdds": -410
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-16T19:56:42Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "db43c8c03694fbf0c7db046dec911fd9:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "a38859c528be1864b2403aa665353cda-betonline-ag-spreads",
+      "gameId": "a38859c528be1864b2403aa665353cda",
+      "leagueId": "ncaab",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "a38859c528be1864b2403aa665353cda-spreads-0",
+          "label": "Coppin St Eagles",
+          "participantId": "ncaab-coppin-st-eagles",
+          "side": "away",
+          "line": 20.5,
+          "americanOdds": -102
+        },
+        {
+          "id": "a38859c528be1864b2403aa665353cda-spreads-1",
+          "label": "Liberty Flames",
+          "participantId": "ncaab-liberty-flames",
+          "side": "home",
+          "line": -20.5,
+          "americanOdds": -118
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:31Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "a38859c528be1864b2403aa665353cda:BetOnline.ag:spreads"
+      }
+    },
+    {
+      "id": "a38859c528be1864b2403aa665353cda-betonline-ag-totals",
+      "gameId": "a38859c528be1864b2403aa665353cda",
+      "leagueId": "ncaab",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "a38859c528be1864b2403aa665353cda-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 134,
+          "americanOdds": -105
+        },
+        {
+          "id": "a38859c528be1864b2403aa665353cda-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 134,
+          "americanOdds": -115
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:31Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "a38859c528be1864b2403aa665353cda:BetOnline.ag:totals"
+      }
+    },
+    {
+      "id": "6c152f6e11106982e42f4eb900bb70cf-betonline-ag-spreads",
+      "gameId": "6c152f6e11106982e42f4eb900bb70cf",
+      "leagueId": "ncaab",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "6c152f6e11106982e42f4eb900bb70cf-spreads-0",
+          "label": "Holy Cross Crusaders",
+          "participantId": "ncaab-holy-cross-crusaders",
+          "side": "away",
+          "line": 42.5,
+          "americanOdds": -105
+        },
+        {
+          "id": "6c152f6e11106982e42f4eb900bb70cf-spreads-1",
+          "label": "Texas A&M Aggies",
+          "participantId": "ncaab-texas-a-m-aggies",
+          "side": "home",
+          "line": -42.5,
+          "americanOdds": -115
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:31Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "6c152f6e11106982e42f4eb900bb70cf:BetOnline.ag:spreads"
+      }
+    },
+    {
+      "id": "6c152f6e11106982e42f4eb900bb70cf-betonline-ag-totals",
+      "gameId": "6c152f6e11106982e42f4eb900bb70cf",
+      "leagueId": "ncaab",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "6c152f6e11106982e42f4eb900bb70cf-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 160,
+          "americanOdds": -118
+        },
+        {
+          "id": "6c152f6e11106982e42f4eb900bb70cf-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 160,
+          "americanOdds": -102
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:31Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "6c152f6e11106982e42f4eb900bb70cf:BetOnline.ag:totals"
+      }
+    },
+    {
+      "id": "b073759c046ab523e4ab20bf76781c0d-betonline-ag-spreads",
+      "gameId": "b073759c046ab523e4ab20bf76781c0d",
+      "leagueId": "ncaab",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "b073759c046ab523e4ab20bf76781c0d-spreads-0",
+          "label": "Manhattan Jaspers",
+          "participantId": "ncaab-manhattan-jaspers",
+          "side": "away",
+          "line": 2.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "b073759c046ab523e4ab20bf76781c0d-spreads-1",
+          "label": "Wagner Seahawks",
+          "participantId": "ncaab-wagner-seahawks",
+          "side": "home",
+          "line": -2.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:31Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "b073759c046ab523e4ab20bf76781c0d:BetOnline.ag:spreads"
+      }
+    },
+    {
+      "id": "b073759c046ab523e4ab20bf76781c0d-betonline-ag-totals",
+      "gameId": "b073759c046ab523e4ab20bf76781c0d",
+      "leagueId": "ncaab",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "b073759c046ab523e4ab20bf76781c0d-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 138,
+          "americanOdds": -115
+        },
+        {
+          "id": "b073759c046ab523e4ab20bf76781c0d-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 138,
+          "americanOdds": -105
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:31Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "b073759c046ab523e4ab20bf76781c0d:BetOnline.ag:totals"
+      }
+    },
+    {
+      "id": "6600bacaef64592b07b9b4ab7112e001-betonline-ag-spreads",
+      "gameId": "6600bacaef64592b07b9b4ab7112e001",
+      "leagueId": "ncaab",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "6600bacaef64592b07b9b4ab7112e001-spreads-0",
+          "label": "Mt. St. Mary's Mountaineers",
+          "participantId": "ncaab-mt-st-mary-s-mountaineers",
+          "side": "away",
+          "line": 34,
+          "americanOdds": -108
+        },
+        {
+          "id": "6600bacaef64592b07b9b4ab7112e001-spreads-1",
+          "label": "Nebraska Cornhuskers",
+          "participantId": "ncaab-nebraska-cornhuskers",
+          "side": "home",
+          "line": -34,
+          "americanOdds": -112
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:30Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "6600bacaef64592b07b9b4ab7112e001:BetOnline.ag:spreads"
+      }
+    },
+    {
+      "id": "6600bacaef64592b07b9b4ab7112e001-betonline-ag-totals",
+      "gameId": "6600bacaef64592b07b9b4ab7112e001",
+      "leagueId": "ncaab",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "6600bacaef64592b07b9b4ab7112e001-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 145,
+          "americanOdds": -115
+        },
+        {
+          "id": "6600bacaef64592b07b9b4ab7112e001-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 145,
+          "americanOdds": -105
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:30Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "6600bacaef64592b07b9b4ab7112e001:BetOnline.ag:totals"
+      }
+    },
+    {
+      "id": "91065d73bb0760d7f2758c95207ba0bc-betonline-ag-spreads",
+      "gameId": "91065d73bb0760d7f2758c95207ba0bc",
+      "leagueId": "ncaab",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "91065d73bb0760d7f2758c95207ba0bc-spreads-0",
+          "label": "Middle Tennessee Blue Raiders",
+          "participantId": "ncaab-middle-tennessee-blue-raiders",
+          "side": "away",
+          "line": 5,
+          "americanOdds": -105
+        },
+        {
+          "id": "91065d73bb0760d7f2758c95207ba0bc-spreads-1",
+          "label": "UAB Blazers",
+          "participantId": "ncaab-uab-blazers",
+          "side": "home",
+          "line": -5,
+          "americanOdds": -115
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:30Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "91065d73bb0760d7f2758c95207ba0bc:BetOnline.ag:spreads"
+      }
+    },
+    {
+      "id": "91065d73bb0760d7f2758c95207ba0bc-betonline-ag-totals",
+      "gameId": "91065d73bb0760d7f2758c95207ba0bc",
+      "leagueId": "ncaab",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "91065d73bb0760d7f2758c95207ba0bc-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 149,
+          "americanOdds": -110
+        },
+        {
+          "id": "91065d73bb0760d7f2758c95207ba0bc-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 149,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:30Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "91065d73bb0760d7f2758c95207ba0bc:BetOnline.ag:totals"
+      }
+    },
+    {
+      "id": "91065d73bb0760d7f2758c95207ba0bc-fanduel-h2h",
+      "gameId": "91065d73bb0760d7f2758c95207ba0bc",
+      "leagueId": "ncaab",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "91065d73bb0760d7f2758c95207ba0bc-h2h-0",
+          "label": "Middle Tennessee Blue Raiders",
+          "participantId": "ncaab-middle-tennessee-blue-raiders",
+          "side": "away",
+          "americanOdds": 168
+        },
+        {
+          "id": "91065d73bb0760d7f2758c95207ba0bc-h2h-1",
+          "label": "UAB Blazers",
+          "participantId": "ncaab-uab-blazers",
+          "side": "home",
+          "americanOdds": -205
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-16T19:56:42Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "91065d73bb0760d7f2758c95207ba0bc:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "1c0eebde831ae38f4f0f4fefc3ad108c-fanduel-spreads",
+      "gameId": "1c0eebde831ae38f4f0f4fefc3ad108c",
+      "leagueId": "ncaab",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "1c0eebde831ae38f4f0f4fefc3ad108c-spreads-0",
+          "label": "Duke Blue Devils",
+          "participantId": "ncaab-duke-blue-devils",
+          "side": "home",
+          "line": -34.5,
+          "americanOdds": -120
+        },
+        {
+          "id": "1c0eebde831ae38f4f0f4fefc3ad108c-spreads-1",
+          "label": "Grambling St Tigers",
+          "participantId": "ncaab-grambling-st-tigers",
+          "side": "away",
+          "line": 34.5,
+          "americanOdds": -102
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-16T19:56:42Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "1c0eebde831ae38f4f0f4fefc3ad108c:FanDuel:spreads"
+      }
+    },
+    {
+      "id": "1c0eebde831ae38f4f0f4fefc3ad108c-fanduel-totals",
+      "gameId": "1c0eebde831ae38f4f0f4fefc3ad108c",
+      "leagueId": "ncaab",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "1c0eebde831ae38f4f0f4fefc3ad108c-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 148.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "1c0eebde831ae38f4f0f4fefc3ad108c-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 148.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-16T19:56:42Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "1c0eebde831ae38f4f0f4fefc3ad108c:FanDuel:totals"
+      }
+    },
+    {
+      "id": "5dc483657b85ab36080abe90f40b9672-betonline-ag-spreads",
+      "gameId": "5dc483657b85ab36080abe90f40b9672",
+      "leagueId": "ncaab",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "5dc483657b85ab36080abe90f40b9672-spreads-0",
+          "label": "Green Bay Phoenix",
+          "participantId": "ncaab-green-bay-phoenix",
+          "side": "away",
+          "line": 1.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "5dc483657b85ab36080abe90f40b9672-spreads-1",
+          "label": "North Dakota Fighting Hawks",
+          "participantId": "ncaab-north-dakota-fighting-hawks",
+          "side": "home",
+          "line": -1.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:30Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "5dc483657b85ab36080abe90f40b9672:BetOnline.ag:spreads"
+      }
+    },
+    {
+      "id": "5dc483657b85ab36080abe90f40b9672-betonline-ag-totals",
+      "gameId": "5dc483657b85ab36080abe90f40b9672",
+      "leagueId": "ncaab",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "5dc483657b85ab36080abe90f40b9672-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 149,
+          "americanOdds": -115
+        },
+        {
+          "id": "5dc483657b85ab36080abe90f40b9672-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 149,
+          "americanOdds": -105
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:30Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "5dc483657b85ab36080abe90f40b9672:BetOnline.ag:totals"
+      }
+    },
+    {
+      "id": "5dc483657b85ab36080abe90f40b9672-fanduel-h2h",
+      "gameId": "5dc483657b85ab36080abe90f40b9672",
+      "leagueId": "ncaab",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "5dc483657b85ab36080abe90f40b9672-h2h-0",
+          "label": "Green Bay Phoenix",
+          "participantId": "ncaab-green-bay-phoenix",
+          "side": "away",
+          "americanOdds": 110
+        },
+        {
+          "id": "5dc483657b85ab36080abe90f40b9672-h2h-1",
+          "label": "North Dakota Fighting Hawks",
+          "participantId": "ncaab-north-dakota-fighting-hawks",
+          "side": "home",
+          "americanOdds": -132
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-16T19:56:42Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "5dc483657b85ab36080abe90f40b9672:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "c52ccafedcf0cd491e822e00775c5f08-betonline-ag-spreads",
+      "gameId": "c52ccafedcf0cd491e822e00775c5f08",
+      "leagueId": "ncaab",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "c52ccafedcf0cd491e822e00775c5f08-spreads-0",
+          "label": "Howard Bison",
+          "participantId": "ncaab-howard-bison",
+          "side": "home",
+          "line": -5.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "c52ccafedcf0cd491e822e00775c5f08-spreads-1",
+          "label": "North Carolina A&T Aggies",
+          "participantId": "ncaab-north-carolina-a-t-aggies",
+          "side": "away",
+          "line": 5.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:31Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "c52ccafedcf0cd491e822e00775c5f08:BetOnline.ag:spreads"
+      }
+    },
+    {
+      "id": "c52ccafedcf0cd491e822e00775c5f08-betonline-ag-totals",
+      "gameId": "c52ccafedcf0cd491e822e00775c5f08",
+      "leagueId": "ncaab",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "c52ccafedcf0cd491e822e00775c5f08-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 147,
+          "americanOdds": -118
+        },
+        {
+          "id": "c52ccafedcf0cd491e822e00775c5f08-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 147,
+          "americanOdds": -102
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:31Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "c52ccafedcf0cd491e822e00775c5f08:BetOnline.ag:totals"
+      }
+    },
+    {
+      "id": "9b72e676273c1fcced1a1edf8cc8996f-betonline-ag-spreads",
+      "gameId": "9b72e676273c1fcced1a1edf8cc8996f",
+      "leagueId": "ncaab",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "9b72e676273c1fcced1a1edf8cc8996f-spreads-0",
+          "label": "Houston Christian Huskies",
+          "participantId": "ncaab-houston-christian-huskies",
+          "side": "home",
+          "line": -9,
+          "americanOdds": -110
+        },
+        {
+          "id": "9b72e676273c1fcced1a1edf8cc8996f-spreads-1",
+          "label": "Nicholls St Colonels",
+          "participantId": "ncaab-nicholls-st-colonels",
+          "side": "away",
+          "line": 9,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:31Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "9b72e676273c1fcced1a1edf8cc8996f:BetOnline.ag:spreads"
+      }
+    },
+    {
+      "id": "9b72e676273c1fcced1a1edf8cc8996f-betonline-ag-totals",
+      "gameId": "9b72e676273c1fcced1a1edf8cc8996f",
+      "leagueId": "ncaab",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "9b72e676273c1fcced1a1edf8cc8996f-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 144,
+          "americanOdds": -105
+        },
+        {
+          "id": "9b72e676273c1fcced1a1edf8cc8996f-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 144,
+          "americanOdds": -115
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:31Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "9b72e676273c1fcced1a1edf8cc8996f:BetOnline.ag:totals"
+      }
+    },
+    {
+      "id": "fd67c0711e036023974b3aa49c537106-betonline-ag-spreads",
+      "gameId": "fd67c0711e036023974b3aa49c537106",
+      "leagueId": "ncaab",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "fd67c0711e036023974b3aa49c537106-spreads-0",
+          "label": "Idaho State Bengals",
+          "participantId": "ncaab-idaho-state-bengals",
+          "side": "away",
+          "line": 5,
+          "americanOdds": -105
+        },
+        {
+          "id": "fd67c0711e036023974b3aa49c537106-spreads-1",
+          "label": "UC Davis Aggies",
+          "participantId": "ncaab-uc-davis-aggies",
+          "side": "home",
+          "line": -5,
+          "americanOdds": -115
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:30Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "fd67c0711e036023974b3aa49c537106:BetOnline.ag:spreads"
+      }
+    },
+    {
+      "id": "fd67c0711e036023974b3aa49c537106-betonline-ag-totals",
+      "gameId": "fd67c0711e036023974b3aa49c537106",
+      "leagueId": "ncaab",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "fd67c0711e036023974b3aa49c537106-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 147,
+          "americanOdds": -105
+        },
+        {
+          "id": "fd67c0711e036023974b3aa49c537106-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 147,
+          "americanOdds": -115
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:30Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "fd67c0711e036023974b3aa49c537106:BetOnline.ag:totals"
+      }
+    },
+    {
+      "id": "fd67c0711e036023974b3aa49c537106-fanduel-h2h",
+      "gameId": "fd67c0711e036023974b3aa49c537106",
+      "leagueId": "ncaab",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "fd67c0711e036023974b3aa49c537106-h2h-0",
+          "label": "Idaho State Bengals",
+          "participantId": "ncaab-idaho-state-bengals",
+          "side": "away",
+          "americanOdds": 184
+        },
+        {
+          "id": "fd67c0711e036023974b3aa49c537106-h2h-1",
+          "label": "UC Davis Aggies",
+          "participantId": "ncaab-uc-davis-aggies",
+          "side": "home",
+          "americanOdds": -220
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-16T19:56:42Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "fd67c0711e036023974b3aa49c537106:FanDuel:h2h"
+      }
+    },
+    {
+      "id": "2e39a0488f2eebbb3af4e406e50660a6-betonline-ag-spreads",
+      "gameId": "2e39a0488f2eebbb3af4e406e50660a6",
+      "leagueId": "ncaab",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "2e39a0488f2eebbb3af4e406e50660a6-spreads-0",
+          "label": "Cleveland St Vikings",
+          "participantId": "ncaab-cleveland-st-vikings",
+          "side": "away",
+          "line": 24,
+          "americanOdds": -115
+        },
+        {
+          "id": "2e39a0488f2eebbb3af4e406e50660a6-spreads-1",
+          "label": "Oregon St Beavers",
+          "participantId": "ncaab-oregon-st-beavers",
+          "side": "home",
+          "line": -24,
+          "americanOdds": -105
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:30Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "2e39a0488f2eebbb3af4e406e50660a6:BetOnline.ag:spreads"
+      }
+    },
+    {
+      "id": "2e39a0488f2eebbb3af4e406e50660a6-betonline-ag-totals",
+      "gameId": "2e39a0488f2eebbb3af4e406e50660a6",
+      "leagueId": "ncaab",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "2e39a0488f2eebbb3af4e406e50660a6-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 156.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "2e39a0488f2eebbb3af4e406e50660a6-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 156.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "BetOnline.ag",
+      "lastUpdated": "2026-12-16T19:56:30Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "2e39a0488f2eebbb3af4e406e50660a6:BetOnline.ag:totals"
+      }
+    },
+    {
+      "id": "2e39a0488f2eebbb3af4e406e50660a6-fanduel-h2h",
+      "gameId": "2e39a0488f2eebbb3af4e406e50660a6",
+      "leagueId": "ncaab",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "2e39a0488f2eebbb3af4e406e50660a6-h2h-0",
+          "label": "Cleveland St Vikings",
+          "participantId": "ncaab-cleveland-st-vikings",
+          "side": "away",
+          "americanOdds": 2000
+        },
+        {
+          "id": "2e39a0488f2eebbb3af4e406e50660a6-h2h-1",
+          "label": "Oregon St Beavers",
+          "participantId": "ncaab-oregon-st-beavers",
+          "side": "home",
+          "americanOdds": -8000
+        }
+      ],
+      "bookmaker": "FanDuel",
+      "lastUpdated": "2026-12-16T19:56:42Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "2e39a0488f2eebbb3af4e406e50660a6:FanDuel:h2h"
       }
     }
   ],
   "mode": "live",
   "provider": "the-odds-api-github-snapshot",
-  "fetchedAt": "2026-12-16T04:46:23.135Z",
-  "staleAt": "2026-12-17T10:46:23.136Z",
+  "fetchedAt": "2026-12-16T19:56:41.345Z",
+  "staleAt": "2026-12-18T01:56:41.345Z",
   "delayed": true,
   "warnings": [
     "Real provider snapshot — refreshed daily and on manual workflow runs, not in real time.",
