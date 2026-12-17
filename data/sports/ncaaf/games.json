@@ -69,8 +69,9 @@
     {
       "id": "9f52fe1752290861f138520867512ec2",
       "leagueId": "ncaaf",
-      "startTime": "2026-12-17T00:30:00Z",
-      "status": "scheduled",
+      "startTime": "2026-12-17T00:34:45Z",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "ncaaf-south-alabama-jaguars",
         "leagueId": "ncaaf",
@@ -87,11 +88,11 @@
       },
       "homeScore": {
         "teamId": "ncaaf-south-alabama-jaguars",
-        "total": null
+        "total": 7
       },
       "awayScore": {
         "teamId": "ncaaf-fresno-state-bulldogs",
-        "total": null
+        "total": 38
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -1509,8 +1510,8 @@
   ],
   "mode": "live",
   "provider": "the-odds-api-github-snapshot",
-  "fetchedAt": "2026-12-16T19:56:41.345Z",
-  "staleAt": "2026-12-18T01:56:41.345Z",
+  "fetchedAt": "2026-12-17T16:39:38.571Z",
+  "staleAt": "2026-12-18T22:39:38.571Z",
   "delayed": true,
   "warnings": [
     "Real provider snapshot — refreshed daily and on manual workflow runs, not in real time.",
