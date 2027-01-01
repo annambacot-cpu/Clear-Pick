@@ -1,2858 +1,1345 @@
 {
   "data": [
     {
-      "id": "790af233087803c297861901ffa271d7-draftkings-h2h",
-      "gameId": "790af233087803c297861901ffa271d7",
+      "id": "c96a3e9e40569b4ed5a546dff131c61d-draftkings-h2h",
+      "gameId": "c96a3e9e40569b4ed5a546dff131c61d",
       "leagueId": "nfl",
       "type": "winner",
       "label": "Game winner",
       "selections": [
         {
-          "id": "790af233087803c297861901ffa271d7-h2h-0",
-          "label": "Los Angeles Chargers",
-          "participantId": "nfl-los-angeles-chargers",
+          "id": "c96a3e9e40569b4ed5a546dff131c61d-h2h-0",
+          "label": "Jacksonville Jaguars",
+          "participantId": "nfl-jacksonville-jaguars",
           "side": "home",
-          "americanOdds": 484
+          "americanOdds": -315
         },
         {
-          "id": "790af233087803c297861901ffa271d7-h2h-1",
-          "label": "San Francisco 49ers",
-          "participantId": "nfl-san-francisco-49ers",
+          "id": "c96a3e9e40569b4ed5a546dff131c61d-h2h-1",
+          "label": "Washington Commanders",
+          "participantId": "nfl-washington-commanders",
           "side": "away",
-          "americanOdds": -670
+          "americanOdds": 256
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "790af233087803c297861901ffa271d7:DraftKings:h2h"
+        "externalId": "c96a3e9e40569b4ed5a546dff131c61d:DraftKings:h2h"
       }
     },
     {
-      "id": "790af233087803c297861901ffa271d7-draftkings-spreads",
-      "gameId": "790af233087803c297861901ffa271d7",
+      "id": "c96a3e9e40569b4ed5a546dff131c61d-draftkings-spreads",
+      "gameId": "c96a3e9e40569b4ed5a546dff131c61d",
       "leagueId": "nfl",
       "type": "spread",
       "label": "Point spread",
       "selections": [
         {
-          "id": "790af233087803c297861901ffa271d7-spreads-0",
-          "label": "Los Angeles Chargers",
-          "participantId": "nfl-los-angeles-chargers",
+          "id": "c96a3e9e40569b4ed5a546dff131c61d-spreads-0",
+          "label": "Jacksonville Jaguars",
+          "participantId": "nfl-jacksonville-jaguars",
           "side": "home",
-          "line": 10.5,
+          "line": -6.5,
           "americanOdds": -110
         },
         {
-          "id": "790af233087803c297861901ffa271d7-spreads-1",
-          "label": "San Francisco 49ers",
-          "participantId": "nfl-san-francisco-49ers",
+          "id": "c96a3e9e40569b4ed5a546dff131c61d-spreads-1",
+          "label": "Washington Commanders",
+          "participantId": "nfl-washington-commanders",
           "side": "away",
-          "line": -10.5,
+          "line": 6.5,
           "americanOdds": -109
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "790af233087803c297861901ffa271d7:DraftKings:spreads"
+        "externalId": "c96a3e9e40569b4ed5a546dff131c61d:DraftKings:spreads"
       }
     },
     {
-      "id": "790af233087803c297861901ffa271d7-draftkings-totals",
-      "gameId": "790af233087803c297861901ffa271d7",
+      "id": "c96a3e9e40569b4ed5a546dff131c61d-draftkings-totals",
+      "gameId": "c96a3e9e40569b4ed5a546dff131c61d",
       "leagueId": "nfl",
       "type": "total",
       "label": "Game total",
       "selections": [
         {
-          "id": "790af233087803c297861901ffa271d7-totals-0",
+          "id": "c96a3e9e40569b4ed5a546dff131c61d-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 50.5,
-          "americanOdds": -113
-        },
-        {
-          "id": "790af233087803c297861901ffa271d7-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 50.5,
-          "americanOdds": -106
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "790af233087803c297861901ffa271d7:DraftKings:totals"
-      }
-    },
-    {
-      "id": "171aba127aaad3dcbe32a02fc194eb32-draftkings-h2h",
-      "gameId": "171aba127aaad3dcbe32a02fc194eb32",
-      "leagueId": "nfl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "171aba127aaad3dcbe32a02fc194eb32-h2h-0",
-          "label": "Philadelphia Eagles",
-          "participantId": "nfl-philadelphia-eagles",
-          "side": "home",
-          "americanOdds": 466
-        },
-        {
-          "id": "171aba127aaad3dcbe32a02fc194eb32-h2h-1",
-          "label": "Seattle Seahawks",
-          "participantId": "nfl-seattle-seahawks",
-          "side": "away",
-          "americanOdds": -630
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "171aba127aaad3dcbe32a02fc194eb32:DraftKings:h2h"
-      }
-    },
-    {
-      "id": "171aba127aaad3dcbe32a02fc194eb32-draftkings-spreads",
-      "gameId": "171aba127aaad3dcbe32a02fc194eb32",
-      "leagueId": "nfl",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "171aba127aaad3dcbe32a02fc194eb32-spreads-0",
-          "label": "Philadelphia Eagles",
-          "participantId": "nfl-philadelphia-eagles",
-          "side": "home",
-          "line": 11.5,
-          "americanOdds": -111
-        },
-        {
-          "id": "171aba127aaad3dcbe32a02fc194eb32-spreads-1",
-          "label": "Seattle Seahawks",
-          "participantId": "nfl-seattle-seahawks",
-          "side": "away",
-          "line": -11.5,
-          "americanOdds": -108
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "171aba127aaad3dcbe32a02fc194eb32:DraftKings:spreads"
-      }
-    },
-    {
-      "id": "171aba127aaad3dcbe32a02fc194eb32-draftkings-totals",
-      "gameId": "171aba127aaad3dcbe32a02fc194eb32",
-      "leagueId": "nfl",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "171aba127aaad3dcbe32a02fc194eb32-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 39.5,
-          "americanOdds": -106
-        },
-        {
-          "id": "171aba127aaad3dcbe32a02fc194eb32-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 39.5,
-          "americanOdds": -113
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "171aba127aaad3dcbe32a02fc194eb32:DraftKings:totals"
-      }
-    },
-    {
-      "id": "784568b1df055bf7eb8780c110d5e910-draftkings-h2h",
-      "gameId": "784568b1df055bf7eb8780c110d5e910",
-      "leagueId": "nfl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "784568b1df055bf7eb8780c110d5e910-h2h-0",
-          "label": "Buffalo Bills",
-          "participantId": "nfl-buffalo-bills",
-          "side": "home",
-          "americanOdds": -154
-        },
-        {
-          "id": "784568b1df055bf7eb8780c110d5e910-h2h-1",
-          "label": "Chicago Bears",
-          "participantId": "nfl-chicago-bears",
-          "side": "away",
-          "americanOdds": 130
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "784568b1df055bf7eb8780c110d5e910:DraftKings:h2h"
-      }
-    },
-    {
-      "id": "784568b1df055bf7eb8780c110d5e910-draftkings-spreads",
-      "gameId": "784568b1df055bf7eb8780c110d5e910",
-      "leagueId": "nfl",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "784568b1df055bf7eb8780c110d5e910-spreads-0",
-          "label": "Buffalo Bills",
-          "participantId": "nfl-buffalo-bills",
-          "side": "home",
-          "line": -3,
-          "americanOdds": -104
-        },
-        {
-          "id": "784568b1df055bf7eb8780c110d5e910-spreads-1",
-          "label": "Chicago Bears",
-          "participantId": "nfl-chicago-bears",
-          "side": "away",
-          "line": 3,
-          "americanOdds": -115
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "784568b1df055bf7eb8780c110d5e910:DraftKings:spreads"
-      }
-    },
-    {
-      "id": "784568b1df055bf7eb8780c110d5e910-draftkings-totals",
-      "gameId": "784568b1df055bf7eb8780c110d5e910",
-      "leagueId": "nfl",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "784568b1df055bf7eb8780c110d5e910-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 56.5,
-          "americanOdds": -117
-        },
-        {
-          "id": "784568b1df055bf7eb8780c110d5e910-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 56.5,
-          "americanOdds": -102
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "784568b1df055bf7eb8780c110d5e910:DraftKings:totals"
-      }
-    },
-    {
-      "id": "5931eee49f5f2656a5344e1388a68816-draftkings-h2h",
-      "gameId": "5931eee49f5f2656a5344e1388a68816",
-      "leagueId": "nfl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "5931eee49f5f2656a5344e1388a68816-h2h-0",
-          "label": "Atlanta Falcons",
-          "participantId": "nfl-atlanta-falcons",
-          "side": "away",
-          "americanOdds": 201
-        },
-        {
-          "id": "5931eee49f5f2656a5344e1388a68816-h2h-1",
-          "label": "Washington Commanders",
-          "participantId": "nfl-washington-commanders",
-          "side": "home",
-          "americanOdds": -243
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "5931eee49f5f2656a5344e1388a68816:DraftKings:h2h"
-      }
-    },
-    {
-      "id": "5931eee49f5f2656a5344e1388a68816-draftkings-spreads",
-      "gameId": "5931eee49f5f2656a5344e1388a68816",
-      "leagueId": "nfl",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "5931eee49f5f2656a5344e1388a68816-spreads-0",
-          "label": "Atlanta Falcons",
-          "participantId": "nfl-atlanta-falcons",
-          "side": "away",
-          "line": 5.5,
-          "americanOdds": -111
-        },
-        {
-          "id": "5931eee49f5f2656a5344e1388a68816-spreads-1",
-          "label": "Washington Commanders",
-          "participantId": "nfl-washington-commanders",
-          "side": "home",
-          "line": -5.5,
-          "americanOdds": -108
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "5931eee49f5f2656a5344e1388a68816:DraftKings:spreads"
-      }
-    },
-    {
-      "id": "5931eee49f5f2656a5344e1388a68816-draftkings-totals",
-      "gameId": "5931eee49f5f2656a5344e1388a68816",
-      "leagueId": "nfl",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "5931eee49f5f2656a5344e1388a68816-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 41.5,
+          "line": 43.5,
           "americanOdds": -107
         },
         {
-          "id": "5931eee49f5f2656a5344e1388a68816-totals-1",
+          "id": "c96a3e9e40569b4ed5a546dff131c61d-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 41.5,
+          "line": 43.5,
           "americanOdds": -112
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "5931eee49f5f2656a5344e1388a68816:DraftKings:totals"
+        "externalId": "c96a3e9e40569b4ed5a546dff131c61d:DraftKings:totals"
       }
     },
     {
-      "id": "2f4b1899c1c278947920e0254b682d90-draftkings-h2h",
-      "gameId": "2f4b1899c1c278947920e0254b682d90",
+      "id": "67d842cb73300ef923959105698b63bb-draftkings-h2h",
+      "gameId": "67d842cb73300ef923959105698b63bb",
       "leagueId": "nfl",
       "type": "winner",
       "label": "Game winner",
       "selections": [
         {
-          "id": "2f4b1899c1c278947920e0254b682d90-h2h-0",
-          "label": "Baltimore Ravens",
-          "participantId": "nfl-baltimore-ravens",
+          "id": "67d842cb73300ef923959105698b63bb-h2h-0",
+          "label": "Kansas City Chiefs",
+          "participantId": "nfl-kansas-city-chiefs",
           "side": "away",
-          "americanOdds": 116
+          "americanOdds": -400
         },
         {
-          "id": "2f4b1899c1c278947920e0254b682d90-h2h-1",
-          "label": "Pittsburgh Steelers",
-          "participantId": "nfl-pittsburgh-steelers",
+          "id": "67d842cb73300ef923959105698b63bb-h2h-1",
+          "label": "Los Angeles Chargers",
+          "participantId": "nfl-los-angeles-chargers",
           "side": "home",
-          "americanOdds": -138
+          "americanOdds": 316
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "2f4b1899c1c278947920e0254b682d90:DraftKings:h2h"
+        "externalId": "67d842cb73300ef923959105698b63bb:DraftKings:h2h"
       }
     },
     {
-      "id": "2f4b1899c1c278947920e0254b682d90-draftkings-spreads",
-      "gameId": "2f4b1899c1c278947920e0254b682d90",
+      "id": "67d842cb73300ef923959105698b63bb-draftkings-spreads",
+      "gameId": "67d842cb73300ef923959105698b63bb",
       "leagueId": "nfl",
       "type": "spread",
       "label": "Point spread",
       "selections": [
         {
-          "id": "2f4b1899c1c278947920e0254b682d90-spreads-0",
-          "label": "Baltimore Ravens",
-          "participantId": "nfl-baltimore-ravens",
+          "id": "67d842cb73300ef923959105698b63bb-spreads-0",
+          "label": "Kansas City Chiefs",
+          "participantId": "nfl-kansas-city-chiefs",
           "side": "away",
-          "line": 2.5,
-          "americanOdds": -104
+          "line": -7.5,
+          "americanOdds": -103
         },
         {
-          "id": "2f4b1899c1c278947920e0254b682d90-spreads-1",
-          "label": "Pittsburgh Steelers",
-          "participantId": "nfl-pittsburgh-steelers",
+          "id": "67d842cb73300ef923959105698b63bb-spreads-1",
+          "label": "Los Angeles Chargers",
+          "participantId": "nfl-los-angeles-chargers",
           "side": "home",
-          "line": -2.5,
-          "americanOdds": -115
+          "line": 7.5,
+          "americanOdds": -117
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "2f4b1899c1c278947920e0254b682d90:DraftKings:spreads"
+        "externalId": "67d842cb73300ef923959105698b63bb:DraftKings:spreads"
       }
     },
     {
-      "id": "2f4b1899c1c278947920e0254b682d90-draftkings-totals",
-      "gameId": "2f4b1899c1c278947920e0254b682d90",
+      "id": "67d842cb73300ef923959105698b63bb-draftkings-totals",
+      "gameId": "67d842cb73300ef923959105698b63bb",
       "leagueId": "nfl",
       "type": "total",
       "label": "Game total",
       "selections": [
         {
-          "id": "2f4b1899c1c278947920e0254b682d90-totals-0",
+          "id": "67d842cb73300ef923959105698b63bb-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 39.5,
-          "americanOdds": -114
+          "line": 44.5,
+          "americanOdds": -102
         },
         {
-          "id": "2f4b1899c1c278947920e0254b682d90-totals-1",
+          "id": "67d842cb73300ef923959105698b63bb-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 39.5,
-          "americanOdds": -105
+          "line": 44.5,
+          "americanOdds": -118
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "2f4b1899c1c278947920e0254b682d90:DraftKings:totals"
+        "externalId": "67d842cb73300ef923959105698b63bb:DraftKings:totals"
       }
     },
     {
-      "id": "000fc688beb4fc004ecdad115d9adb1c-draftkings-h2h",
-      "gameId": "000fc688beb4fc004ecdad115d9adb1c",
+      "id": "e5dd9cc3fd5452d55c250949e946743d-draftkings-h2h",
+      "gameId": "e5dd9cc3fd5452d55c250949e946743d",
       "leagueId": "nfl",
       "type": "winner",
       "label": "Game winner",
       "selections": [
         {
-          "id": "000fc688beb4fc004ecdad115d9adb1c-h2h-0",
-          "label": "Carolina Panthers",
-          "participantId": "nfl-carolina-panthers",
+          "id": "e5dd9cc3fd5452d55c250949e946743d-h2h-0",
+          "label": "Atlanta Falcons",
+          "participantId": "nfl-atlanta-falcons",
           "side": "home",
-          "americanOdds": 166
+          "americanOdds": 112
         },
         {
-          "id": "000fc688beb4fc004ecdad115d9adb1c-h2h-1",
-          "label": "Cincinnati Bengals",
-          "participantId": "nfl-cincinnati-bengals",
+          "id": "e5dd9cc3fd5452d55c250949e946743d-h2h-1",
+          "label": "New Orleans Saints",
+          "participantId": "nfl-new-orleans-saints",
           "side": "away",
-          "americanOdds": -198
+          "americanOdds": -132
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "000fc688beb4fc004ecdad115d9adb1c:DraftKings:h2h"
+        "externalId": "e5dd9cc3fd5452d55c250949e946743d:DraftKings:h2h"
       }
     },
     {
-      "id": "000fc688beb4fc004ecdad115d9adb1c-draftkings-spreads",
-      "gameId": "000fc688beb4fc004ecdad115d9adb1c",
+      "id": "e5dd9cc3fd5452d55c250949e946743d-draftkings-spreads",
+      "gameId": "e5dd9cc3fd5452d55c250949e946743d",
       "leagueId": "nfl",
       "type": "spread",
       "label": "Point spread",
       "selections": [
         {
-          "id": "000fc688beb4fc004ecdad115d9adb1c-spreads-0",
+          "id": "e5dd9cc3fd5452d55c250949e946743d-spreads-0",
+          "label": "Atlanta Falcons",
+          "participantId": "nfl-atlanta-falcons",
+          "side": "home",
+          "line": 2.5,
+          "americanOdds": -115
+        },
+        {
+          "id": "e5dd9cc3fd5452d55c250949e946743d-spreads-1",
+          "label": "New Orleans Saints",
+          "participantId": "nfl-new-orleans-saints",
+          "side": "away",
+          "line": -2.5,
+          "americanOdds": -104
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2027-01-01T18:17:07Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "e5dd9cc3fd5452d55c250949e946743d:DraftKings:spreads"
+      }
+    },
+    {
+      "id": "e5dd9cc3fd5452d55c250949e946743d-draftkings-totals",
+      "gameId": "e5dd9cc3fd5452d55c250949e946743d",
+      "leagueId": "nfl",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "e5dd9cc3fd5452d55c250949e946743d-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 45.5,
+          "americanOdds": -106
+        },
+        {
+          "id": "e5dd9cc3fd5452d55c250949e946743d-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 45.5,
+          "americanOdds": -113
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2027-01-01T18:17:07Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "e5dd9cc3fd5452d55c250949e946743d:DraftKings:totals"
+      }
+    },
+    {
+      "id": "d9a186d988a3ede2a33e504f4890fe52-draftkings-h2h",
+      "gameId": "d9a186d988a3ede2a33e504f4890fe52",
+      "leagueId": "nfl",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "d9a186d988a3ede2a33e504f4890fe52-h2h-0",
+          "label": "Buffalo Bills",
+          "participantId": "nfl-buffalo-bills",
+          "side": "away",
+          "americanOdds": -1720
+        },
+        {
+          "id": "d9a186d988a3ede2a33e504f4890fe52-h2h-1",
+          "label": "Miami Dolphins",
+          "participantId": "nfl-miami-dolphins",
+          "side": "home",
+          "americanOdds": 940
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2027-01-01T18:17:07Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "d9a186d988a3ede2a33e504f4890fe52:DraftKings:h2h"
+      }
+    },
+    {
+      "id": "d9a186d988a3ede2a33e504f4890fe52-draftkings-spreads",
+      "gameId": "d9a186d988a3ede2a33e504f4890fe52",
+      "leagueId": "nfl",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "d9a186d988a3ede2a33e504f4890fe52-spreads-0",
+          "label": "Buffalo Bills",
+          "participantId": "nfl-buffalo-bills",
+          "side": "away",
+          "line": -16.5,
+          "americanOdds": -105
+        },
+        {
+          "id": "d9a186d988a3ede2a33e504f4890fe52-spreads-1",
+          "label": "Miami Dolphins",
+          "participantId": "nfl-miami-dolphins",
+          "side": "home",
+          "line": 16.5,
+          "americanOdds": -114
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2027-01-01T18:17:07Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "d9a186d988a3ede2a33e504f4890fe52:DraftKings:spreads"
+      }
+    },
+    {
+      "id": "d9a186d988a3ede2a33e504f4890fe52-draftkings-totals",
+      "gameId": "d9a186d988a3ede2a33e504f4890fe52",
+      "leagueId": "nfl",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "d9a186d988a3ede2a33e504f4890fe52-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 44.5,
+          "americanOdds": -105
+        },
+        {
+          "id": "d9a186d988a3ede2a33e504f4890fe52-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 44.5,
+          "americanOdds": -114
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2027-01-01T18:17:07Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "d9a186d988a3ede2a33e504f4890fe52:DraftKings:totals"
+      }
+    },
+    {
+      "id": "b009f04b4f61b264a5163157c3439dc1-draftkings-h2h",
+      "gameId": "b009f04b4f61b264a5163157c3439dc1",
+      "leagueId": "nfl",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "b009f04b4f61b264a5163157c3439dc1-h2h-0",
+          "label": "Carolina Panthers",
+          "participantId": "nfl-carolina-panthers",
+          "side": "home",
+          "americanOdds": 168
+        },
+        {
+          "id": "b009f04b4f61b264a5163157c3439dc1-h2h-1",
+          "label": "Seattle Seahawks",
+          "participantId": "nfl-seattle-seahawks",
+          "side": "away",
+          "americanOdds": -201
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2027-01-01T18:17:07Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "b009f04b4f61b264a5163157c3439dc1:DraftKings:h2h"
+      }
+    },
+    {
+      "id": "b009f04b4f61b264a5163157c3439dc1-draftkings-spreads",
+      "gameId": "b009f04b4f61b264a5163157c3439dc1",
+      "leagueId": "nfl",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "b009f04b4f61b264a5163157c3439dc1-spreads-0",
           "label": "Carolina Panthers",
           "participantId": "nfl-carolina-panthers",
           "side": "home",
           "line": 3.5,
-          "americanOdds": -106
+          "americanOdds": -108
         },
         {
-          "id": "000fc688beb4fc004ecdad115d9adb1c-spreads-1",
-          "label": "Cincinnati Bengals",
-          "participantId": "nfl-cincinnati-bengals",
+          "id": "b009f04b4f61b264a5163157c3439dc1-spreads-1",
+          "label": "Seattle Seahawks",
+          "participantId": "nfl-seattle-seahawks",
           "side": "away",
           "line": -3.5,
-          "americanOdds": -113
+          "americanOdds": -111
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "000fc688beb4fc004ecdad115d9adb1c:DraftKings:spreads"
+        "externalId": "b009f04b4f61b264a5163157c3439dc1:DraftKings:spreads"
       }
     },
     {
-      "id": "000fc688beb4fc004ecdad115d9adb1c-draftkings-totals",
-      "gameId": "000fc688beb4fc004ecdad115d9adb1c",
+      "id": "b009f04b4f61b264a5163157c3439dc1-draftkings-totals",
+      "gameId": "b009f04b4f61b264a5163157c3439dc1",
       "leagueId": "nfl",
       "type": "total",
       "label": "Game total",
       "selections": [
         {
-          "id": "000fc688beb4fc004ecdad115d9adb1c-totals-0",
+          "id": "b009f04b4f61b264a5163157c3439dc1-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 55.5,
-          "americanOdds": -112
-        },
-        {
-          "id": "000fc688beb4fc004ecdad115d9adb1c-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 55.5,
-          "americanOdds": -107
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "000fc688beb4fc004ecdad115d9adb1c:DraftKings:totals"
-      }
-    },
-    {
-      "id": "1cb23c83ae4af84cffcdae6b31d06e83-draftkings-h2h",
-      "gameId": "1cb23c83ae4af84cffcdae6b31d06e83",
-      "leagueId": "nfl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "1cb23c83ae4af84cffcdae6b31d06e83-h2h-0",
-          "label": "Cleveland Browns",
-          "participantId": "nfl-cleveland-browns",
-          "side": "away",
-          "americanOdds": 128
-        },
-        {
-          "id": "1cb23c83ae4af84cffcdae6b31d06e83-h2h-1",
-          "label": "New York Giants",
-          "participantId": "nfl-new-york-giants",
-          "side": "home",
-          "americanOdds": -151
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "1cb23c83ae4af84cffcdae6b31d06e83:DraftKings:h2h"
-      }
-    },
-    {
-      "id": "1cb23c83ae4af84cffcdae6b31d06e83-draftkings-spreads",
-      "gameId": "1cb23c83ae4af84cffcdae6b31d06e83",
-      "leagueId": "nfl",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "1cb23c83ae4af84cffcdae6b31d06e83-spreads-0",
-          "label": "Cleveland Browns",
-          "participantId": "nfl-cleveland-browns",
-          "side": "away",
-          "line": 3,
-          "americanOdds": -120
-        },
-        {
-          "id": "1cb23c83ae4af84cffcdae6b31d06e83-spreads-1",
-          "label": "New York Giants",
-          "participantId": "nfl-new-york-giants",
-          "side": "home",
-          "line": -3,
-          "americanOdds": 101
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "1cb23c83ae4af84cffcdae6b31d06e83:DraftKings:spreads"
-      }
-    },
-    {
-      "id": "1cb23c83ae4af84cffcdae6b31d06e83-draftkings-totals",
-      "gameId": "1cb23c83ae4af84cffcdae6b31d06e83",
-      "leagueId": "nfl",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "1cb23c83ae4af84cffcdae6b31d06e83-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 41.5,
-          "americanOdds": -106
-        },
-        {
-          "id": "1cb23c83ae4af84cffcdae6b31d06e83-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 41.5,
-          "americanOdds": -113
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "1cb23c83ae4af84cffcdae6b31d06e83:DraftKings:totals"
-      }
-    },
-    {
-      "id": "99719df35bc2efdcc72096f865ed8841-draftkings-h2h",
-      "gameId": "99719df35bc2efdcc72096f865ed8841",
-      "leagueId": "nfl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "99719df35bc2efdcc72096f865ed8841-h2h-0",
-          "label": "Green Bay Packers",
-          "participantId": "nfl-green-bay-packers",
-          "side": "home",
-          "americanOdds": -910
-        },
-        {
-          "id": "99719df35bc2efdcc72096f865ed8841-h2h-1",
-          "label": "Miami Dolphins",
-          "participantId": "nfl-miami-dolphins",
-          "side": "away",
-          "americanOdds": 620
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "99719df35bc2efdcc72096f865ed8841:DraftKings:h2h"
-      }
-    },
-    {
-      "id": "99719df35bc2efdcc72096f865ed8841-draftkings-spreads",
-      "gameId": "99719df35bc2efdcc72096f865ed8841",
-      "leagueId": "nfl",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "99719df35bc2efdcc72096f865ed8841-spreads-0",
-          "label": "Green Bay Packers",
-          "participantId": "nfl-green-bay-packers",
-          "side": "home",
-          "line": -13.5,
+          "line": 45.5,
           "americanOdds": -109
         },
         {
-          "id": "99719df35bc2efdcc72096f865ed8841-spreads-1",
-          "label": "Miami Dolphins",
-          "participantId": "nfl-miami-dolphins",
-          "side": "away",
-          "line": 13.5,
+          "id": "b009f04b4f61b264a5163157c3439dc1-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 45.5,
           "americanOdds": -110
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "99719df35bc2efdcc72096f865ed8841:DraftKings:spreads"
+        "externalId": "b009f04b4f61b264a5163157c3439dc1:DraftKings:totals"
       }
     },
     {
-      "id": "99719df35bc2efdcc72096f865ed8841-draftkings-totals",
-      "gameId": "99719df35bc2efdcc72096f865ed8841",
-      "leagueId": "nfl",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "99719df35bc2efdcc72096f865ed8841-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 42.5,
-          "americanOdds": -111
-        },
-        {
-          "id": "99719df35bc2efdcc72096f865ed8841-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 42.5,
-          "americanOdds": -108
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "99719df35bc2efdcc72096f865ed8841:DraftKings:totals"
-      }
-    },
-    {
-      "id": "29211b6e78461220a2833184233f70e5-draftkings-h2h",
-      "gameId": "29211b6e78461220a2833184233f70e5",
+      "id": "f2e03f9b857485bb13211ee0f5eb5935-draftkings-h2h",
+      "gameId": "f2e03f9b857485bb13211ee0f5eb5935",
       "leagueId": "nfl",
       "type": "winner",
       "label": "Game winner",
       "selections": [
         {
-          "id": "29211b6e78461220a2833184233f70e5-h2h-0",
-          "label": "Houston Texans",
-          "participantId": "nfl-houston-texans",
+          "id": "f2e03f9b857485bb13211ee0f5eb5935-h2h-0",
+          "label": "Cleveland Browns",
+          "participantId": "nfl-cleveland-browns",
           "side": "home",
-          "americanOdds": -155
+          "americanOdds": -305
         },
         {
-          "id": "29211b6e78461220a2833184233f70e5-h2h-1",
-          "label": "Jacksonville Jaguars",
-          "participantId": "nfl-jacksonville-jaguars",
+          "id": "f2e03f9b857485bb13211ee0f5eb5935-h2h-1",
+          "label": "Indianapolis Colts",
+          "participantId": "nfl-indianapolis-colts",
           "side": "away",
-          "americanOdds": 130
+          "americanOdds": 248
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "29211b6e78461220a2833184233f70e5:DraftKings:h2h"
+        "externalId": "f2e03f9b857485bb13211ee0f5eb5935:DraftKings:h2h"
       }
     },
     {
-      "id": "29211b6e78461220a2833184233f70e5-draftkings-spreads",
-      "gameId": "29211b6e78461220a2833184233f70e5",
+      "id": "f2e03f9b857485bb13211ee0f5eb5935-draftkings-spreads",
+      "gameId": "f2e03f9b857485bb13211ee0f5eb5935",
       "leagueId": "nfl",
       "type": "spread",
       "label": "Point spread",
       "selections": [
         {
-          "id": "29211b6e78461220a2833184233f70e5-spreads-0",
-          "label": "Houston Texans",
-          "participantId": "nfl-houston-texans",
+          "id": "f2e03f9b857485bb13211ee0f5eb5935-spreads-0",
+          "label": "Cleveland Browns",
+          "participantId": "nfl-cleveland-browns",
+          "side": "home",
+          "line": -6.5,
+          "americanOdds": -109
+        },
+        {
+          "id": "f2e03f9b857485bb13211ee0f5eb5935-spreads-1",
+          "label": "Indianapolis Colts",
+          "participantId": "nfl-indianapolis-colts",
+          "side": "away",
+          "line": 6.5,
+          "americanOdds": -110
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2027-01-01T18:17:07Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "f2e03f9b857485bb13211ee0f5eb5935:DraftKings:spreads"
+      }
+    },
+    {
+      "id": "f2e03f9b857485bb13211ee0f5eb5935-draftkings-totals",
+      "gameId": "f2e03f9b857485bb13211ee0f5eb5935",
+      "leagueId": "nfl",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "f2e03f9b857485bb13211ee0f5eb5935-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 41.5,
+          "americanOdds": -110
+        },
+        {
+          "id": "f2e03f9b857485bb13211ee0f5eb5935-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 41.5,
+          "americanOdds": -109
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2027-01-01T18:17:07Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "f2e03f9b857485bb13211ee0f5eb5935:DraftKings:totals"
+      }
+    },
+    {
+      "id": "c8945d476449633912cf51a346ac98ca-draftkings-h2h",
+      "gameId": "c8945d476449633912cf51a346ac98ca",
+      "leagueId": "nfl",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "c8945d476449633912cf51a346ac98ca-h2h-0",
+          "label": "Dallas Cowboys",
+          "participantId": "nfl-dallas-cowboys",
+          "side": "home",
+          "americanOdds": -158
+        },
+        {
+          "id": "c8945d476449633912cf51a346ac98ca-h2h-1",
+          "label": "New York Giants",
+          "participantId": "nfl-new-york-giants",
+          "side": "away",
+          "americanOdds": 133
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2027-01-01T18:17:07Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "c8945d476449633912cf51a346ac98ca:DraftKings:h2h"
+      }
+    },
+    {
+      "id": "c8945d476449633912cf51a346ac98ca-draftkings-spreads",
+      "gameId": "c8945d476449633912cf51a346ac98ca",
+      "leagueId": "nfl",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "c8945d476449633912cf51a346ac98ca-spreads-0",
+          "label": "Dallas Cowboys",
+          "participantId": "nfl-dallas-cowboys",
           "side": "home",
           "line": -3,
           "americanOdds": -103
         },
         {
-          "id": "29211b6e78461220a2833184233f70e5-spreads-1",
-          "label": "Jacksonville Jaguars",
-          "participantId": "nfl-jacksonville-jaguars",
+          "id": "c8945d476449633912cf51a346ac98ca-spreads-1",
+          "label": "New York Giants",
+          "participantId": "nfl-new-york-giants",
           "side": "away",
           "line": 3,
-          "americanOdds": -117
+          "americanOdds": -116
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "29211b6e78461220a2833184233f70e5:DraftKings:spreads"
+        "externalId": "c8945d476449633912cf51a346ac98ca:DraftKings:spreads"
       }
     },
     {
-      "id": "29211b6e78461220a2833184233f70e5-draftkings-totals",
-      "gameId": "29211b6e78461220a2833184233f70e5",
+      "id": "c8945d476449633912cf51a346ac98ca-draftkings-totals",
+      "gameId": "c8945d476449633912cf51a346ac98ca",
       "leagueId": "nfl",
       "type": "total",
       "label": "Game total",
       "selections": [
         {
-          "id": "29211b6e78461220a2833184233f70e5-totals-0",
+          "id": "c8945d476449633912cf51a346ac98ca-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 42.5,
-          "americanOdds": -113
+          "line": 53.5,
+          "americanOdds": 100
         },
         {
-          "id": "29211b6e78461220a2833184233f70e5-totals-1",
+          "id": "c8945d476449633912cf51a346ac98ca-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 42.5,
-          "americanOdds": -106
+          "line": 53.5,
+          "americanOdds": -120
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "29211b6e78461220a2833184233f70e5:DraftKings:totals"
+        "externalId": "c8945d476449633912cf51a346ac98ca:DraftKings:totals"
       }
     },
     {
-      "id": "3b696c07ff6a1ef461d023a73db17584-draftkings-h2h",
-      "gameId": "3b696c07ff6a1ef461d023a73db17584",
+      "id": "419106b9bcc9f7ef39cfc2d1ee9a3f87-draftkings-h2h",
+      "gameId": "419106b9bcc9f7ef39cfc2d1ee9a3f87",
       "leagueId": "nfl",
       "type": "winner",
       "label": "Game winner",
       "selections": [
         {
-          "id": "3b696c07ff6a1ef461d023a73db17584-h2h-0",
-          "label": "Indianapolis Colts",
-          "participantId": "nfl-indianapolis-colts",
+          "id": "419106b9bcc9f7ef39cfc2d1ee9a3f87-h2h-0",
+          "label": "Los Angeles Rams",
+          "participantId": "nfl-los-angeles-rams",
           "side": "away",
-          "americanOdds": -109
+          "americanOdds": -191
         },
         {
-          "id": "3b696c07ff6a1ef461d023a73db17584-h2h-1",
-          "label": "Tennessee Titans",
-          "participantId": "nfl-tennessee-titans",
-          "side": "home",
-          "americanOdds": -108
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "3b696c07ff6a1ef461d023a73db17584:DraftKings:h2h"
-      }
-    },
-    {
-      "id": "3b696c07ff6a1ef461d023a73db17584-draftkings-spreads",
-      "gameId": "3b696c07ff6a1ef461d023a73db17584",
-      "leagueId": "nfl",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "3b696c07ff6a1ef461d023a73db17584-spreads-0",
-          "label": "Indianapolis Colts",
-          "participantId": "nfl-indianapolis-colts",
-          "side": "away",
-          "line": -1.5,
-          "americanOdds": 102
-        },
-        {
-          "id": "3b696c07ff6a1ef461d023a73db17584-spreads-1",
-          "label": "Tennessee Titans",
-          "participantId": "nfl-tennessee-titans",
-          "side": "home",
-          "line": 1.5,
-          "americanOdds": -123
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "3b696c07ff6a1ef461d023a73db17584:DraftKings:spreads"
-      }
-    },
-    {
-      "id": "3b696c07ff6a1ef461d023a73db17584-draftkings-totals",
-      "gameId": "3b696c07ff6a1ef461d023a73db17584",
-      "leagueId": "nfl",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "3b696c07ff6a1ef461d023a73db17584-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 48.5,
-          "americanOdds": -105
-        },
-        {
-          "id": "3b696c07ff6a1ef461d023a73db17584-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 48.5,
-          "americanOdds": -115
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "3b696c07ff6a1ef461d023a73db17584:DraftKings:totals"
-      }
-    },
-    {
-      "id": "e15a91cebf3480ff0b93b4fbacb09797-draftkings-h2h",
-      "gameId": "e15a91cebf3480ff0b93b4fbacb09797",
-      "leagueId": "nfl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "e15a91cebf3480ff0b93b4fbacb09797-h2h-0",
-          "label": "New Orleans Saints",
-          "participantId": "nfl-new-orleans-saints",
-          "side": "away",
-          "americanOdds": 281
-        },
-        {
-          "id": "e15a91cebf3480ff0b93b4fbacb09797-h2h-1",
+          "id": "419106b9bcc9f7ef39cfc2d1ee9a3f87-h2h-1",
           "label": "Tampa Bay Buccaneers",
           "participantId": "nfl-tampa-bay-buccaneers",
           "side": "home",
-          "americanOdds": -350
+          "americanOdds": 160
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "e15a91cebf3480ff0b93b4fbacb09797:DraftKings:h2h"
+        "externalId": "419106b9bcc9f7ef39cfc2d1ee9a3f87:DraftKings:h2h"
       }
     },
     {
-      "id": "e15a91cebf3480ff0b93b4fbacb09797-draftkings-spreads",
-      "gameId": "e15a91cebf3480ff0b93b4fbacb09797",
+      "id": "419106b9bcc9f7ef39cfc2d1ee9a3f87-draftkings-spreads",
+      "gameId": "419106b9bcc9f7ef39cfc2d1ee9a3f87",
       "leagueId": "nfl",
       "type": "spread",
       "label": "Point spread",
       "selections": [
         {
-          "id": "e15a91cebf3480ff0b93b4fbacb09797-spreads-0",
-          "label": "New Orleans Saints",
-          "participantId": "nfl-new-orleans-saints",
-          "side": "away",
-          "line": 6.5,
-          "americanOdds": -104
-        },
-        {
-          "id": "e15a91cebf3480ff0b93b4fbacb09797-spreads-1",
-          "label": "Tampa Bay Buccaneers",
-          "participantId": "nfl-tampa-bay-buccaneers",
-          "side": "home",
-          "line": -6.5,
-          "americanOdds": -115
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "e15a91cebf3480ff0b93b4fbacb09797:DraftKings:spreads"
-      }
-    },
-    {
-      "id": "e15a91cebf3480ff0b93b4fbacb09797-draftkings-totals",
-      "gameId": "e15a91cebf3480ff0b93b4fbacb09797",
-      "leagueId": "nfl",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "e15a91cebf3480ff0b93b4fbacb09797-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 42.5,
-          "americanOdds": -114
-        },
-        {
-          "id": "e15a91cebf3480ff0b93b4fbacb09797-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 42.5,
-          "americanOdds": -105
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "e15a91cebf3480ff0b93b4fbacb09797:DraftKings:totals"
-      }
-    },
-    {
-      "id": "d8cd12e7684fa2aa39f5b188ef6e62e0-draftkings-h2h",
-      "gameId": "d8cd12e7684fa2aa39f5b188ef6e62e0",
-      "leagueId": "nfl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "d8cd12e7684fa2aa39f5b188ef6e62e0-h2h-0",
-          "label": "Arizona Cardinals",
-          "participantId": "nfl-arizona-cardinals",
-          "side": "home",
-          "americanOdds": 184
-        },
-        {
-          "id": "d8cd12e7684fa2aa39f5b188ef6e62e0-h2h-1",
-          "label": "New York Jets",
-          "participantId": "nfl-new-york-jets",
-          "side": "away",
-          "americanOdds": -222
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "d8cd12e7684fa2aa39f5b188ef6e62e0:DraftKings:h2h"
-      }
-    },
-    {
-      "id": "d8cd12e7684fa2aa39f5b188ef6e62e0-draftkings-spreads",
-      "gameId": "d8cd12e7684fa2aa39f5b188ef6e62e0",
-      "leagueId": "nfl",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "d8cd12e7684fa2aa39f5b188ef6e62e0-spreads-0",
-          "label": "Arizona Cardinals",
-          "participantId": "nfl-arizona-cardinals",
-          "side": "home",
-          "line": 4.5,
-          "americanOdds": -110
-        },
-        {
-          "id": "d8cd12e7684fa2aa39f5b188ef6e62e0-spreads-1",
-          "label": "New York Jets",
-          "participantId": "nfl-new-york-jets",
-          "side": "away",
-          "line": -4.5,
-          "americanOdds": -110
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "d8cd12e7684fa2aa39f5b188ef6e62e0:DraftKings:spreads"
-      }
-    },
-    {
-      "id": "d8cd12e7684fa2aa39f5b188ef6e62e0-draftkings-totals",
-      "gameId": "d8cd12e7684fa2aa39f5b188ef6e62e0",
-      "leagueId": "nfl",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "d8cd12e7684fa2aa39f5b188ef6e62e0-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 43.5,
-          "americanOdds": -110
-        },
-        {
-          "id": "d8cd12e7684fa2aa39f5b188ef6e62e0-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 43.5,
-          "americanOdds": -109
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "d8cd12e7684fa2aa39f5b188ef6e62e0:DraftKings:totals"
-      }
-    },
-    {
-      "id": "77396e9d565860fbfd05779028223a8a-draftkings-h2h",
-      "gameId": "77396e9d565860fbfd05779028223a8a",
-      "leagueId": "nfl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "77396e9d565860fbfd05779028223a8a-h2h-0",
-          "label": "Dallas Cowboys",
-          "participantId": "nfl-dallas-cowboys",
-          "side": "away",
-          "americanOdds": 154
-        },
-        {
-          "id": "77396e9d565860fbfd05779028223a8a-h2h-1",
+          "id": "419106b9bcc9f7ef39cfc2d1ee9a3f87-spreads-0",
           "label": "Los Angeles Rams",
           "participantId": "nfl-los-angeles-rams",
-          "side": "home",
-          "americanOdds": -183
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "77396e9d565860fbfd05779028223a8a:DraftKings:h2h"
-      }
-    },
-    {
-      "id": "77396e9d565860fbfd05779028223a8a-draftkings-spreads",
-      "gameId": "77396e9d565860fbfd05779028223a8a",
-      "leagueId": "nfl",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "77396e9d565860fbfd05779028223a8a-spreads-0",
-          "label": "Dallas Cowboys",
-          "participantId": "nfl-dallas-cowboys",
           "side": "away",
-          "line": 3.5,
-          "americanOdds": -117
-        },
-        {
-          "id": "77396e9d565860fbfd05779028223a8a-spreads-1",
-          "label": "Los Angeles Rams",
-          "participantId": "nfl-los-angeles-rams",
-          "side": "home",
           "line": -3.5,
-          "americanOdds": -102
+          "americanOdds": -117
+        },
+        {
+          "id": "419106b9bcc9f7ef39cfc2d1ee9a3f87-spreads-1",
+          "label": "Tampa Bay Buccaneers",
+          "participantId": "nfl-tampa-bay-buccaneers",
+          "side": "home",
+          "line": 3.5,
+          "americanOdds": -103
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "77396e9d565860fbfd05779028223a8a:DraftKings:spreads"
+        "externalId": "419106b9bcc9f7ef39cfc2d1ee9a3f87:DraftKings:spreads"
       }
     },
     {
-      "id": "77396e9d565860fbfd05779028223a8a-draftkings-totals",
-      "gameId": "77396e9d565860fbfd05779028223a8a",
+      "id": "419106b9bcc9f7ef39cfc2d1ee9a3f87-draftkings-totals",
+      "gameId": "419106b9bcc9f7ef39cfc2d1ee9a3f87",
       "leagueId": "nfl",
       "type": "total",
       "label": "Game total",
       "selections": [
         {
-          "id": "77396e9d565860fbfd05779028223a8a-totals-0",
+          "id": "419106b9bcc9f7ef39cfc2d1ee9a3f87-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 51.5,
-          "americanOdds": -112
-        },
-        {
-          "id": "77396e9d565860fbfd05779028223a8a-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 51.5,
-          "americanOdds": -107
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "77396e9d565860fbfd05779028223a8a:DraftKings:totals"
-      }
-    },
-    {
-      "id": "9f507007b9c0a7082c1471a5fa841336-draftkings-h2h",
-      "gameId": "9f507007b9c0a7082c1471a5fa841336",
-      "leagueId": "nfl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "9f507007b9c0a7082c1471a5fa841336-h2h-0",
-          "label": "Denver Broncos",
-          "participantId": "nfl-denver-broncos",
-          "side": "away",
-          "americanOdds": -323
-        },
-        {
-          "id": "9f507007b9c0a7082c1471a5fa841336-h2h-1",
-          "label": "Las Vegas Raiders",
-          "participantId": "nfl-las-vegas-raiders",
-          "side": "home",
-          "americanOdds": 261
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "9f507007b9c0a7082c1471a5fa841336:DraftKings:h2h"
-      }
-    },
-    {
-      "id": "9f507007b9c0a7082c1471a5fa841336-draftkings-spreads",
-      "gameId": "9f507007b9c0a7082c1471a5fa841336",
-      "leagueId": "nfl",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "9f507007b9c0a7082c1471a5fa841336-spreads-0",
-          "label": "Denver Broncos",
-          "participantId": "nfl-denver-broncos",
-          "side": "away",
-          "line": -7,
-          "americanOdds": -108
-        },
-        {
-          "id": "9f507007b9c0a7082c1471a5fa841336-spreads-1",
-          "label": "Las Vegas Raiders",
-          "participantId": "nfl-las-vegas-raiders",
-          "side": "home",
-          "line": 7,
-          "americanOdds": -111
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "9f507007b9c0a7082c1471a5fa841336:DraftKings:spreads"
-      }
-    },
-    {
-      "id": "9f507007b9c0a7082c1471a5fa841336-draftkings-totals",
-      "gameId": "9f507007b9c0a7082c1471a5fa841336",
-      "leagueId": "nfl",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "9f507007b9c0a7082c1471a5fa841336-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 45.5,
-          "americanOdds": -106
-        },
-        {
-          "id": "9f507007b9c0a7082c1471a5fa841336-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 45.5,
-          "americanOdds": -113
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "9f507007b9c0a7082c1471a5fa841336:DraftKings:totals"
-      }
-    },
-    {
-      "id": "b34897a0368d570291d44e176c0c2331-draftkings-h2h",
-      "gameId": "b34897a0368d570291d44e176c0c2331",
-      "leagueId": "nfl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "b34897a0368d570291d44e176c0c2331-h2h-0",
-          "label": "Detroit Lions",
-          "participantId": "nfl-detroit-lions",
-          "side": "away",
-          "americanOdds": 180
-        },
-        {
-          "id": "b34897a0368d570291d44e176c0c2331-h2h-1",
-          "label": "Minnesota Vikings",
-          "participantId": "nfl-minnesota-vikings",
-          "side": "home",
-          "americanOdds": -215
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "b34897a0368d570291d44e176c0c2331:DraftKings:h2h"
-      }
-    },
-    {
-      "id": "b34897a0368d570291d44e176c0c2331-draftkings-spreads",
-      "gameId": "b34897a0368d570291d44e176c0c2331",
-      "leagueId": "nfl",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "b34897a0368d570291d44e176c0c2331-spreads-0",
-          "label": "Detroit Lions",
-          "participantId": "nfl-detroit-lions",
-          "side": "away",
-          "line": 4.5,
-          "americanOdds": -112
-        },
-        {
-          "id": "b34897a0368d570291d44e176c0c2331-spreads-1",
-          "label": "Minnesota Vikings",
-          "participantId": "nfl-minnesota-vikings",
-          "side": "home",
-          "line": -4.5,
-          "americanOdds": -107
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "b34897a0368d570291d44e176c0c2331:DraftKings:spreads"
-      }
-    },
-    {
-      "id": "b34897a0368d570291d44e176c0c2331-draftkings-totals",
-      "gameId": "b34897a0368d570291d44e176c0c2331",
-      "leagueId": "nfl",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "b34897a0368d570291d44e176c0c2331-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 44.5,
-          "americanOdds": -114
-        },
-        {
-          "id": "b34897a0368d570291d44e176c0c2331-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 44.5,
+          "line": 40.5,
           "americanOdds": -105
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "b34897a0368d570291d44e176c0c2331:DraftKings:totals"
-      }
-    },
-    {
-      "id": "b2759105c27a25289ea1938f290c50fd-draftkings-h2h",
-      "gameId": "b2759105c27a25289ea1938f290c50fd",
-      "leagueId": "nfl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "b2759105c27a25289ea1938f290c50fd-h2h-0",
-          "label": "Kansas City Chiefs",
-          "participantId": "nfl-kansas-city-chiefs",
-          "side": "home",
-          "americanOdds": -577
         },
         {
-          "id": "b2759105c27a25289ea1938f290c50fd-h2h-1",
-          "label": "New England Patriots",
-          "participantId": "nfl-new-england-patriots",
-          "side": "away",
-          "americanOdds": 432
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "b2759105c27a25289ea1938f290c50fd:DraftKings:h2h"
-      }
-    },
-    {
-      "id": "b2759105c27a25289ea1938f290c50fd-draftkings-spreads",
-      "gameId": "b2759105c27a25289ea1938f290c50fd",
-      "leagueId": "nfl",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "b2759105c27a25289ea1938f290c50fd-spreads-0",
-          "label": "Kansas City Chiefs",
-          "participantId": "nfl-kansas-city-chiefs",
-          "side": "home",
-          "line": -10.5,
-          "americanOdds": -110
-        },
-        {
-          "id": "b2759105c27a25289ea1938f290c50fd-spreads-1",
-          "label": "New England Patriots",
-          "participantId": "nfl-new-england-patriots",
-          "side": "away",
-          "line": 10.5,
-          "americanOdds": -109
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "b2759105c27a25289ea1938f290c50fd:DraftKings:spreads"
-      }
-    },
-    {
-      "id": "b2759105c27a25289ea1938f290c50fd-draftkings-totals",
-      "gameId": "b2759105c27a25289ea1938f290c50fd",
-      "leagueId": "nfl",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "b2759105c27a25289ea1938f290c50fd-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 37.5,
-          "americanOdds": -110
-        },
-        {
-          "id": "b2759105c27a25289ea1938f290c50fd-totals-1",
+          "id": "419106b9bcc9f7ef39cfc2d1ee9a3f87-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 37.5,
-          "americanOdds": -110
+          "line": 40.5,
+          "americanOdds": -115
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "b2759105c27a25289ea1938f290c50fd:DraftKings:totals"
+        "externalId": "419106b9bcc9f7ef39cfc2d1ee9a3f87:DraftKings:totals"
       }
     },
     {
-      "id": "3f226ec5402c6ec4d84a59be80c2fa67-draftkings-h2h",
-      "gameId": "3f226ec5402c6ec4d84a59be80c2fa67",
+      "id": "bfe51fa0034c9d22a69ffd80e2d717f5-draftkings-h2h",
+      "gameId": "bfe51fa0034c9d22a69ffd80e2d717f5",
       "leagueId": "nfl",
       "type": "winner",
       "label": "Game winner",
       "selections": [
         {
-          "id": "3f226ec5402c6ec4d84a59be80c2fa67-h2h-0",
-          "label": "Houston Texans",
-          "participantId": "nfl-houston-texans",
+          "id": "bfe51fa0034c9d22a69ffd80e2d717f5-h2h-0",
+          "label": "Minnesota Vikings",
+          "participantId": "nfl-minnesota-vikings",
           "side": "away",
-          "americanOdds": -310
+          "americanOdds": -194
         },
         {
-          "id": "3f226ec5402c6ec4d84a59be80c2fa67-h2h-1",
-          "label": "Philadelphia Eagles",
-          "participantId": "nfl-philadelphia-eagles",
+          "id": "bfe51fa0034c9d22a69ffd80e2d717f5-h2h-1",
+          "label": "New York Jets",
+          "participantId": "nfl-new-york-jets",
           "side": "home",
-          "americanOdds": 251
+          "americanOdds": 162
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "3f226ec5402c6ec4d84a59be80c2fa67:DraftKings:h2h"
+        "externalId": "bfe51fa0034c9d22a69ffd80e2d717f5:DraftKings:h2h"
       }
     },
     {
-      "id": "3f226ec5402c6ec4d84a59be80c2fa67-draftkings-spreads",
-      "gameId": "3f226ec5402c6ec4d84a59be80c2fa67",
+      "id": "bfe51fa0034c9d22a69ffd80e2d717f5-draftkings-spreads",
+      "gameId": "bfe51fa0034c9d22a69ffd80e2d717f5",
       "leagueId": "nfl",
       "type": "spread",
       "label": "Point spread",
       "selections": [
         {
-          "id": "3f226ec5402c6ec4d84a59be80c2fa67-spreads-0",
-          "label": "Houston Texans",
-          "participantId": "nfl-houston-texans",
+          "id": "bfe51fa0034c9d22a69ffd80e2d717f5-spreads-0",
+          "label": "Minnesota Vikings",
+          "participantId": "nfl-minnesota-vikings",
           "side": "away",
-          "line": -6.5,
+          "line": -3.5,
           "americanOdds": -115
         },
         {
-          "id": "3f226ec5402c6ec4d84a59be80c2fa67-spreads-1",
-          "label": "Philadelphia Eagles",
-          "participantId": "nfl-philadelphia-eagles",
+          "id": "bfe51fa0034c9d22a69ffd80e2d717f5-spreads-1",
+          "label": "New York Jets",
+          "participantId": "nfl-new-york-jets",
           "side": "home",
-          "line": 6.5,
+          "line": 3.5,
           "americanOdds": -104
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "3f226ec5402c6ec4d84a59be80c2fa67:DraftKings:spreads"
+        "externalId": "bfe51fa0034c9d22a69ffd80e2d717f5:DraftKings:spreads"
       }
     },
     {
-      "id": "3f226ec5402c6ec4d84a59be80c2fa67-draftkings-totals",
-      "gameId": "3f226ec5402c6ec4d84a59be80c2fa67",
+      "id": "bfe51fa0034c9d22a69ffd80e2d717f5-draftkings-totals",
+      "gameId": "bfe51fa0034c9d22a69ffd80e2d717f5",
       "leagueId": "nfl",
       "type": "total",
       "label": "Game total",
       "selections": [
         {
-          "id": "3f226ec5402c6ec4d84a59be80c2fa67-totals-0",
+          "id": "bfe51fa0034c9d22a69ffd80e2d717f5-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 41.5,
-          "americanOdds": -113
-        },
-        {
-          "id": "3f226ec5402c6ec4d84a59be80c2fa67-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 41.5,
+          "line": 38.5,
           "americanOdds": -106
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "3f226ec5402c6ec4d84a59be80c2fa67:DraftKings:totals"
-      }
-    },
-    {
-      "id": "2828c07018dfafbe96aba205809cc7ac-draftkings-h2h",
-      "gameId": "2828c07018dfafbe96aba205809cc7ac",
-      "leagueId": "nfl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "2828c07018dfafbe96aba205809cc7ac-h2h-0",
-          "label": "Chicago Bears",
-          "participantId": "nfl-chicago-bears",
-          "side": "home",
-          "americanOdds": -241
         },
         {
-          "id": "2828c07018dfafbe96aba205809cc7ac-h2h-1",
-          "label": "Green Bay Packers",
-          "participantId": "nfl-green-bay-packers",
-          "side": "away",
-          "americanOdds": 199
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "2828c07018dfafbe96aba205809cc7ac:DraftKings:h2h"
-      }
-    },
-    {
-      "id": "2828c07018dfafbe96aba205809cc7ac-draftkings-spreads",
-      "gameId": "2828c07018dfafbe96aba205809cc7ac",
-      "leagueId": "nfl",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "2828c07018dfafbe96aba205809cc7ac-spreads-0",
-          "label": "Chicago Bears",
-          "participantId": "nfl-chicago-bears",
-          "side": "home",
-          "line": -4.5,
-          "americanOdds": -110
-        },
-        {
-          "id": "2828c07018dfafbe96aba205809cc7ac-spreads-1",
-          "label": "Green Bay Packers",
-          "participantId": "nfl-green-bay-packers",
-          "side": "away",
-          "line": 4.5,
-          "americanOdds": -110
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "2828c07018dfafbe96aba205809cc7ac:DraftKings:spreads"
-      }
-    },
-    {
-      "id": "2828c07018dfafbe96aba205809cc7ac-draftkings-totals",
-      "gameId": "2828c07018dfafbe96aba205809cc7ac",
-      "leagueId": "nfl",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "2828c07018dfafbe96aba205809cc7ac-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 49.5,
-          "americanOdds": -110
-        },
-        {
-          "id": "2828c07018dfafbe96aba205809cc7ac-totals-1",
+          "id": "bfe51fa0034c9d22a69ffd80e2d717f5-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 49.5,
-          "americanOdds": -110
+          "line": 38.5,
+          "americanOdds": -113
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "2828c07018dfafbe96aba205809cc7ac:DraftKings:totals"
+        "externalId": "bfe51fa0034c9d22a69ffd80e2d717f5:DraftKings:totals"
       }
     },
     {
-      "id": "126f27c71e8130ef87de0d137e833d9b-draftkings-h2h",
-      "gameId": "126f27c71e8130ef87de0d137e833d9b",
+      "id": "d0ffa5ed13cbd7610f9176041464404a-draftkings-h2h",
+      "gameId": "d0ffa5ed13cbd7610f9176041464404a",
       "leagueId": "nfl",
       "type": "winner",
       "label": "Game winner",
       "selections": [
         {
-          "id": "126f27c71e8130ef87de0d137e833d9b-h2h-0",
-          "label": "Buffalo Bills",
-          "participantId": "nfl-buffalo-bills",
+          "id": "d0ffa5ed13cbd7610f9176041464404a-h2h-0",
+          "label": "Pittsburgh Steelers",
+          "participantId": "nfl-pittsburgh-steelers",
           "side": "away",
-          "americanOdds": -152
+          "americanOdds": -146
         },
         {
-          "id": "126f27c71e8130ef87de0d137e833d9b-h2h-1",
-          "label": "Denver Broncos",
-          "participantId": "nfl-denver-broncos",
+          "id": "d0ffa5ed13cbd7610f9176041464404a-h2h-1",
+          "label": "Tennessee Titans",
+          "participantId": "nfl-tennessee-titans",
           "side": "home",
-          "americanOdds": 128
+          "americanOdds": 123
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "126f27c71e8130ef87de0d137e833d9b:DraftKings:h2h"
+        "externalId": "d0ffa5ed13cbd7610f9176041464404a:DraftKings:h2h"
       }
     },
     {
-      "id": "126f27c71e8130ef87de0d137e833d9b-draftkings-spreads",
-      "gameId": "126f27c71e8130ef87de0d137e833d9b",
+      "id": "d0ffa5ed13cbd7610f9176041464404a-draftkings-spreads",
+      "gameId": "d0ffa5ed13cbd7610f9176041464404a",
       "leagueId": "nfl",
       "type": "spread",
       "label": "Point spread",
       "selections": [
         {
-          "id": "126f27c71e8130ef87de0d137e833d9b-spreads-0",
-          "label": "Buffalo Bills",
-          "participantId": "nfl-buffalo-bills",
+          "id": "d0ffa5ed13cbd7610f9176041464404a-spreads-0",
+          "label": "Pittsburgh Steelers",
+          "participantId": "nfl-pittsburgh-steelers",
           "side": "away",
           "line": -2.5,
           "americanOdds": -118
         },
         {
-          "id": "126f27c71e8130ef87de0d137e833d9b-spreads-1",
-          "label": "Denver Broncos",
-          "participantId": "nfl-denver-broncos",
+          "id": "d0ffa5ed13cbd7610f9176041464404a-spreads-1",
+          "label": "Tennessee Titans",
+          "participantId": "nfl-tennessee-titans",
           "side": "home",
           "line": 2.5,
-          "americanOdds": -101
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "126f27c71e8130ef87de0d137e833d9b:DraftKings:spreads"
-      }
-    },
-    {
-      "id": "126f27c71e8130ef87de0d137e833d9b-draftkings-totals",
-      "gameId": "126f27c71e8130ef87de0d137e833d9b",
-      "leagueId": "nfl",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "126f27c71e8130ef87de0d137e833d9b-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 48.5,
-          "americanOdds": -104
-        },
-        {
-          "id": "126f27c71e8130ef87de0d137e833d9b-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 48.5,
-          "americanOdds": -116
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "126f27c71e8130ef87de0d137e833d9b:DraftKings:totals"
-      }
-    },
-    {
-      "id": "f1af9705dbd2bbe4f1555f080ad06ba2-draftkings-h2h",
-      "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
-      "leagueId": "nfl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "f1af9705dbd2bbe4f1555f080ad06ba2-h2h-0",
-          "label": "Los Angeles Rams",
-          "participantId": "nfl-los-angeles-rams",
-          "side": "away",
-          "americanOdds": 192
-        },
-        {
-          "id": "f1af9705dbd2bbe4f1555f080ad06ba2-h2h-1",
-          "label": "Seattle Seahawks",
-          "participantId": "nfl-seattle-seahawks",
-          "side": "home",
-          "americanOdds": -231
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "f1af9705dbd2bbe4f1555f080ad06ba2:DraftKings:h2h"
-      }
-    },
-    {
-      "id": "f1af9705dbd2bbe4f1555f080ad06ba2-draftkings-spreads",
-      "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
-      "leagueId": "nfl",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "f1af9705dbd2bbe4f1555f080ad06ba2-spreads-0",
-          "label": "Los Angeles Rams",
-          "participantId": "nfl-los-angeles-rams",
-          "side": "away",
-          "line": 4.5,
-          "americanOdds": -111
-        },
-        {
-          "id": "f1af9705dbd2bbe4f1555f080ad06ba2-spreads-1",
-          "label": "Seattle Seahawks",
-          "participantId": "nfl-seattle-seahawks",
-          "side": "home",
-          "line": -4.5,
-          "americanOdds": -108
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "f1af9705dbd2bbe4f1555f080ad06ba2:DraftKings:spreads"
-      }
-    },
-    {
-      "id": "f1af9705dbd2bbe4f1555f080ad06ba2-draftkings-totals",
-      "gameId": "f1af9705dbd2bbe4f1555f080ad06ba2",
-      "leagueId": "nfl",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "f1af9705dbd2bbe4f1555f080ad06ba2-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 40.5,
-          "americanOdds": -117
-        },
-        {
-          "id": "f1af9705dbd2bbe4f1555f080ad06ba2-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 40.5,
           "americanOdds": -102
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "f1af9705dbd2bbe4f1555f080ad06ba2:DraftKings:totals"
+        "externalId": "d0ffa5ed13cbd7610f9176041464404a:DraftKings:spreads"
       }
     },
     {
-      "id": "ca8982dccb6c3ae01525800317287f02-draftkings-h2h",
-      "gameId": "ca8982dccb6c3ae01525800317287f02",
+      "id": "d0ffa5ed13cbd7610f9176041464404a-draftkings-totals",
+      "gameId": "d0ffa5ed13cbd7610f9176041464404a",
+      "leagueId": "nfl",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "d0ffa5ed13cbd7610f9176041464404a-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 38.5,
+          "americanOdds": -106
+        },
+        {
+          "id": "d0ffa5ed13cbd7610f9176041464404a-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 38.5,
+          "americanOdds": -113
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2027-01-01T18:17:07Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "d0ffa5ed13cbd7610f9176041464404a:DraftKings:totals"
+      }
+    },
+    {
+      "id": "08abdb683fcb6d77f66baed136f47283-draftkings-h2h",
+      "gameId": "08abdb683fcb6d77f66baed136f47283",
       "leagueId": "nfl",
       "type": "winner",
       "label": "Game winner",
       "selections": [
         {
-          "id": "ca8982dccb6c3ae01525800317287f02-h2h-0",
-          "label": "Cincinnati Bengals",
-          "participantId": "nfl-cincinnati-bengals",
-          "side": "away",
-          "americanOdds": -477
+          "id": "08abdb683fcb6d77f66baed136f47283-h2h-0",
+          "label": "Arizona Cardinals",
+          "participantId": "nfl-arizona-cardinals",
+          "side": "home",
+          "americanOdds": 194
         },
         {
-          "id": "ca8982dccb6c3ae01525800317287f02-h2h-1",
-          "label": "Indianapolis Colts",
-          "participantId": "nfl-indianapolis-colts",
-          "side": "home",
-          "americanOdds": 368
+          "id": "08abdb683fcb6d77f66baed136f47283-h2h-1",
+          "label": "Las Vegas Raiders",
+          "participantId": "nfl-las-vegas-raiders",
+          "side": "away",
+          "americanOdds": -234
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "ca8982dccb6c3ae01525800317287f02:DraftKings:h2h"
+        "externalId": "08abdb683fcb6d77f66baed136f47283:DraftKings:h2h"
       }
     },
     {
-      "id": "ca8982dccb6c3ae01525800317287f02-draftkings-spreads",
-      "gameId": "ca8982dccb6c3ae01525800317287f02",
+      "id": "08abdb683fcb6d77f66baed136f47283-draftkings-spreads",
+      "gameId": "08abdb683fcb6d77f66baed136f47283",
       "leagueId": "nfl",
       "type": "spread",
       "label": "Point spread",
       "selections": [
         {
-          "id": "ca8982dccb6c3ae01525800317287f02-spreads-0",
-          "label": "Cincinnati Bengals",
-          "participantId": "nfl-cincinnati-bengals",
-          "side": "away",
-          "line": -7.5,
-          "americanOdds": -114
+          "id": "08abdb683fcb6d77f66baed136f47283-spreads-0",
+          "label": "Arizona Cardinals",
+          "participantId": "nfl-arizona-cardinals",
+          "side": "home",
+          "line": 4.5,
+          "americanOdds": -105
         },
         {
-          "id": "ca8982dccb6c3ae01525800317287f02-spreads-1",
-          "label": "Indianapolis Colts",
-          "participantId": "nfl-indianapolis-colts",
-          "side": "home",
-          "line": 7.5,
+          "id": "08abdb683fcb6d77f66baed136f47283-spreads-1",
+          "label": "Las Vegas Raiders",
+          "participantId": "nfl-las-vegas-raiders",
+          "side": "away",
+          "line": -4.5,
+          "americanOdds": -114
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2027-01-01T18:17:07Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "08abdb683fcb6d77f66baed136f47283:DraftKings:spreads"
+      }
+    },
+    {
+      "id": "08abdb683fcb6d77f66baed136f47283-draftkings-totals",
+      "gameId": "08abdb683fcb6d77f66baed136f47283",
+      "leagueId": "nfl",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "08abdb683fcb6d77f66baed136f47283-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 46.5,
+          "americanOdds": -115
+        },
+        {
+          "id": "08abdb683fcb6d77f66baed136f47283-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 46.5,
           "americanOdds": -105
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "ca8982dccb6c3ae01525800317287f02:DraftKings:spreads"
+        "externalId": "08abdb683fcb6d77f66baed136f47283:DraftKings:totals"
       }
     },
     {
-      "id": "ca8982dccb6c3ae01525800317287f02-draftkings-totals",
-      "gameId": "ca8982dccb6c3ae01525800317287f02",
-      "leagueId": "nfl",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "ca8982dccb6c3ae01525800317287f02-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 51.5,
-          "americanOdds": -110
-        },
-        {
-          "id": "ca8982dccb6c3ae01525800317287f02-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 51.5,
-          "americanOdds": -109
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "ca8982dccb6c3ae01525800317287f02:DraftKings:totals"
-      }
-    },
-    {
-      "id": "cf5cefa5556bcd0156bd394171ef6c8e-draftkings-h2h",
-      "gameId": "cf5cefa5556bcd0156bd394171ef6c8e",
+      "id": "12089441cea51add4694cdde98b4a5b7-draftkings-h2h",
+      "gameId": "12089441cea51add4694cdde98b4a5b7",
       "leagueId": "nfl",
       "type": "winner",
       "label": "Game winner",
       "selections": [
         {
-          "id": "cf5cefa5556bcd0156bd394171ef6c8e-h2h-0",
-          "label": "Minnesota Vikings",
-          "participantId": "nfl-minnesota-vikings",
+          "id": "12089441cea51add4694cdde98b4a5b7-h2h-0",
+          "label": "Chicago Bears",
+          "participantId": "nfl-chicago-bears",
           "side": "home",
-          "americanOdds": -292
+          "americanOdds": -234
         },
         {
-          "id": "cf5cefa5556bcd0156bd394171ef6c8e-h2h-1",
-          "label": "Washington Commanders",
-          "participantId": "nfl-washington-commanders",
+          "id": "12089441cea51add4694cdde98b4a5b7-h2h-1",
+          "label": "Detroit Lions",
+          "participantId": "nfl-detroit-lions",
           "side": "away",
-          "americanOdds": 239
+          "americanOdds": 194
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "cf5cefa5556bcd0156bd394171ef6c8e:DraftKings:h2h"
+        "externalId": "12089441cea51add4694cdde98b4a5b7:DraftKings:h2h"
       }
     },
     {
-      "id": "cf5cefa5556bcd0156bd394171ef6c8e-draftkings-spreads",
-      "gameId": "cf5cefa5556bcd0156bd394171ef6c8e",
+      "id": "12089441cea51add4694cdde98b4a5b7-draftkings-spreads",
+      "gameId": "12089441cea51add4694cdde98b4a5b7",
       "leagueId": "nfl",
       "type": "spread",
       "label": "Point spread",
       "selections": [
         {
-          "id": "cf5cefa5556bcd0156bd394171ef6c8e-spreads-0",
-          "label": "Minnesota Vikings",
-          "participantId": "nfl-minnesota-vikings",
+          "id": "12089441cea51add4694cdde98b4a5b7-spreads-0",
+          "label": "Chicago Bears",
+          "participantId": "nfl-chicago-bears",
           "side": "home",
-          "line": -6.5,
-          "americanOdds": -110
+          "line": -6,
+          "americanOdds": -105
         },
         {
-          "id": "cf5cefa5556bcd0156bd394171ef6c8e-spreads-1",
-          "label": "Washington Commanders",
-          "participantId": "nfl-washington-commanders",
+          "id": "12089441cea51add4694cdde98b4a5b7-spreads-1",
+          "label": "Detroit Lions",
+          "participantId": "nfl-detroit-lions",
           "side": "away",
-          "line": 6.5,
-          "americanOdds": -110
+          "line": 6,
+          "americanOdds": -114
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "cf5cefa5556bcd0156bd394171ef6c8e:DraftKings:spreads"
+        "externalId": "12089441cea51add4694cdde98b4a5b7:DraftKings:spreads"
       }
     },
     {
-      "id": "cf5cefa5556bcd0156bd394171ef6c8e-draftkings-totals",
-      "gameId": "cf5cefa5556bcd0156bd394171ef6c8e",
+      "id": "12089441cea51add4694cdde98b4a5b7-draftkings-totals",
+      "gameId": "12089441cea51add4694cdde98b4a5b7",
       "leagueId": "nfl",
       "type": "total",
       "label": "Game total",
       "selections": [
         {
-          "id": "cf5cefa5556bcd0156bd394171ef6c8e-totals-0",
+          "id": "12089441cea51add4694cdde98b4a5b7-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 43.5,
-          "americanOdds": -103
+          "line": 49.5,
+          "americanOdds": -104
         },
         {
-          "id": "cf5cefa5556bcd0156bd394171ef6c8e-totals-1",
+          "id": "12089441cea51add4694cdde98b4a5b7-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 43.5,
-          "americanOdds": -116
+          "line": 49.5,
+          "americanOdds": -115
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "cf5cefa5556bcd0156bd394171ef6c8e:DraftKings:totals"
+        "externalId": "12089441cea51add4694cdde98b4a5b7:DraftKings:totals"
       }
     },
     {
-      "id": "8fd00347b6d77ce384d83cba814430d7-draftkings-h2h",
-      "gameId": "8fd00347b6d77ce384d83cba814430d7",
+      "id": "e7820b1226edbb1ef1fddce6b20f963d-draftkings-h2h",
+      "gameId": "e7820b1226edbb1ef1fddce6b20f963d",
       "leagueId": "nfl",
       "type": "winner",
       "label": "Game winner",
       "selections": [
         {
-          "id": "8fd00347b6d77ce384d83cba814430d7-h2h-0",
-          "label": "Arizona Cardinals",
-          "participantId": "nfl-arizona-cardinals",
+          "id": "e7820b1226edbb1ef1fddce6b20f963d-h2h-0",
+          "label": "Philadelphia Eagles",
+          "participantId": "nfl-philadelphia-eagles",
           "side": "away",
-          "americanOdds": 149
+          "americanOdds": 810
         },
         {
-          "id": "8fd00347b6d77ce384d83cba814430d7-h2h-1",
-          "label": "New Orleans Saints",
-          "participantId": "nfl-new-orleans-saints",
+          "id": "e7820b1226edbb1ef1fddce6b20f963d-h2h-1",
+          "label": "San Francisco 49ers",
+          "participantId": "nfl-san-francisco-49ers",
           "side": "home",
-          "americanOdds": -177
+          "americanOdds": -1340
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "8fd00347b6d77ce384d83cba814430d7:DraftKings:h2h"
+        "externalId": "e7820b1226edbb1ef1fddce6b20f963d:DraftKings:h2h"
       }
     },
     {
-      "id": "8fd00347b6d77ce384d83cba814430d7-draftkings-spreads",
-      "gameId": "8fd00347b6d77ce384d83cba814430d7",
+      "id": "e7820b1226edbb1ef1fddce6b20f963d-draftkings-spreads",
+      "gameId": "e7820b1226edbb1ef1fddce6b20f963d",
       "leagueId": "nfl",
       "type": "spread",
       "label": "Point spread",
       "selections": [
         {
-          "id": "8fd00347b6d77ce384d83cba814430d7-spreads-0",
-          "label": "Arizona Cardinals",
-          "participantId": "nfl-arizona-cardinals",
+          "id": "e7820b1226edbb1ef1fddce6b20f963d-spreads-0",
+          "label": "Philadelphia Eagles",
+          "participantId": "nfl-philadelphia-eagles",
           "side": "away",
-          "line": 3.5,
+          "line": 15.5,
+          "americanOdds": -107
+        },
+        {
+          "id": "e7820b1226edbb1ef1fddce6b20f963d-spreads-1",
+          "label": "San Francisco 49ers",
+          "participantId": "nfl-san-francisco-49ers",
+          "side": "home",
+          "line": -15.5,
+          "americanOdds": -112
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2027-01-01T18:17:07Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "e7820b1226edbb1ef1fddce6b20f963d:DraftKings:spreads"
+      }
+    },
+    {
+      "id": "e7820b1226edbb1ef1fddce6b20f963d-draftkings-totals",
+      "gameId": "e7820b1226edbb1ef1fddce6b20f963d",
+      "leagueId": "nfl",
+      "type": "total",
+      "label": "Game total",
+      "selections": [
+        {
+          "id": "e7820b1226edbb1ef1fddce6b20f963d-totals-0",
+          "label": "Over",
+          "side": "over",
+          "line": 38.5,
+          "americanOdds": -114
+        },
+        {
+          "id": "e7820b1226edbb1ef1fddce6b20f963d-totals-1",
+          "label": "Under",
+          "side": "under",
+          "line": 38.5,
+          "americanOdds": -106
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2027-01-01T18:17:07Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "e7820b1226edbb1ef1fddce6b20f963d:DraftKings:totals"
+      }
+    },
+    {
+      "id": "f62dba1e231083f489c391271a1f171c-draftkings-h2h",
+      "gameId": "f62dba1e231083f489c391271a1f171c",
+      "leagueId": "nfl",
+      "type": "winner",
+      "label": "Game winner",
+      "selections": [
+        {
+          "id": "f62dba1e231083f489c391271a1f171c-h2h-0",
+          "label": "Denver Broncos",
+          "participantId": "nfl-denver-broncos",
+          "side": "away",
+          "americanOdds": -148
+        },
+        {
+          "id": "f62dba1e231083f489c391271a1f171c-h2h-1",
+          "label": "New England Patriots",
+          "participantId": "nfl-new-england-patriots",
+          "side": "home",
+          "americanOdds": 125
+        }
+      ],
+      "bookmaker": "DraftKings",
+      "lastUpdated": "2027-01-01T18:17:07Z",
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "f62dba1e231083f489c391271a1f171c:DraftKings:h2h"
+      }
+    },
+    {
+      "id": "f62dba1e231083f489c391271a1f171c-draftkings-spreads",
+      "gameId": "f62dba1e231083f489c391271a1f171c",
+      "leagueId": "nfl",
+      "type": "spread",
+      "label": "Point spread",
+      "selections": [
+        {
+          "id": "f62dba1e231083f489c391271a1f171c-spreads-0",
+          "label": "Denver Broncos",
+          "participantId": "nfl-denver-broncos",
+          "side": "away",
+          "line": -2.5,
           "americanOdds": -117
         },
         {
-          "id": "8fd00347b6d77ce384d83cba814430d7-spreads-1",
-          "label": "New Orleans Saints",
-          "participantId": "nfl-new-orleans-saints",
+          "id": "f62dba1e231083f489c391271a1f171c-spreads-1",
+          "label": "New England Patriots",
+          "participantId": "nfl-new-england-patriots",
           "side": "home",
-          "line": -3.5,
-          "americanOdds": -103
+          "line": 2.5,
+          "americanOdds": -102
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "8fd00347b6d77ce384d83cba814430d7:DraftKings:spreads"
+        "externalId": "f62dba1e231083f489c391271a1f171c:DraftKings:spreads"
       }
     },
     {
-      "id": "8fd00347b6d77ce384d83cba814430d7-draftkings-totals",
-      "gameId": "8fd00347b6d77ce384d83cba814430d7",
+      "id": "f62dba1e231083f489c391271a1f171c-draftkings-totals",
+      "gameId": "f62dba1e231083f489c391271a1f171c",
       "leagueId": "nfl",
       "type": "total",
       "label": "Game total",
       "selections": [
         {
-          "id": "8fd00347b6d77ce384d83cba814430d7-totals-0",
+          "id": "f62dba1e231083f489c391271a1f171c-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 43.5,
-          "americanOdds": -110
+          "line": 38.5,
+          "americanOdds": -119
         },
         {
-          "id": "8fd00347b6d77ce384d83cba814430d7-totals-1",
+          "id": "f62dba1e231083f489c391271a1f171c-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 43.5,
-          "americanOdds": -110
+          "line": 38.5,
+          "americanOdds": -101
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "8fd00347b6d77ce384d83cba814430d7:DraftKings:totals"
+        "externalId": "f62dba1e231083f489c391271a1f171c:DraftKings:totals"
       }
     },
     {
-      "id": "bd13d00f06ad222b0a1b6ea4d0add763-draftkings-h2h",
-      "gameId": "bd13d00f06ad222b0a1b6ea4d0add763",
+      "id": "37bc346543da471e067b695b862ccfe9-draftkings-h2h",
+      "gameId": "37bc346543da471e067b695b862ccfe9",
       "leagueId": "nfl",
       "type": "winner",
       "label": "Game winner",
       "selections": [
         {
-          "id": "bd13d00f06ad222b0a1b6ea4d0add763-h2h-0",
-          "label": "Atlanta Falcons",
-          "participantId": "nfl-atlanta-falcons",
+          "id": "37bc346543da471e067b695b862ccfe9-h2h-0",
+          "label": "Green Bay Packers",
+          "participantId": "nfl-green-bay-packers",
           "side": "home",
-          "americanOdds": 160
+          "americanOdds": -177
         },
         {
-          "id": "bd13d00f06ad222b0a1b6ea4d0add763-h2h-1",
-          "label": "Tampa Bay Buccaneers",
-          "participantId": "nfl-tampa-bay-buccaneers",
+          "id": "37bc346543da471e067b695b862ccfe9-h2h-1",
+          "label": "Houston Texans",
+          "participantId": "nfl-houston-texans",
           "side": "away",
-          "americanOdds": -191
+          "americanOdds": 149
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "bd13d00f06ad222b0a1b6ea4d0add763:DraftKings:h2h"
+        "externalId": "37bc346543da471e067b695b862ccfe9:DraftKings:h2h"
       }
     },
     {
-      "id": "bd13d00f06ad222b0a1b6ea4d0add763-draftkings-spreads",
-      "gameId": "bd13d00f06ad222b0a1b6ea4d0add763",
+      "id": "37bc346543da471e067b695b862ccfe9-draftkings-spreads",
+      "gameId": "37bc346543da471e067b695b862ccfe9",
       "leagueId": "nfl",
       "type": "spread",
       "label": "Point spread",
       "selections": [
         {
-          "id": "bd13d00f06ad222b0a1b6ea4d0add763-spreads-0",
-          "label": "Atlanta Falcons",
-          "participantId": "nfl-atlanta-falcons",
+          "id": "37bc346543da471e067b695b862ccfe9-spreads-0",
+          "label": "Green Bay Packers",
+          "participantId": "nfl-green-bay-packers",
           "side": "home",
+          "line": -3.5,
+          "americanOdds": -107
+        },
+        {
+          "id": "37bc346543da471e067b695b862ccfe9-spreads-1",
+          "label": "Houston Texans",
+          "participantId": "nfl-houston-texans",
+          "side": "away",
           "line": 3.5,
-          "americanOdds": -110
-        },
-        {
-          "id": "bd13d00f06ad222b0a1b6ea4d0add763-spreads-1",
-          "label": "Tampa Bay Buccaneers",
-          "participantId": "nfl-tampa-bay-buccaneers",
-          "side": "away",
-          "line": -3.5,
-          "americanOdds": -110
+          "americanOdds": -112
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "bd13d00f06ad222b0a1b6ea4d0add763:DraftKings:spreads"
+        "externalId": "37bc346543da471e067b695b862ccfe9:DraftKings:spreads"
       }
     },
     {
-      "id": "bd13d00f06ad222b0a1b6ea4d0add763-draftkings-totals",
-      "gameId": "bd13d00f06ad222b0a1b6ea4d0add763",
+      "id": "37bc346543da471e067b695b862ccfe9-draftkings-totals",
+      "gameId": "37bc346543da471e067b695b862ccfe9",
       "leagueId": "nfl",
       "type": "total",
       "label": "Game total",
       "selections": [
         {
-          "id": "bd13d00f06ad222b0a1b6ea4d0add763-totals-0",
+          "id": "37bc346543da471e067b695b862ccfe9-totals-0",
           "label": "Over",
           "side": "over",
-          "line": 43.5,
-          "americanOdds": -110
-        },
-        {
-          "id": "bd13d00f06ad222b0a1b6ea4d0add763-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 43.5,
-          "americanOdds": -110
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "bd13d00f06ad222b0a1b6ea4d0add763:DraftKings:totals"
-      }
-    },
-    {
-      "id": "0f23afce92c2f0af28973c0a7533763e-draftkings-h2h",
-      "gameId": "0f23afce92c2f0af28973c0a7533763e",
-      "leagueId": "nfl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "0f23afce92c2f0af28973c0a7533763e-h2h-0",
-          "label": "Baltimore Ravens",
-          "participantId": "nfl-baltimore-ravens",
-          "side": "home",
-          "americanOdds": -128
-        },
-        {
-          "id": "0f23afce92c2f0af28973c0a7533763e-h2h-1",
-          "label": "Cleveland Browns",
-          "participantId": "nfl-cleveland-browns",
-          "side": "away",
-          "americanOdds": 108
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "0f23afce92c2f0af28973c0a7533763e:DraftKings:h2h"
-      }
-    },
-    {
-      "id": "0f23afce92c2f0af28973c0a7533763e-draftkings-spreads",
-      "gameId": "0f23afce92c2f0af28973c0a7533763e",
-      "leagueId": "nfl",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "0f23afce92c2f0af28973c0a7533763e-spreads-0",
-          "label": "Baltimore Ravens",
-          "participantId": "nfl-baltimore-ravens",
-          "side": "home",
-          "line": -2.5,
+          "line": 41.5,
           "americanOdds": -105
         },
         {
-          "id": "0f23afce92c2f0af28973c0a7533763e-spreads-1",
-          "label": "Cleveland Browns",
-          "participantId": "nfl-cleveland-browns",
-          "side": "away",
-          "line": 2.5,
-          "americanOdds": -114
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "0f23afce92c2f0af28973c0a7533763e:DraftKings:spreads"
-      }
-    },
-    {
-      "id": "0f23afce92c2f0af28973c0a7533763e-draftkings-totals",
-      "gameId": "0f23afce92c2f0af28973c0a7533763e",
-      "leagueId": "nfl",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "0f23afce92c2f0af28973c0a7533763e-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 42.5,
-          "americanOdds": -110
-        },
-        {
-          "id": "0f23afce92c2f0af28973c0a7533763e-totals-1",
+          "id": "37bc346543da471e067b695b862ccfe9-totals-1",
           "label": "Under",
           "side": "under",
-          "line": 42.5,
-          "americanOdds": -110
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "0f23afce92c2f0af28973c0a7533763e:DraftKings:totals"
-      }
-    },
-    {
-      "id": "74cb0e112d069cdbda1671ae85531f43-draftkings-h2h",
-      "gameId": "74cb0e112d069cdbda1671ae85531f43",
-      "leagueId": "nfl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "74cb0e112d069cdbda1671ae85531f43-h2h-0",
-          "label": "Carolina Panthers",
-          "participantId": "nfl-carolina-panthers",
-          "side": "away",
-          "americanOdds": 110
-        },
-        {
-          "id": "74cb0e112d069cdbda1671ae85531f43-h2h-1",
-          "label": "Pittsburgh Steelers",
-          "participantId": "nfl-pittsburgh-steelers",
-          "side": "home",
-          "americanOdds": -130
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "74cb0e112d069cdbda1671ae85531f43:DraftKings:h2h"
-      }
-    },
-    {
-      "id": "74cb0e112d069cdbda1671ae85531f43-draftkings-spreads",
-      "gameId": "74cb0e112d069cdbda1671ae85531f43",
-      "leagueId": "nfl",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "74cb0e112d069cdbda1671ae85531f43-spreads-0",
-          "label": "Carolina Panthers",
-          "participantId": "nfl-carolina-panthers",
-          "side": "away",
-          "line": 1.5,
-          "americanOdds": -104
-        },
-        {
-          "id": "74cb0e112d069cdbda1671ae85531f43-spreads-1",
-          "label": "Pittsburgh Steelers",
-          "participantId": "nfl-pittsburgh-steelers",
-          "side": "home",
-          "line": -1.5,
+          "line": 41.5,
           "americanOdds": -115
         }
       ],
       "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
+      "lastUpdated": "2027-01-01T18:17:07Z",
       "providerRef": {
         "provider": "the-odds-api",
-        "externalId": "74cb0e112d069cdbda1671ae85531f43:DraftKings:spreads"
-      }
-    },
-    {
-      "id": "74cb0e112d069cdbda1671ae85531f43-draftkings-totals",
-      "gameId": "74cb0e112d069cdbda1671ae85531f43",
-      "leagueId": "nfl",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "74cb0e112d069cdbda1671ae85531f43-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 43.5,
-          "americanOdds": -105
-        },
-        {
-          "id": "74cb0e112d069cdbda1671ae85531f43-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 43.5,
-          "americanOdds": -114
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "74cb0e112d069cdbda1671ae85531f43:DraftKings:totals"
-      }
-    },
-    {
-      "id": "29425f5c68826d615277cf9be2b82e00-draftkings-h2h",
-      "gameId": "29425f5c68826d615277cf9be2b82e00",
-      "leagueId": "nfl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "29425f5c68826d615277cf9be2b82e00-h2h-0",
-          "label": "Las Vegas Raiders",
-          "participantId": "nfl-las-vegas-raiders",
-          "side": "home",
-          "americanOdds": -147
-        },
-        {
-          "id": "29425f5c68826d615277cf9be2b82e00-h2h-1",
-          "label": "Tennessee Titans",
-          "participantId": "nfl-tennessee-titans",
-          "side": "away",
-          "americanOdds": 124
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "29425f5c68826d615277cf9be2b82e00:DraftKings:h2h"
-      }
-    },
-    {
-      "id": "29425f5c68826d615277cf9be2b82e00-draftkings-spreads",
-      "gameId": "29425f5c68826d615277cf9be2b82e00",
-      "leagueId": "nfl",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "29425f5c68826d615277cf9be2b82e00-spreads-0",
-          "label": "Las Vegas Raiders",
-          "participantId": "nfl-las-vegas-raiders",
-          "side": "home",
-          "line": -2.5,
-          "americanOdds": -115
-        },
-        {
-          "id": "29425f5c68826d615277cf9be2b82e00-spreads-1",
-          "label": "Tennessee Titans",
-          "participantId": "nfl-tennessee-titans",
-          "side": "away",
-          "line": 2.5,
-          "americanOdds": -104
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "29425f5c68826d615277cf9be2b82e00:DraftKings:spreads"
-      }
-    },
-    {
-      "id": "29425f5c68826d615277cf9be2b82e00-draftkings-totals",
-      "gameId": "29425f5c68826d615277cf9be2b82e00",
-      "leagueId": "nfl",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "29425f5c68826d615277cf9be2b82e00-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 49.5,
-          "americanOdds": -110
-        },
-        {
-          "id": "29425f5c68826d615277cf9be2b82e00-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 49.5,
-          "americanOdds": -110
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "29425f5c68826d615277cf9be2b82e00:DraftKings:totals"
-      }
-    },
-    {
-      "id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e-draftkings-h2h",
-      "gameId": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
-      "leagueId": "nfl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e-h2h-0",
-          "label": "Los Angeles Chargers",
-          "participantId": "nfl-los-angeles-chargers",
-          "side": "away",
-          "americanOdds": -176
-        },
-        {
-          "id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e-h2h-1",
-          "label": "Miami Dolphins",
-          "participantId": "nfl-miami-dolphins",
-          "side": "home",
-          "americanOdds": 148
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "fe2eb511d4c2da3a8e88b85b4f4e9f7e:DraftKings:h2h"
-      }
-    },
-    {
-      "id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e-draftkings-spreads",
-      "gameId": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
-      "leagueId": "nfl",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e-spreads-0",
-          "label": "Los Angeles Chargers",
-          "participantId": "nfl-los-angeles-chargers",
-          "side": "away",
-          "line": -3.5,
-          "americanOdds": -104
-        },
-        {
-          "id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e-spreads-1",
-          "label": "Miami Dolphins",
-          "participantId": "nfl-miami-dolphins",
-          "side": "home",
-          "line": 3.5,
-          "americanOdds": -115
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "fe2eb511d4c2da3a8e88b85b4f4e9f7e:DraftKings:spreads"
-      }
-    },
-    {
-      "id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e-draftkings-totals",
-      "gameId": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
-      "leagueId": "nfl",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 41.5,
-          "americanOdds": -109
-        },
-        {
-          "id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 41.5,
-          "americanOdds": -110
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "fe2eb511d4c2da3a8e88b85b4f4e9f7e:DraftKings:totals"
-      }
-    },
-    {
-      "id": "669a7b568c2a64f9a136dadb0eda1da8-draftkings-h2h",
-      "gameId": "669a7b568c2a64f9a136dadb0eda1da8",
-      "leagueId": "nfl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "669a7b568c2a64f9a136dadb0eda1da8-h2h-0",
-          "label": "New England Patriots",
-          "participantId": "nfl-new-england-patriots",
-          "side": "away",
-          "americanOdds": 117
-        },
-        {
-          "id": "669a7b568c2a64f9a136dadb0eda1da8-h2h-1",
-          "label": "New York Jets",
-          "participantId": "nfl-new-york-jets",
-          "side": "home",
-          "americanOdds": -138
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "669a7b568c2a64f9a136dadb0eda1da8:DraftKings:h2h"
-      }
-    },
-    {
-      "id": "669a7b568c2a64f9a136dadb0eda1da8-draftkings-spreads",
-      "gameId": "669a7b568c2a64f9a136dadb0eda1da8",
-      "leagueId": "nfl",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "669a7b568c2a64f9a136dadb0eda1da8-spreads-0",
-          "label": "New England Patriots",
-          "participantId": "nfl-new-england-patriots",
-          "side": "away",
-          "line": 2.5,
-          "americanOdds": -109
-        },
-        {
-          "id": "669a7b568c2a64f9a136dadb0eda1da8-spreads-1",
-          "label": "New York Jets",
-          "participantId": "nfl-new-york-jets",
-          "side": "home",
-          "line": -2.5,
-          "americanOdds": -110
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "669a7b568c2a64f9a136dadb0eda1da8:DraftKings:spreads"
-      }
-    },
-    {
-      "id": "669a7b568c2a64f9a136dadb0eda1da8-draftkings-totals",
-      "gameId": "669a7b568c2a64f9a136dadb0eda1da8",
-      "leagueId": "nfl",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "669a7b568c2a64f9a136dadb0eda1da8-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 41.5,
-          "americanOdds": -110
-        },
-        {
-          "id": "669a7b568c2a64f9a136dadb0eda1da8-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 41.5,
-          "americanOdds": -110
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "669a7b568c2a64f9a136dadb0eda1da8:DraftKings:totals"
-      }
-    },
-    {
-      "id": "fc7cce3ae7c73cc7151357829e11b6d5-draftkings-h2h",
-      "gameId": "fc7cce3ae7c73cc7151357829e11b6d5",
-      "leagueId": "nfl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "fc7cce3ae7c73cc7151357829e11b6d5-h2h-0",
-          "label": "Kansas City Chiefs",
-          "participantId": "nfl-kansas-city-chiefs",
-          "side": "home",
-          "americanOdds": 118
-        },
-        {
-          "id": "fc7cce3ae7c73cc7151357829e11b6d5-h2h-1",
-          "label": "San Francisco 49ers",
-          "participantId": "nfl-san-francisco-49ers",
-          "side": "away",
-          "americanOdds": -139
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "fc7cce3ae7c73cc7151357829e11b6d5:DraftKings:h2h"
-      }
-    },
-    {
-      "id": "fc7cce3ae7c73cc7151357829e11b6d5-draftkings-spreads",
-      "gameId": "fc7cce3ae7c73cc7151357829e11b6d5",
-      "leagueId": "nfl",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "fc7cce3ae7c73cc7151357829e11b6d5-spreads-0",
-          "label": "Kansas City Chiefs",
-          "participantId": "nfl-kansas-city-chiefs",
-          "side": "home",
-          "line": 2.5,
-          "americanOdds": -110
-        },
-        {
-          "id": "fc7cce3ae7c73cc7151357829e11b6d5-spreads-1",
-          "label": "San Francisco 49ers",
-          "participantId": "nfl-san-francisco-49ers",
-          "side": "away",
-          "line": -2.5,
-          "americanOdds": -110
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "fc7cce3ae7c73cc7151357829e11b6d5:DraftKings:spreads"
-      }
-    },
-    {
-      "id": "fc7cce3ae7c73cc7151357829e11b6d5-draftkings-totals",
-      "gameId": "fc7cce3ae7c73cc7151357829e11b6d5",
-      "leagueId": "nfl",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "fc7cce3ae7c73cc7151357829e11b6d5-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 48.5,
-          "americanOdds": -110
-        },
-        {
-          "id": "fc7cce3ae7c73cc7151357829e11b6d5-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 48.5,
-          "americanOdds": -110
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "fc7cce3ae7c73cc7151357829e11b6d5:DraftKings:totals"
-      }
-    },
-    {
-      "id": "b1c4ec04c3398a9efa25492000858384-draftkings-h2h",
-      "gameId": "b1c4ec04c3398a9efa25492000858384",
-      "leagueId": "nfl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "b1c4ec04c3398a9efa25492000858384-h2h-0",
-          "label": "Dallas Cowboys",
-          "participantId": "nfl-dallas-cowboys",
-          "side": "home",
-          "americanOdds": 153
-        },
-        {
-          "id": "b1c4ec04c3398a9efa25492000858384-h2h-1",
-          "label": "Jacksonville Jaguars",
-          "participantId": "nfl-jacksonville-jaguars",
-          "side": "away",
-          "americanOdds": -182
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "b1c4ec04c3398a9efa25492000858384:DraftKings:h2h"
-      }
-    },
-    {
-      "id": "b1c4ec04c3398a9efa25492000858384-draftkings-spreads",
-      "gameId": "b1c4ec04c3398a9efa25492000858384",
-      "leagueId": "nfl",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "b1c4ec04c3398a9efa25492000858384-spreads-0",
-          "label": "Dallas Cowboys",
-          "participantId": "nfl-dallas-cowboys",
-          "side": "home",
-          "line": 3.5,
-          "americanOdds": -115
-        },
-        {
-          "id": "b1c4ec04c3398a9efa25492000858384-spreads-1",
-          "label": "Jacksonville Jaguars",
-          "participantId": "nfl-jacksonville-jaguars",
-          "side": "away",
-          "line": -3.5,
-          "americanOdds": -104
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "b1c4ec04c3398a9efa25492000858384:DraftKings:spreads"
-      }
-    },
-    {
-      "id": "b1c4ec04c3398a9efa25492000858384-draftkings-totals",
-      "gameId": "b1c4ec04c3398a9efa25492000858384",
-      "leagueId": "nfl",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "b1c4ec04c3398a9efa25492000858384-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 54.5,
-          "americanOdds": -110
-        },
-        {
-          "id": "b1c4ec04c3398a9efa25492000858384-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 54.5,
-          "americanOdds": -109
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "b1c4ec04c3398a9efa25492000858384:DraftKings:totals"
-      }
-    },
-    {
-      "id": "ca92c191ebf7361ea56f9bbc09a5f51b-draftkings-h2h",
-      "gameId": "ca92c191ebf7361ea56f9bbc09a5f51b",
-      "leagueId": "nfl",
-      "type": "winner",
-      "label": "Game winner",
-      "selections": [
-        {
-          "id": "ca92c191ebf7361ea56f9bbc09a5f51b-h2h-0",
-          "label": "Detroit Lions",
-          "participantId": "nfl-detroit-lions",
-          "side": "home",
-          "americanOdds": -281
-        },
-        {
-          "id": "ca92c191ebf7361ea56f9bbc09a5f51b-h2h-1",
-          "label": "New York Giants",
-          "participantId": "nfl-new-york-giants",
-          "side": "away",
-          "americanOdds": 230
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "ca92c191ebf7361ea56f9bbc09a5f51b:DraftKings:h2h"
-      }
-    },
-    {
-      "id": "ca92c191ebf7361ea56f9bbc09a5f51b-draftkings-spreads",
-      "gameId": "ca92c191ebf7361ea56f9bbc09a5f51b",
-      "leagueId": "nfl",
-      "type": "spread",
-      "label": "Point spread",
-      "selections": [
-        {
-          "id": "ca92c191ebf7361ea56f9bbc09a5f51b-spreads-0",
-          "label": "Detroit Lions",
-          "participantId": "nfl-detroit-lions",
-          "side": "home",
-          "line": -6.5,
-          "americanOdds": -110
-        },
-        {
-          "id": "ca92c191ebf7361ea56f9bbc09a5f51b-spreads-1",
-          "label": "New York Giants",
-          "participantId": "nfl-new-york-giants",
-          "side": "away",
-          "line": 6.5,
-          "americanOdds": -110
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "ca92c191ebf7361ea56f9bbc09a5f51b:DraftKings:spreads"
-      }
-    },
-    {
-      "id": "ca92c191ebf7361ea56f9bbc09a5f51b-draftkings-totals",
-      "gameId": "ca92c191ebf7361ea56f9bbc09a5f51b",
-      "leagueId": "nfl",
-      "type": "total",
-      "label": "Game total",
-      "selections": [
-        {
-          "id": "ca92c191ebf7361ea56f9bbc09a5f51b-totals-0",
-          "label": "Over",
-          "side": "over",
-          "line": 49.5,
-          "americanOdds": -110
-        },
-        {
-          "id": "ca92c191ebf7361ea56f9bbc09a5f51b-totals-1",
-          "label": "Under",
-          "side": "under",
-          "line": 49.5,
-          "americanOdds": -109
-        }
-      ],
-      "bookmaker": "DraftKings",
-      "lastUpdated": "2026-12-16T19:54:24Z",
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "ca92c191ebf7361ea56f9bbc09a5f51b:DraftKings:totals"
+        "externalId": "37bc346543da471e067b695b862ccfe9:DraftKings:totals"
       }
     }
   ],
   "mode": "live",
   "provider": "the-odds-api-github-snapshot",
-  "fetchedAt": "2026-12-16T19:56:41.345Z",
-  "staleAt": "2026-12-18T01:56:41.345Z",
+  "fetchedAt": "2027-01-01T18:17:23.124Z",
+  "staleAt": "2027-01-03T00:17:23.124Z",
   "delayed": true,
   "warnings": [
     "Real provider snapshot — refreshed daily and on manual workflow runs, not in real time.",
