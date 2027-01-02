@@ -1,105 +1,6 @@
 {
   "data": [
     {
-      "id": "7b8e9fbe2e01f6d226912da50200056b",
-      "leagueId": "soccer_epl",
-      "startTime": "2026-12-29T19:30:00Z",
-      "status": "final",
-      "statusDetail": "Final",
-      "homeTeam": {
-        "id": "soccer_epl-tottenham-hotspur",
-        "leagueId": "soccer_epl",
-        "name": "Tottenham Hotspur",
-        "shortName": "Hotspur",
-        "abbreviation": "TH"
-      },
-      "awayTeam": {
-        "id": "soccer_epl-brighton-and-hove-albion",
-        "leagueId": "soccer_epl",
-        "name": "Brighton and Hove Albion",
-        "shortName": "Albion",
-        "abbreviation": "BAH"
-      },
-      "homeScore": {
-        "teamId": "soccer_epl-tottenham-hotspur",
-        "total": 1
-      },
-      "awayScore": {
-        "teamId": "soccer_epl-brighton-and-hove-albion",
-        "total": 1
-      },
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "7b8e9fbe2e01f6d226912da50200056b"
-      }
-    },
-    {
-      "id": "11f8dde7b5944d106be79aee8c88f4db",
-      "leagueId": "soccer_epl",
-      "startTime": "2026-12-29T19:30:00Z",
-      "status": "final",
-      "statusDetail": "Final",
-      "homeTeam": {
-        "id": "soccer_epl-hull-city",
-        "leagueId": "soccer_epl",
-        "name": "Hull City",
-        "shortName": "City",
-        "abbreviation": "HC"
-      },
-      "awayTeam": {
-        "id": "soccer_epl-leeds-united",
-        "leagueId": "soccer_epl",
-        "name": "Leeds United",
-        "shortName": "United",
-        "abbreviation": "LU"
-      },
-      "homeScore": {
-        "teamId": "soccer_epl-hull-city",
-        "total": 0
-      },
-      "awayScore": {
-        "teamId": "soccer_epl-leeds-united",
-        "total": 5
-      },
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "11f8dde7b5944d106be79aee8c88f4db"
-      }
-    },
-    {
-      "id": "bcbe960e6a5b39536305f784e72be6c9",
-      "leagueId": "soccer_epl",
-      "startTime": "2026-12-29T20:15:00Z",
-      "status": "final",
-      "statusDetail": "Final",
-      "homeTeam": {
-        "id": "soccer_epl-everton",
-        "leagueId": "soccer_epl",
-        "name": "Everton",
-        "shortName": "Everton",
-        "abbreviation": "EVE"
-      },
-      "awayTeam": {
-        "id": "soccer_epl-manchester-city",
-        "leagueId": "soccer_epl",
-        "name": "Manchester City",
-        "shortName": "City",
-        "abbreviation": "MC"
-      },
-      "homeScore": {
-        "teamId": "soccer_epl-everton",
-        "total": 0
-      },
-      "awayScore": {
-        "teamId": "soccer_epl-manchester-city",
-        "total": 0
-      },
-      "providerRef": {
-        "provider": "the-odds-api",
-        "externalId": "bcbe960e6a5b39536305f784e72be6c9"
-      }
-    },
-    {
       "id": "dd26c58d8d16d61459d2f466db206ed5",
       "leagueId": "soccer_epl",
       "startTime": "2026-12-30T19:30:00Z",
@@ -334,7 +235,8 @@
       "id": "13207f9928ae7f8b9c7649a7cd22d9db",
       "leagueId": "soccer_epl",
       "startTime": "2027-01-01T20:00:00Z",
-      "status": "scheduled",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "soccer_epl-leeds-united",
         "leagueId": "soccer_epl",
@@ -351,11 +253,11 @@
       },
       "homeScore": {
         "teamId": "soccer_epl-leeds-united",
-        "total": null
+        "total": 3
       },
       "awayScore": {
         "teamId": "soccer_epl-everton",
-        "total": null
+        "total": 1
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -366,7 +268,8 @@
       "id": "463e4b62d1ce56e5db8c960ad4543782",
       "leagueId": "soccer_epl",
       "startTime": "2027-01-02T12:30:00Z",
-      "status": "scheduled",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "soccer_epl-brighton-and-hove-albion",
         "leagueId": "soccer_epl",
@@ -383,11 +286,11 @@
       },
       "homeScore": {
         "teamId": "soccer_epl-brighton-and-hove-albion",
-        "total": null
+        "total": 4
       },
       "awayScore": {
         "teamId": "soccer_epl-manchester-united",
-        "total": null
+        "total": 2
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -398,7 +301,8 @@
       "id": "b8a1f873d3951ef7d81eac51e422e5e3",
       "leagueId": "soccer_epl",
       "startTime": "2027-01-02T15:00:00Z",
-      "status": "scheduled",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "soccer_epl-arsenal",
         "leagueId": "soccer_epl",
@@ -415,11 +319,11 @@
       },
       "homeScore": {
         "teamId": "soccer_epl-arsenal",
-        "total": null
+        "total": 2
       },
       "awayScore": {
         "teamId": "soccer_epl-ipswich-town",
-        "total": null
+        "total": 0
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -430,7 +334,7 @@
       "id": "65fb374c9824e5fc73c075002d5bf2d9",
       "leagueId": "soccer_epl",
       "startTime": "2027-01-02T15:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "soccer_epl-brentford",
         "leagueId": "soccer_epl",
@@ -447,11 +351,11 @@
       },
       "homeScore": {
         "teamId": "soccer_epl-brentford",
-        "total": null
+        "total": 4
       },
       "awayScore": {
         "teamId": "soccer_epl-crystal-palace",
-        "total": null
+        "total": 3
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -462,7 +366,8 @@
       "id": "0adfaae378e6b3c226a470a9b771409e",
       "leagueId": "soccer_epl",
       "startTime": "2027-01-02T15:00:00Z",
-      "status": "scheduled",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "soccer_epl-liverpool",
         "leagueId": "soccer_epl",
@@ -479,11 +384,11 @@
       },
       "homeScore": {
         "teamId": "soccer_epl-liverpool",
-        "total": null
+        "total": 2
       },
       "awayScore": {
         "teamId": "soccer_epl-coventry-city",
-        "total": null
+        "total": 1
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -494,7 +399,8 @@
       "id": "cada5c8a52a62c6c13d3afe23ca1b4c5",
       "leagueId": "soccer_epl",
       "startTime": "2027-01-02T15:00:00Z",
-      "status": "scheduled",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "soccer_epl-nottingham-forest",
         "leagueId": "soccer_epl",
@@ -511,11 +417,11 @@
       },
       "homeScore": {
         "teamId": "soccer_epl-nottingham-forest",
-        "total": null
+        "total": 1
       },
       "awayScore": {
         "teamId": "soccer_epl-fulham",
-        "total": null
+        "total": 0
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -526,7 +432,8 @@
       "id": "ffc65ae8ead9100f9beb4b2f1733b70f",
       "leagueId": "soccer_epl",
       "startTime": "2027-01-02T15:00:00Z",
-      "status": "scheduled",
+      "status": "final",
+      "statusDetail": "Final",
       "homeTeam": {
         "id": "soccer_epl-sunderland",
         "leagueId": "soccer_epl",
@@ -543,11 +450,11 @@
       },
       "homeScore": {
         "teamId": "soccer_epl-sunderland",
-        "total": null
+        "total": 0
       },
       "awayScore": {
         "teamId": "soccer_epl-hull-city",
-        "total": null
+        "total": 1
       },
       "providerRef": {
         "provider": "the-odds-api",
@@ -969,12 +876,44 @@
         "provider": "the-odds-api",
         "externalId": "78e49eb1ce1717190332ff4e7c3292dd"
       }
+    },
+    {
+      "id": "e7611e9f73c741c16578aa59871d8e78",
+      "leagueId": "soccer_epl",
+      "startTime": "2027-01-16T12:30:00Z",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "soccer_epl-coventry-city",
+        "leagueId": "soccer_epl",
+        "name": "Coventry City",
+        "shortName": "City",
+        "abbreviation": "CC"
+      },
+      "awayTeam": {
+        "id": "soccer_epl-everton",
+        "leagueId": "soccer_epl",
+        "name": "Everton",
+        "shortName": "Everton",
+        "abbreviation": "EVE"
+      },
+      "homeScore": {
+        "teamId": "soccer_epl-coventry-city",
+        "total": null
+      },
+      "awayScore": {
+        "teamId": "soccer_epl-everton",
+        "total": null
+      },
+      "providerRef": {
+        "provider": "the-odds-api",
+        "externalId": "e7611e9f73c741c16578aa59871d8e78"
+      }
     }
   ],
   "mode": "live",
   "provider": "the-odds-api-github-snapshot",
-  "fetchedAt": "2027-01-01T18:17:23.124Z",
-  "staleAt": "2027-01-03T00:17:23.124Z",
+  "fetchedAt": "2027-01-02T16:56:38.737Z",
+  "staleAt": "2027-01-03T22:56:38.738Z",
   "delayed": true,
   "warnings": [
     "Real provider snapshot — refreshed daily and on manual workflow runs, not in real time.",
